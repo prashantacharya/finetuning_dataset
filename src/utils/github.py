@@ -42,6 +42,9 @@ def get_pr_from_issue_timeline(issue_timeline):
 def get_diff_from_url(url):
     """
     Retrieves the diff for a specific URL.
+
+    Args:
+        url (str): The URL of either the commit or the pull request.
     """
     response = requests.get(url)
     if response.status_code == 200:

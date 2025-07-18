@@ -1,0 +1,4790 @@
+{
+  "PYSEC-2022-43014": [
+    "https://github.com/cocagne/pysrp/commit/dba52642f5e95d3da7af1780561213ee6053195f"
+  ],
+  "PYSEC-2024-122": [
+    "https://github.com/parisneo/lollms/commit/28ee567a9a120967215ff19b96ab7515ce469620"
+  ],
+  "PYSEC-2024-116": [
+    "https://github.com/parisneo/lollms/commit/328b960a0de2097e13654ac752253e9541521ddd"
+  ],
+  "PYSEC-2024-108": [
+    "https://github.com/parisneo/lollms/commit/95ad36eeffc6a6be3e3f35ed35a384d768f0ecf6"
+  ],
+  "PYSEC-2020-69": [
+    "https://github.com/OpenIDC/pyoidc/commit/62f8d753fa17c8b1f29f8be639cf0b33afb02498"
+  ],
+  "PYSEC-2021-837": [
+    "https://github.com/inveniosoftware/invenio-drafts-resources/commit/039b0cff1ad4b952000f4d8c3a93f347108b6626"
+  ],
+  "PYSEC-2022-43015": [
+    "https://github.com/pytorch/pytorch/commit/767f6aa49fe20a2766b9843d01e3b7f7793df6a3"
+  ],
+  "PYSEC-2014-10": [
+    "https://github.com/python-pillow/Pillow/commit/205e056f8f9b06ed7b925cf8aa0874bc4aaf8a7d"
+  ],
+  "PYSEC-2020-78": [
+    "https://github.com/python-pillow/Pillow/commit/46f4a349b88915787fea3fb91348bb1665831bbb#diff-9478f2787e3ae9668a15123b165c23ac"
+  ],
+  "PYSEC-2020-84": [
+    "https://github.com/python-pillow/Pillow/commit/a09acd0decd8a87ccce939d5ff65dab59e7d365b"
+  ],
+  "PYSEC-2016-6": [
+    "https://github.com/python-pillow/Pillow/commit/893a40850c2d5da41537958e40569c029a6e127b"
+  ],
+  "PYSEC-2023-227": [
+    "https://github.com/python-pillow/Pillow/commit/1fe1bb49c452b0318cad12ea9d97c3bef188e9a7"
+  ],
+  "PYSEC-2020-77": [
+    "https://github.com/python-pillow/Pillow/commit/6a83e4324738bb0452fbe8074a995b1c73f08de7#diff-9478f2787e3ae9668a15123b165c23ac"
+  ],
+  "PYSEC-2022-42979": [
+    "https://github.com/python-pillow/Pillow/commit/11918eac0628ec8ac0812670d9838361ead2d6a4"
+  ],
+  "PYSEC-2020-83": [
+    "https://github.com/python-pillow/Pillow/commit/93b22b846e0269ee9594ff71a72bec02d2bea8fd"
+  ],
+  "PYSEC-2016-7": [
+    "https://github.com/python-pillow/Pillow/commit/4e0d9b0b9740d258ade40cce248c93777362ac1e"
+  ],
+  "PYSEC-2022-42980": [
+    "https://github.com/python-pillow/Pillow/commit/2444cddab2f83f28687c7c20871574acbb6dbcf3"
+  ],
+  "PYSEC-2014-22": [
+    "https://github.com/python-imaging/Pillow/commit/4e9f367dfd3f04c8f5d23f7f759ec12782e10ee7"
+  ],
+  "PYSEC-2020-82": [
+    "https://github.com/python-pillow/Pillow/commit/a79b65c47c7dc6fe623aadf09aa6192fc54548f3"
+  ],
+  "PYSEC-2014-23": [
+    "https://github.com/python-imaging/Pillow/commit/4e9f367dfd3f04c8f5d23f7f759ec12782e10ee7"
+  ],
+  "PYSEC-2016-19": [
+    "https://github.com/python-pillow/Pillow/commit/5bdf54b5a76b54fb00bd05f2d733e0a4173eefc9#diff-8ff6909c159597e22288ad818938fd6b"
+  ],
+  "PYSEC-2020-81": [
+    "https://github.com/python-pillow/Pillow/commit/4e2def2539ec13e53a82e06c4b3daf00454100c4"
+  ],
+  "PYSEC-2016-5": [
+    "https://github.com/python-pillow/Pillow/commit/6dcbf5bd96b717c58d7b642949da8d323099928e"
+  ],
+  "PYSEC-2021-317": [
+    "https://github.com/python-pillow/Pillow/commit/9e08eb8f78fdfd2f476e1b20b7cf38683754866b"
+  ],
+  "PYSEC-2021-34": [
+    "https://github.com/pikepdf/pikepdf/commit/3f38f73218e5e782fe411ccbb3b44a793c0b343a"
+  ],
+  "PYSEC-2020-68": [
+    "https://github.com/jupyterhub/oauthenticator/commit/a4aac191c16cf6281f3d346615aefa75702b02d7"
+  ],
+  "PYSEC-2018-68": [
+    "https://github.com/jupyterhub/oauthenticator/commit/1845c0e4b1bff3462c91c3108c85205acd3c75a2"
+  ],
+  "PYSEC-2020-39": [
+    "https://github.com/Bouke/django-two-factor-auth/commit/454fd9842fa6e8bb772dbf0943976bc8e3335359"
+  ],
+  "PYSEC-2022-259": [
+    "https://github.com/davedoesdev/python-jwt/commit/88ad9e67c53aa5f7c43ec4aa52ed34b7930068c9"
+  ],
+  "PYSEC-2024-200": [
+    "https://github.com/jupyterhub/jupyterhub/commit/99e2720b0fc626cbeeca3c6337f917fdacfaa428"
+  ],
+  "PYSEC-2021-386": [
+    "https://github.com/jupyterhub/jupyterhub/commit/5ac9e7f73a6e1020ffddc40321fc53336829fe27"
+  ],
+  "PYSEC-2018-151": [
+    "https://github.com/jupyterhub/oauthenticator/commit/1845c0e4b1bff3462c91c3108c85205acd3c75a2"
+  ],
+  "PYSEC-2022-170": [
+    "https://github.com/mitmproxy/mitmproxy/commit/b06fb6d157087d526bd02e7aadbe37c56865c71b"
+  ],
+  "PYSEC-2020-142": [
+    "https://github.com/google/tink/commit/93d839a5865b9d950dffdc9d0bc99b71280a8899"
+  ],
+  "PYSEC-2022-269": [
+    "https://github.com/oauthlib/oauthlib/commit/2e40b412c844ecc4673c3fa3f72181f228bdbacd"
+  ],
+  "PYSEC-2021-5": [
+    "https://github.com/Kozea/CairoSVG/commit/cfc9175e590531d90384aa88845052de53d94bf3"
+  ],
+  "PYSEC-2023-9": [
+    "https://github.com/Kozea/CairoSVG/commit/12d31c653c0254fa9d9853f66b04ea46e7397255"
+  ],
+  "PYSEC-2017-6": [
+    "https://github.com/jborg/attic/commit/78f9ad1faba7193ca7f0acccbc13b1ff6ebf9072"
+  ],
+  "PYSEC-2023-39": [
+    "https://github.com/OpenZeppelin/cairo-contracts/pull/542/commits/6d4cb750478fca2fd916f73297632f899aca9299"
+  ],
+  "PYSEC-2023-263": [
+    "https://github.com/admesh/admesh/commit/5fab257268a0ee6f832c18d72af89810a29fbd5f"
+  ],
+  "PYSEC-2019-135": [
+    "https://github.com/labd/wagtail-2fa/commit/13b12995d35b566df08a17257a23863ab6efb0ca"
+  ],
+  "PYSEC-2020-219": [
+    "https://github.com/labd/wagtail-2fa/commit/ac23550d33b7436e90e3beea904647907eba5b74"
+  ],
+  "PYSEC-2024-125": [
+    "https://github.com/DIRACGrid/DIRAC/commit/f9ddab755b9a69acb85e14d2db851d8ac0c9648c"
+  ],
+  "PYSEC-2023-275": [
+    "https://github.com/HumanSignal/label-studio/commit/f931d9d129002f54a495995774ce7384174cef5c"
+  ],
+  "PYSEC-2024-126": [
+    "https://github.com/HumanSignal/label-studio/commit/a7a71e594f32ec4af8f3f800d5ccb8662e275da3"
+  ],
+  "PYSEC-2023-274": [
+    "https://github.com/HumanSignal/label-studio/pull/4690"
+  ],
+  "PYSEC-2022-300": [
+    "https://github.com/heartexlabs/label-studio/pull/2840"
+  ],
+  "PYSEC-2024-127": [
+    "https://github.com/HumanSignal/label-studio/commit/55dd6af4716b92f2bb213fe461d1ffbc380c6a64"
+  ],
+  "PYSEC-2020-213": [
+    "https://github.com/tornadoweb/tornado/commit/1c36307463b1e8affae100bf9386948e6c1b2308"
+  ],
+  "PYSEC-2024-19": [
+    "https://github.com/benbusby/whoogle-search/commit/3a2e0b262e4a076a20416b45e6b6f23fd265aeda"
+  ],
+  "PYSEC-2022-226": [
+    "https://github.com/benbusby/whoogle-search/commit/abc30d7da3b5c67be7ce84d4699f327442d44606"
+  ],
+  "PYSEC-2024-20": [
+    "https://github.com/benbusby/whoogle-search/commit/3a2e0b262e4a076a20416b45e6b6f23fd265aeda"
+  ],
+  "PYSEC-2024-23": [
+    "https://github.com/benbusby/whoogle-search/commit/3a2e0b262e4a076a20416b45e6b6f23fd265aeda"
+  ],
+  "PYSEC-2024-18": [
+    "https://github.com/benbusby/whoogle-search/commit/3a2e0b262e4a076a20416b45e6b6f23fd265aeda"
+  ],
+  "PYSEC-2020-143": [
+    "https://github.com/tlsfuzzer/tlslite-ng/commit/c28d6d387bba59d8bd5cb3ba15edc42edf54b368"
+  ],
+  "PYSEC-2023-183": [
+    "https://github.com/opencv/opencv/pull/24274"
+  ],
+  "PYSEC-2017-22": [
+    "https://github.com/tadashi-aikawa/owlmixin/commit/5d0575303f6df869a515ced4285f24ba721e0d4e"
+  ],
+  "PYSEC-2020-241": [
+    "https://github.com/moinwiki/moin-1.9/commit/31de9139d0aabc171e94032168399b4a0b2a88a2"
+  ],
+  "PYSEC-2018-47": [
+    "https://github.com/moinwiki/moin-1.9/commit/70955a8eae091cc88fd9a6e510177e70289ec024"
+  ],
+  "PYSEC-2017-27": [
+    "https://github.com/fedora-infra/python-fedora/commit/b27f38a67573f4c989710c9bfb726dd4c1eeb929"
+  ],
+  "PYSEC-2024-211": [
+    "https://github.com/Pylons/waitress/commit/1ae4e894c9f76543bee06584001583fc6fa8c95c"
+  ],
+  "PYSEC-2022-169": [
+    "https://github.com/Pylons/waitress/commit/9e0b8c801e4d505c2ffc91b891af4ba48af715e0"
+  ],
+  "PYSEC-2020-155": [
+    "https://github.com/Pylons/waitress/commit/6e46f9e3f014d64dd7d1e258eaf626e39870ee1f"
+  ],
+  "PYSEC-2019-137": [
+    "https://github.com/Pylons/waitress/commit/f11093a6b3240fc26830b6111e826128af7771c3"
+  ],
+  "PYSEC-2019-136": [
+    "https://github.com/Pylons/waitress/commit/8eba394ad75deaf9e5cd15b78a3d16b12e6b0eba"
+  ],
+  "PYSEC-2024-210": [
+    "https://github.com/Pylons/waitress/commit/e4359018537af376cf24bd13616d861e2fb76f65"
+  ],
+  "PYSEC-2020-178": [
+    "https://github.com/Pylons/waitress/commit/575994cd42e83fd772a5f7ec98b2c56751bd3f65"
+  ],
+  "PYSEC-2019-138": [
+    "https://github.com/Pylons/waitress/commit/11d9e138125ad46e951027184b13242a3c1de017"
+  ],
+  "PYSEC-2022-205": [
+    "https://github.com/Pylons/waitress/commit/4f6789b035610e0552738cdc4b35ca809a592d48"
+  ],
+  "PYSEC-2022-42974": [
+    "https://github.com/jupyter/jupyter_core/commit/1118c8ce01800cb689d51f655f5ccef19516e283"
+  ],
+  "PYSEC-2024-203": [
+    "https://github.com/duckdb/duckdb/commit/c9b7c98aa0e1cd7363fe8bb8543a95f38e980d8a"
+  ],
+  "PYSEC-2022-253": [
+    "https://github.com/ansible/ansible-runner/commit/3533f265f4349a3f2a0283158cd01b59a6bbc7bd"
+  ],
+  "PYSEC-2022-43067": [
+    "https://github.com/ansible/ansible-runner/pull/742/commits"
+  ],
+  "PYSEC-2022-43068": [
+    "https://github.com/ansible/ansible-runner/pull/742/commits"
+  ],
+  "PYSEC-2024-236": [
+    "https://github.com/jupyterhub/jupyter-server-proxy/commit/7abc9dc5bbb0b4b440548a5375261b8b8192fc22"
+  ],
+  "PYSEC-2022-16": [
+    "https://github.com/jupyterhub/jupyter-server-proxy/commit/fd31930bacd12188c448c886e0783529436b99eb"
+  ],
+  "PYSEC-2024-234": [
+    "https://github.com/jupyterhub/jupyter-server-proxy/commit/764e499f61a87641916a7a427d4c4b1ac3f321a9"
+  ],
+  "PYSEC-2022-43146": [
+    "https://github.com/Pycord-Development/pycord/pull/1568"
+  ],
+  "PYSEC-2021-836": [
+    "https://github.com/inveniosoftware/invenio-drafts-resources/commit/039b0cff1ad4b952000f4d8c3a93f347108b6626"
+  ],
+  "PYSEC-2023-14": [
+    "https://github.com/uisautomation/django-ucamlookup/commit/5e25e4765637ea4b9e0bf5fcd5e9a922abee7eb3"
+  ],
+  "PYSEC-2025-20": [
+    "https://github.com/mmaitre314/picklescan/commit/e58e45e0d9e091159c1554f9b04828bbb40b9781"
+  ],
+  "PYSEC-2025-21": [
+    "https://github.com/mmaitre314/picklescan/commit/e58e45e0d9e091159c1554f9b04828bbb40b9781"
+  ],
+  "PYSEC-2025-18": [
+    "https://github.com/mmaitre314/picklescan/commit/78ce704227c51f070c0c5fb4b466d92c62a7aa3d"
+  ],
+  "PYSEC-2024-38": [
+    "https://github.com/tiangolo/fastapi/commit/9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc"
+  ],
+  "PYSEC-2021-100": [
+    "https://github.com/tiangolo/fastapi/commit/fa7e3c996edf2d5482fff8f9d890ac2390dede4d"
+  ],
+  "PYSEC-2021-245": [
+    "https://github.com/tensorflow/tensorflow/commit/c4d7afb6a5986b04505aca4466ae1951686c80f6"
+  ],
+  "PYSEC-2021-289": [
+    "https://github.com/tensorflow/tensorflow/commit/2e0ee46f1a47675152d3d865797a18358881d7a6"
+  ],
+  "PYSEC-2021-153": [
+    "https://github.com/tensorflow/tensorflow/commit/b055b9c474cd376259dde8779908f9eeaf097d93"
+  ],
+  "PYSEC-2021-254": [
+    "https://github.com/tensorflow/tensorflow/commit/890f7164b70354c57d40eda52dcdd7658677c09f"
+  ],
+  "PYSEC-2021-244": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2021-292": [
+    "https://github.com/tensorflow/tensorflow/commit/42459e4273c2e47a3232cc16c4f4fff3b3a35c38"
+  ],
+  "PYSEC-2021-311": [
+    "https://github.com/tensorflow/tensorflow/commit/d6b57f461b39fd1aa8c1b870f1b974aac3554955"
+  ],
+  "PYSEC-2020-117": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2021-296": [
+    "https://github.com/tensorflow/tensorflow/commit/136b51f10903e044308cf77117c0ed9871350475"
+  ],
+  "PYSEC-2021-310": [
+    "https://github.com/tensorflow/tensorflow/commit/15691e456c7dc9bd6be203b09765b063bf4a380c"
+  ],
+  "PYSEC-2021-274": [
+    "https://github.com/tensorflow/tensorflow/commit/5ecec9c6fbdbc6be03295685190a45e7eee726ab"
+  ],
+  "PYSEC-2021-285": [
+    "https://github.com/tensorflow/tensorflow/commit/6da6620efad397c85493b8f8667b821403516708"
+  ],
+  "PYSEC-2021-288": [
+    "https://github.com/tensorflow/tensorflow/commit/be7a4de6adfbd303ce08be4332554dff70362612"
+  ],
+  "PYSEC-2021-297": [
+    "https://github.com/tensorflow/tensorflow/commit/8a793b5d7f59e37ac7f3cd0954a750a2fe76bad4"
+  ],
+  "PYSEC-2021-172": [
+    "https://github.com/tensorflow/tensorflow/commit/efea03b38fb8d3b81762237dc85e579cc5fc6e87"
+  ],
+  "PYSEC-2020-130": [
+    "https://github.com/tensorflow/tensorflow/commit/2d88f470dea2671b430884260f3626b1fe99830a"
+  ],
+  "PYSEC-2021-407": [
+    "https://github.com/tensorflow/tensorflow/commit/d3738dd70f1c9ceb547258cbb82d853da8771850"
+  ],
+  "PYSEC-2021-298": [
+    "https://github.com/tensorflow/tensorflow/commit/578e634b4f1c1c684d4b4294f9e5281b2133b3ed"
+  ],
+  "PYSEC-2021-165": [
+    "https://github.com/tensorflow/tensorflow/commit/a1b11d2fdd1e51bfe18bb1ede804f60abfa92da6"
+  ],
+  "PYSEC-2020-140": [
+    "https://github.com/tensorflow/tensorflow/commit/ebc70b7a592420d3d2f359e4b1694c236b82c7ae"
+  ],
+  "PYSEC-2021-235": [
+    "https://github.com/tensorflow/tensorflow/commit/6841e522a3e7d48706a02e8819836e809f738682"
+  ],
+  "PYSEC-2020-255": [
+    "https://github.com/tensorflow/tensorflow/commit/c1e1fc899ad5f8c725dcbb6470069890b5060bc7"
+  ],
+  "PYSEC-2021-174": [
+    "https://github.com/tensorflow/tensorflow/commit/f6c40f0c6cbf00d46c7717a26419f2062f2f8694"
+  ],
+  "PYSEC-2021-241": [
+    "https://github.com/tensorflow/tensorflow/commit/5117e0851348065ed59c991562c0ec80d9193db2"
+  ],
+  "PYSEC-2020-116": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-272": [
+    "https://github.com/tensorflow/tensorflow/commit/e0b6e58c328059829c3eb968136f17aa72b6c876"
+  ],
+  "PYSEC-2021-396": [
+    "https://github.com/tensorflow/tensorflow/commit/368af875869a204b4ac552b9ddda59f6a46a56ec"
+  ],
+  "PYSEC-2021-180": [
+    "https://github.com/tensorflow/tensorflow/commit/ea3b43e98c32c97b35d52b4c66f9107452ca8fb2"
+  ],
+  "PYSEC-2020-257": [
+    "https://github.com/tensorflow/tensorflow/commit/0cc38aaa4064fd9e79101994ce9872c6d91f816b"
+  ],
+  "PYSEC-2021-163": [
+    "https://github.com/tensorflow/tensorflow/commit/b12aa1d44352de21d1a6faaf04172d8c2508b42b"
+  ],
+  "PYSEC-2021-249": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2021-243": [
+    "https://github.com/tensorflow/tensorflow/commit/ae2daeb45abfe2c6dda539cf8d0d6f653d3ef412"
+  ],
+  "PYSEC-2021-282": [
+    "https://github.com/tensorflow/tensorflow/commit/e86605c0a336c088b638da02135ea6f9f6753618"
+  ],
+  "PYSEC-2021-280": [
+    "https://github.com/tensorflow/tensorflow/commit/ff8894044dfae5568ecbf2ed514c1a37dc394f1b"
+  ],
+  "PYSEC-2021-392": [
+    "https://github.com/tensorflow/tensorflow/commit/e5272d4204ff5b46136a1ef1204fc00597e21837"
+  ],
+  "PYSEC-2021-276": [
+    "https://github.com/tensorflow/tensorflow/commit/bc9c546ce7015c57c2f15c168b3d9201de679a1d"
+  ],
+  "PYSEC-2021-234": [
+    "https://github.com/tensorflow/tensorflow/commit/6d36ba65577006affb272335b7c1abd829010708"
+  ],
+  "PYSEC-2021-259": [
+    "https://github.com/tensorflow/tensorflow/commit/5dc7f6981fdaf74c8c5be41f393df705841fb7c5"
+  ],
+  "PYSEC-2021-229": [
+    "https://github.com/tensorflow/tensorflow/commit/f8378920345f4f4604202d4ab15ef64b2aceaa16"
+  ],
+  "PYSEC-2021-186": [
+    "https://github.com/tensorflow/tensorflow/commit/744009c9e5cc5d0447f0dc39d055f917e1fd9e16"
+  ],
+  "PYSEC-2020-125": [
+    "https://github.com/tensorflow/tensorflow/commit/27b417360cbd671ef55915e4bb6bb06af8b8a832"
+  ],
+  "PYSEC-2021-262": [
+    "https://github.com/tensorflow/tensorflow/commit/4923de56ec94fff7770df259ab7f2288a74feb41"
+  ],
+  "PYSEC-2021-389": [
+    "https://github.com/tensorflow/tensorflow/commit/12b1ff82b3f26ff8de17e58703231d5a02ef1b8b"
+  ],
+  "PYSEC-2021-236": [
+    "https://github.com/tensorflow/tensorflow/commit/b22786e7e9b7bdb6a56936ff29cc7e9968d7bc1d"
+  ],
+  "PYSEC-2021-417": [
+    "https://github.com/tensorflow/tensorflow/commit/68867bf01239d9e1048f98cbad185bf4761bedd3"
+  ],
+  "PYSEC-2020-137": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-219": [
+    "https://github.com/tensorflow/tensorflow/commit/5899741d0421391ca878da47907b1452f06aaf1b"
+  ],
+  "PYSEC-2020-256": [
+    "https://github.com/tensorflow/tensorflow/commit/14755416e364f17fb1870882fa778c7fec7f16e3"
+  ],
+  "PYSEC-2021-169": [
+    "https://github.com/tensorflow/tensorflow/commit/44b7f486c0143f68b56c34e2d01e146ee445134a"
+  ],
+  "PYSEC-2020-129": [
+    "https://github.com/tensorflow/tensorflow/commit/adf095206f25471e864a8e63a0f1caef53a0e3a6"
+  ],
+  "PYSEC-2021-413": [
+    "https://github.com/tensorflow/tensorflow/commit/af5fcebb37c8b5d71c237f4e59c6477015c78ce6"
+  ],
+  "PYSEC-2021-287": [
+    "https://github.com/tensorflow/tensorflow/commit/9e62869465573cb2d9b5053f1fa02a81fce21d69"
+  ],
+  "PYSEC-2021-155": [
+    "https://github.com/tensorflow/tensorflow/commit/ff70c47a396ef1e3cb73c90513da4f5cb71bebba"
+  ],
+  "PYSEC-2021-150": [
+    "https://github.com/tensorflow/tensorflow/commit/030af767d357d1b4088c4a25c72cb3906abac489"
+  ],
+  "PYSEC-2021-158": [
+    "https://github.com/tensorflow/tensorflow/commit/c57c0b9f3a4f8684f3489dd9a9ec627ad8b599f5"
+  ],
+  "PYSEC-2021-209": [
+    "https://github.com/tensorflow/tensorflow/commit/f7cc8755ac6683131fdfa7a8a121f9d7a9dec6fb"
+  ],
+  "PYSEC-2021-185": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2021-198": [
+    "https://github.com/tensorflow/tensorflow/commit/77dd114513d7796e1e2b8aece214a380af26fbf4"
+  ],
+  "PYSEC-2021-217": [
+    "https://github.com/tensorflow/tensorflow/commit/32fdcbff9d06d010d908fcc4bd4b36eb3ce15925"
+  ],
+  "PYSEC-2021-308": [
+    "https://github.com/tensorflow/tensorflow/commit/dfa22b348b70bb89d6d6ec0ff53973bacb4f4695"
+  ],
+  "PYSEC-2020-120": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-204": [
+    "https://github.com/tensorflow/tensorflow/commit/7ae2af34087fb4b5c8915279efd03da3b81028bc"
+  ],
+  "PYSEC-2021-398": [
+    "https://github.com/tensorflow/tensorflow/commit/7cf73a2274732c9d82af51c2bc2cf90d13cd7e6d"
+  ],
+  "PYSEC-2021-393": [
+    "https://github.com/tensorflow/tensorflow/commit/874bda09e6702cd50bac90b453b50bcc65b2769e"
+  ],
+  "PYSEC-2020-122": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-305": [
+    "https://github.com/tensorflow/tensorflow/commit/1e206baedf8bef0334cca3eb92bab134ef525a28"
+  ],
+  "PYSEC-2021-167": [
+    "https://github.com/tensorflow/tensorflow/commit/e6a7c7cc18c3aaad1ae0872cb0a959f5c923d2bd"
+  ],
+  "PYSEC-2021-279": [
+    "https://github.com/tensorflow/tensorflow/commit/f2a673bd34f0d64b8e40a551ac78989d16daad09"
+  ],
+  "PYSEC-2021-843": [
+    "https://github.com/tensorflow/tensorflow/commit/68422b215e618df5ad375bcdc6d2052e9fd3080a"
+  ],
+  "PYSEC-2021-189": [
+    "https://github.com/tensorflow/tensorflow/commit/704866eabe03a9aeda044ec91a8d0c83fc1ebdbe"
+  ],
+  "PYSEC-2021-159": [
+    "https://github.com/tensorflow/tensorflow/commit/311403edbc9816df80274bd1ea8b3c0c0f22c3fa"
+  ],
+  "PYSEC-2021-177": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2021-256": [
+    "https://github.com/tensorflow/tensorflow/commit/82e6203221865de4008445b13c69b6826d2b28d9"
+  ],
+  "PYSEC-2021-188": [
+    "https://github.com/tensorflow/tensorflow/commit/480641e3599775a8895254ffbc0fc45621334f68"
+  ],
+  "PYSEC-2021-312": [
+    "https://github.com/tensorflow/tensorflow/commit/ee119d4a498979525046fba1c3dd3f13a039fbb1"
+  ],
+  "PYSEC-2021-268": [
+    "https://github.com/tensorflow/tensorflow/commit/c283e542a3f422420cfdb332414543b62fc4e4a5"
+  ],
+  "PYSEC-2021-192": [
+    "https://github.com/tensorflow/tensorflow/commit/1a2a87229d1d61e23a39373777c056161eb4084d"
+  ],
+  "PYSEC-2021-228": [
+    "https://github.com/tensorflow/tensorflow/commit/9c1dc920d8ffb4893d6c9d27d1f039607b326743"
+  ],
+  "PYSEC-2021-184": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2021-190": [
+    "https://github.com/tensorflow/tensorflow/commit/99085e8ff02c3763a0ec2263e44daec416f6a387"
+  ],
+  "PYSEC-2021-294": [
+    "https://github.com/tensorflow/tensorflow/commit/a4e138660270e7599793fa438cd7b2fc2ce215a6"
+  ],
+  "PYSEC-2021-170": [
+    "https://github.com/tensorflow/tensorflow/commit/b432a38fe0e1b4b904a6c222cbce794c39703e87"
+  ],
+  "PYSEC-2021-156": [
+    "https://github.com/tensorflow/tensorflow/commit/b1cc5e5a50e7cee09f2c6eb48eb40ee9c4125025"
+  ],
+  "PYSEC-2021-225": [
+    "https://github.com/tensorflow/tensorflow/commit/801c1c6be5324219689c98e1bd3e0ca365ee834d"
+  ],
+  "PYSEC-2021-419": [
+    "https://github.com/tensorflow/tensorflow/commit/3712a2d3455e6ccb924daa5724a3652a86f6b585"
+  ],
+  "PYSEC-2021-399": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2020-121": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-215": [
+    "https://github.com/tensorflow/tensorflow/commit/12c727cee857fa19be717f336943d95fca4ffe4f"
+  ],
+  "PYSEC-2021-196": [
+    "https://github.com/tensorflow/tensorflow/commit/51300ba1cc2f487aefec6e6631fef03b0e08b298"
+  ],
+  "PYSEC-2021-295": [
+    "https://github.com/tensorflow/tensorflow/commit/d7de67733925de196ec8863a33445b73f9562d1d"
+  ],
+  "PYSEC-2020-119": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2020-131": [
+    "https://github.com/tensorflow/tensorflow/commit/8ee24e7949a203d234489f9da2c5bf45a7d5157d"
+  ],
+  "PYSEC-2021-412": [
+    "https://github.com/tensorflow/tensorflow/commit/ca38dab9d3ee66c5de06f11af9a4b1200da5ef75"
+  ],
+  "PYSEC-2021-233": [
+    "https://github.com/tensorflow/tensorflow/commit/f61c57bd425878be108ec787f4d96390579fb83e"
+  ],
+  "PYSEC-2021-194": [
+    "https://github.com/tensorflow/tensorflow/commit/7f283ff806b2031f407db64c4d3edcda8fb9f9f5"
+  ],
+  "PYSEC-2021-281": [
+    "https://github.com/tensorflow/tensorflow/commit/93f428fd1768df147171ed674fee1fc5ab8309ec"
+  ],
+  "PYSEC-2021-414": [
+    "https://github.com/tensorflow/tensorflow/commit/25d622ffc432acc736b14ca3904177579e733cc6"
+  ],
+  "PYSEC-2021-261": [
+    "https://github.com/tensorflow/tensorflow/commit/9e82dce6e6bd1f36a57e08fa85af213e2b2f2622"
+  ],
+  "PYSEC-2021-168": [
+    "https://github.com/tensorflow/tensorflow/commit/26eb323554ffccd173e8a79a8c05c15b685ae4d1"
+  ],
+  "PYSEC-2021-307": [
+    "https://github.com/tensorflow/tensorflow/commit/d94ffe08a65400f898241c0374e9edc6fa8ed257"
+  ],
+  "PYSEC-2021-265": [
+    "https://github.com/tensorflow/tensorflow/commit/482da92095c4d48f8784b1f00dda4f81c28d2988"
+  ],
+  "PYSEC-2021-212": [
+    "https://github.com/tensorflow/tensorflow/commit/ecf768cbe50cedc0a45ce1ee223146a3d3d26d23"
+  ],
+  "PYSEC-2021-183": [
+    "https://github.com/tensorflow/tensorflow/commit/67784700869470d65d5f2ef20aeb5e97c31673cb"
+  ],
+  "PYSEC-2021-173": [
+    "https://github.com/tensorflow/tensorflow/commit/a324ac84e573fba362a5e53d4e74d5de6729933e"
+  ],
+  "PYSEC-2021-257": [
+    "https://github.com/tensorflow/tensorflow/commit/87158f43f05f2720a374f3e6d22a7aaa3a33f750"
+  ],
+  "PYSEC-2021-157": [
+    "https://github.com/tensorflow/tensorflow/commit/8f37b52e1320d8d72a9529b2468277791a261197"
+  ],
+  "PYSEC-2020-123": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-401": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2020-133": [
+    "https://github.com/tensorflow/tensorflow/commit/d58c96946b2880991d63d1dacacb32f0a4dfa453"
+  ],
+  "PYSEC-2021-176": [
+    "https://github.com/tensorflow/tensorflow/commit/4f663d4b8f0bec1b48da6fa091a7d29609980fa4"
+  ],
+  "PYSEC-2020-254": [
+    "https://github.com/tensorflow/tensorflow/commit/ace0c15a22f7f054abcc1f53eabbcb0a1239a9e2"
+  ],
+  "PYSEC-2021-201": [
+    "https://github.com/tensorflow/tensorflow/commit/f4c364a5d6880557f6f5b6eb5cee2c407f0186b3"
+  ],
+  "PYSEC-2021-202": [
+    "https://github.com/tensorflow/tensorflow/commit/faa76f39014ed3b5e2c158593b1335522e573c7f"
+  ],
+  "PYSEC-2019-209": [
+    "https://github.com/tensorflow/tensorflow/commit/db4f9717c41bccc3ce10099ab61996b246099892"
+  ],
+  "PYSEC-2021-391": [
+    "https://github.com/tensorflow/tensorflow/commit/9294094df6fea79271778eb7e7ae1bad8b5ef98f"
+  ],
+  "PYSEC-2021-246": [
+    "https://github.com/tensorflow/tensorflow/commit/41727ff06111117bdf86b37db198217fd7a143cc"
+  ],
+  "PYSEC-2021-284": [
+    "https://github.com/tensorflow/tensorflow/commit/9c87c32c710d0b5b53dc6fd3bfde4046e1f7a5ad"
+  ],
+  "PYSEC-2021-267": [
+    "https://github.com/tensorflow/tensorflow/commit/96f364a1ca3009f98980021c4b32be5fdcca33a1"
+  ],
+  "PYSEC-2021-152": [
+    "https://github.com/tensorflow/tensorflow/commit/a7116dd3913c4a4afd2a3a938573aa7c785fdfc6"
+  ],
+  "PYSEC-2021-164": [
+    "https://github.com/tensorflow/tensorflow/commit/cfa91be9863a91d5105a3b4941096044ab32036b"
+  ],
+  "PYSEC-2021-181": [
+    "https://github.com/tensorflow/tensorflow/commit/20431e9044cf2ad3c0323c34888b192f3289af6b"
+  ],
+  "PYSEC-2021-239": [
+    "https://github.com/tensorflow/tensorflow/commit/cbda3c6b2dbbd3fbdc482ff8c0170a78ec2e97d0"
+  ],
+  "PYSEC-2021-260": [
+    "https://github.com/tensorflow/tensorflow/commit/301ae88b331d37a2a16159b65b255f4f9eb39314"
+  ],
+  "PYSEC-2020-132": [
+    "https://github.com/tensorflow/tensorflow/commit/0b5662bc2be13a8c8f044d925d87fb6e56247cd8"
+  ],
+  "PYSEC-2021-154": [
+    "https://github.com/tensorflow/tensorflow/commit/799f835a3dfa00a4d852defa29b15841eea9d64f"
+  ],
+  "PYSEC-2021-277": [
+    "https://github.com/tensorflow/tensorflow/commit/01cff3f986259d661103412a20745928c727326f"
+  ],
+  "PYSEC-2021-842": [
+    "https://github.com/tensorflow/tensorflow/commit/e9c81c1e1a9cd8dd31f4e83676cab61b60658429"
+  ],
+  "PYSEC-2021-301": [
+    "https://github.com/tensorflow/tensorflow/commit/4e2565483d0ffcadc719bd44893fb7f609bb5f12"
+  ],
+  "PYSEC-2021-182": [
+    "https://github.com/tensorflow/tensorflow/commit/1e922ccdf6bf46a3a52641f99fd47d54c1decd13"
+  ],
+  "PYSEC-2021-278": [
+    "https://github.com/tensorflow/tensorflow/commit/1071f554dbd09f7e101324d366eec5f4fe5a3ece"
+  ],
+  "PYSEC-2021-395": [
+    "https://github.com/tensorflow/tensorflow/commit/1b0e0ec27e7895b9985076eab32445026ae5ca94"
+  ],
+  "PYSEC-2021-240": [
+    "https://github.com/tensorflow/tensorflow/commit/c59c37e7b2d563967da813fa50fe20b21f4da683"
+  ],
+  "PYSEC-2021-179": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2020-134": [
+    "https://github.com/tensorflow/tensorflow/commit/e11f55585f614645b360563072ffeb5c3eeff162"
+  ],
+  "PYSEC-2021-314": [
+    "https://github.com/tensorflow/tensorflow/commit/8721ba96e5760c229217b594f6d2ba332beedf22"
+  ],
+  "PYSEC-2021-220": [
+    "https://github.com/tensorflow/tensorflow/commit/6972f9dfe325636b3db4e0bc517ee22a159365c0"
+  ],
+  "PYSEC-2020-135": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-160": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2020-138": [
+    "https://github.com/tensorflow/tensorflow/commit/eccb7ec454e6617738554a255d77f08e60ee0808"
+  ],
+  "PYSEC-2021-410": [
+    "https://github.com/tensorflow/tensorflow/commit/a8ad3e5e79c75f36edb81e0ba3f3c0c5442aeddc"
+  ],
+  "PYSEC-2021-238": [
+    "https://github.com/tensorflow/tensorflow/commit/4253f96a58486ffe84b61c0415bb234a4632ee73"
+  ],
+  "PYSEC-2021-309": [
+    "https://github.com/tensorflow/tensorflow/commit/eb921122119a6b6e470ee98b89e65d721663179d"
+  ],
+  "PYSEC-2021-273": [
+    "https://github.com/tensorflow/tensorflow/commit/0f931751fb20f565c4e94aa6df58d54a003cdb30"
+  ],
+  "PYSEC-2021-200": [
+    "https://github.com/tensorflow/tensorflow/commit/31bd5026304677faa8a0b77602c6154171b9aec1"
+  ],
+  "PYSEC-2021-397": [
+    "https://github.com/tensorflow/tensorflow/commit/7731e8dfbe4a56773be5dc94d631611211156659"
+  ],
+  "PYSEC-2021-203": [
+    "https://github.com/tensorflow/tensorflow/commit/3f6fe4dfef6f57e768260b48166c27d148f3015f"
+  ],
+  "PYSEC-2021-222": [
+    "https://github.com/tensorflow/tensorflow/commit/49847ae69a4e1a97ae7f2db5e217c77721e37948"
+  ],
+  "PYSEC-2021-213": [
+    "https://github.com/tensorflow/tensorflow/commit/63c6a29d0f2d692b247f7bf81f8732d6442fad09"
+  ],
+  "PYSEC-2021-248": [
+    "https://github.com/tensorflow/tensorflow/commit/1d04d7d93f4ed3854abf75d6b712d72c3f70d6b6"
+  ],
+  "PYSEC-2021-400": [
+    "https://github.com/tensorflow/tensorflow/commit/5c8c9a8bfe750f9743d0c859bae112060b216f5c"
+  ],
+  "PYSEC-2021-161": [
+    "https://github.com/tensorflow/tensorflow/commit/fca9874a9b42a2134f907d2fb46ab774a831404a"
+  ],
+  "PYSEC-2021-408": [
+    "https://github.com/tensorflow/tensorflow/commit/c79ba87153ee343401dbe9d1954d7f79e521eb14"
+  ],
+  "PYSEC-2021-411": [
+    "https://github.com/tensorflow/tensorflow/commit/e6cf28c72ba2eb949ca950d834dd6d66bb01cfae"
+  ],
+  "PYSEC-2021-216": [
+    "https://github.com/tensorflow/tensorflow/commit/a74768f8e4efbda4def9f16ee7e13cf3922ac5f7"
+  ],
+  "PYSEC-2021-404": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2021-290": [
+    "https://github.com/tensorflow/tensorflow/commit/a776040a5e7ebf76eeb7eb923bf1ae417dd4d233"
+  ],
+  "PYSEC-2021-303": [
+    "https://github.com/tensorflow/tensorflow/commit/5b048e87e4e55990dae6b547add4dae59f4e1c76"
+  ],
+  "PYSEC-2021-300": [
+    "https://github.com/tensorflow/tensorflow/commit/23d6383eb6c14084a8fc3bdf164043b974818012"
+  ],
+  "PYSEC-2020-128": [
+    "https://github.com/tensorflow/tensorflow/commit/0462de5b544ed4731aa2fb23946ac22c01856b80"
+  ],
+  "PYSEC-2020-141": [
+    "https://github.com/tensorflow/tensorflow/commit/8b5b9dc96666a3a5d27fad7179ff215e3b74b67c"
+  ],
+  "PYSEC-2021-313": [
+    "https://github.com/tensorflow/tensorflow/commit/0575b640091680cfb70f4dd93e70658de43b94f9"
+  ],
+  "PYSEC-2021-242": [
+    "https://github.com/tensorflow/tensorflow/commit/7c8cc4ec69cd348e44ad6a2699057ca88faad3e5"
+  ],
+  "PYSEC-2021-253": [
+    "https://github.com/tensorflow/tensorflow/commit/e6340f0665d53716ef3197ada88936c2a5f7a2d3"
+  ],
+  "PYSEC-2021-226": [
+    "https://github.com/tensorflow/tensorflow/commit/8e45822aa0b9f5df4b4c64f221e64dc930a70a9d"
+  ],
+  "PYSEC-2021-207": [
+    "https://github.com/tensorflow/tensorflow/commit/dcd7867de0fea4b72a2b34bd41eb74548dc23886"
+  ],
+  "PYSEC-2021-151": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-237": [
+    "https://github.com/tensorflow/tensorflow/commit/3ebedd7e345453d68e279cfc3e4072648e5e12e5"
+  ],
+  "PYSEC-2021-251": [
+    "https://github.com/tensorflow/tensorflow/commit/698e01511f62a3c185754db78ebce0eee1f0184d"
+  ],
+  "PYSEC-2021-205": [
+    "https://github.com/tensorflow/tensorflow/commit/5e52ef5a461570cfb68f3bdbbebfe972cb4e0fd8"
+  ],
+  "PYSEC-2021-258": [
+    "https://github.com/tensorflow/tensorflow/commit/d9204be9f49520cdaaeb2541d1dc5187b23f31d9"
+  ],
+  "PYSEC-2021-231": [
+    "https://github.com/tensorflow/tensorflow/commit/ff489d95a9006be080ad14feb378f2b4dac35552"
+  ],
+  "PYSEC-2020-114": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-149": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-221": [
+    "https://github.com/tensorflow/tensorflow/commit/4c0ee937c0f61c4fc5f5d32d9bb4c67428012a60"
+  ],
+  "PYSEC-2020-258": [
+    "https://github.com/tensorflow/tensorflow/commit/5ac1b9e24ff6afc465756edf845d2e9660bd34bf"
+  ],
+  "PYSEC-2021-293": [
+    "https://github.com/tensorflow/tensorflow/commit/532f5c5a547126c634fefd43bbad1dc6417678ac"
+  ],
+  "PYSEC-2021-166": [
+    "https://github.com/tensorflow/tensorflow/commit/f851613f8f0fb0c838d160ced13c134f778e3ce7"
+  ],
+  "PYSEC-2021-275": [
+    "https://github.com/tensorflow/tensorflow/commit/ac117ee8a8ea57b73d34665cdf00ef3303bc0b11"
+  ],
+  "PYSEC-2021-224": [
+    "https://github.com/tensorflow/tensorflow/commit/0d45ea1ca641b21b73bcf9c00e0179cda284e7e7"
+  ],
+  "PYSEC-2020-136": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-187": [
+    "https://github.com/tensorflow/tensorflow/commit/548b5eaf23685d86f722233d8fbc21d0a4aecb96"
+  ],
+  "PYSEC-2021-206": [
+    "https://github.com/tensorflow/tensorflow/commit/ef0c008ee84bad91ec6725ddc42091e19a30cf0e"
+  ],
+  "PYSEC-2020-126": [
+    "https://github.com/tensorflow/tensorflow/commit/33be22c65d86256e6826666662e40dbdfe70ee83"
+  ],
+  "PYSEC-2021-230": [
+    "https://github.com/tensorflow/tensorflow/commit/2c74674348a4708ced58ad6eb1b23354df8ee044"
+  ],
+  "PYSEC-2021-255": [
+    "https://github.com/tensorflow/tensorflow/commit/1dc6a7ce6e0b3e27a7ae650bfc05b195ca793f88"
+  ],
+  "PYSEC-2021-302": [
+    "https://github.com/tensorflow/tensorflow/commit/718721986aa137691ee23f03638867151f74935f"
+  ],
+  "PYSEC-2021-299": [
+    "https://github.com/tensorflow/tensorflow/commit/da857cfa0fde8f79ad0afdbc94e88b5d4bbec764"
+  ],
+  "PYSEC-2021-269": [
+    "https://github.com/tensorflow/tensorflow/commit/02cc160e29d20631de3859c6653184e3f876b9d7"
+  ],
+  "PYSEC-2021-178": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2021-211": [
+    "https://github.com/tensorflow/tensorflow/commit/a3d9f9be9ac2296615644061b40cefcee341dcc4"
+  ],
+  "PYSEC-2021-283": [
+    "https://github.com/tensorflow/tensorflow/commit/8a84f7a2b5a2b27ecf88d25bad9ac777cd2f7992"
+  ],
+  "PYSEC-2021-197": [
+    "https://github.com/tensorflow/tensorflow/commit/a84358aa12f0b1518e606095ab9cfddbf597c121"
+  ],
+  "PYSEC-2021-405": [
+    "https://github.com/tensorflow/tensorflow/commit/afac8158d43691661ad083f6dd9e56f327c1dcb7"
+  ],
+  "PYSEC-2021-193": [
+    "https://github.com/tensorflow/tensorflow/commit/4071d8e2f6c45c1955a811fee757ca2adbe462c1"
+  ],
+  "PYSEC-2021-402": [
+    "https://github.com/tensorflow/tensorflow/commit/701cfaca222a82afbeeb17496bd718baa65a67d2"
+  ],
+  "PYSEC-2021-266": [
+    "https://github.com/tensorflow/tensorflow/commit/8a6e874437670045e6c7dc6154c7412b4a2135e2"
+  ],
+  "PYSEC-2021-223": [
+    "https://github.com/tensorflow/tensorflow/commit/5f7975d09eac0f10ed8a17dbb6f5964977725adc"
+  ],
+  "PYSEC-2021-247": [
+    "https://github.com/tensorflow/tensorflow/commit/c5b0d5f8ac19888e46ca14b0e27562e7fbbee9a9"
+  ],
+  "PYSEC-2020-118": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2020-127": [
+    "https://github.com/tensorflow/tensorflow/commit/9a133d73ae4b4664d22bd1aa6d654fec13c52ee1"
+  ],
+  "PYSEC-2021-390": [
+    "https://github.com/tensorflow/tensorflow/commit/a871989d7b6c18cdebf2fb4f0e5c5b62fbc19edf"
+  ],
+  "PYSEC-2021-263": [
+    "https://github.com/tensorflow/tensorflow/commit/a2b743f6017d7b97af1fe49087ae15f0ac634373"
+  ],
+  "PYSEC-2021-415": [
+    "https://github.com/tensorflow/tensorflow/commit/aab9998916c2ffbd8f0592059fad352622f89cda"
+  ],
+  "PYSEC-2021-416": [
+    "https://github.com/tensorflow/tensorflow/commit/67bfd9feeecfb3c61d80f0e46d89c170fbee682b"
+  ],
+  "PYSEC-2021-191": [
+    "https://github.com/tensorflow/tensorflow/commit/da5ff2daf618591f64b2b62d9d9803951b945e9f"
+  ],
+  "PYSEC-2020-115": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-264": [
+    "https://github.com/tensorflow/tensorflow/commit/4aacb30888638da75023e6601149415b39763d76"
+  ],
+  "PYSEC-2021-271": [
+    "https://github.com/tensorflow/tensorflow/commit/7bdf50bb4f5c54a4997c379092888546c97c3ebd"
+  ],
+  "PYSEC-2021-420": [
+    "https://github.com/tensorflow/tensorflow/commit/8b202f08d52e8206af2bdb2112a62fafbc546ec7"
+  ],
+  "PYSEC-2021-175": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2021-403": [
+    "https://github.com/tensorflow/tensorflow/commit/a0d64445116c43cf46a5666bd4eee28e7a82f244"
+  ],
+  "PYSEC-2021-270": [
+    "https://github.com/tensorflow/tensorflow/commit/9728c60e136912a12d99ca56e106b7cce7af5986"
+  ],
+  "PYSEC-2021-304": [
+    "https://github.com/tensorflow/tensorflow/commit/537bc7c723439b9194a358f64d871dd326c18887"
+  ],
+  "PYSEC-2020-113": [
+    "https://github.com/tensorflow/tensorflow/commit/da8558533d925694483d2c136a9220d6d49d843c"
+  ],
+  "PYSEC-2021-250": [
+    "https://github.com/tensorflow/tensorflow/commit/14607c0707040d775e06b6817325640cb4b5864c"
+  ],
+  "PYSEC-2021-406": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2021-286": [
+    "https://github.com/tensorflow/tensorflow/commit/e84c975313e8e8e38bb2ea118196369c45c51378"
+  ],
+  "PYSEC-2021-199": [
+    "https://github.com/tensorflow/tensorflow/commit/1c56f53be0b722ca657cbc7df461ed676c8642a2"
+  ],
+  "PYSEC-2021-210": [
+    "https://github.com/tensorflow/tensorflow/commit/376c352a37ce5a68b721406dc7e77ac4b6cf483d"
+  ],
+  "PYSEC-2020-124": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-418": [
+    "https://github.com/tensorflow/tensorflow/commit/f410212e373eb2aec4c9e60bf3702eba99a38aba"
+  ],
+  "PYSEC-2021-218": [
+    "https://github.com/tensorflow/tensorflow/commit/b1b323042264740c398140da32e93fb9c2c9f33e"
+  ],
+  "PYSEC-2021-214": [
+    "https://github.com/tensorflow/tensorflow/commit/6fc9141f42f6a72180ecd24021c3e6b36165fe0d"
+  ],
+  "PYSEC-2021-162": [
+    "https://github.com/tensorflow/tensorflow/commit/2be2cdf3a123e231b16f766aa0e27d56b4606535"
+  ],
+  "PYSEC-2021-252": [
+    "https://github.com/tensorflow/tensorflow/commit/e07e1c3d26492c06f078c7e5bf2d138043e199c1"
+  ],
+  "PYSEC-2021-227": [
+    "https://github.com/tensorflow/tensorflow/commit/953f28dca13c92839ba389c055587cfe6c723578"
+  ],
+  "PYSEC-2021-409": [
+    "https://github.com/tensorflow/tensorflow/commit/05cbebd3c6bb8f517a158b0155debb8df79017ff"
+  ],
+  "PYSEC-2021-291": [
+    "https://github.com/tensorflow/tensorflow/commit/3a7362750d5c372420aa8f0caf7bf5b5c3d0f52d"
+  ],
+  "PYSEC-2021-232": [
+    "https://github.com/tensorflow/tensorflow/commit/106d8f4fb89335a2c52d7c895b7a7485465ca8d9"
+  ],
+  "PYSEC-2021-195": [
+    "https://github.com/tensorflow/tensorflow/commit/8ba6fa29cd8bf9cef9b718dc31c78c73081f5b31"
+  ],
+  "PYSEC-2021-208": [
+    "https://github.com/tensorflow/tensorflow/commit/79865b542f9ffdc9caeb255631f7c56f1d4b6517"
+  ],
+  "PYSEC-2021-171": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2021-394": [
+    "https://github.com/tensorflow/tensorflow/commit/f09caa532b6e1ac8d2aa61b7832c78c5b79300c6"
+  ],
+  "PYSEC-2020-253": [
+    "https://github.com/tensorflow/tensorflow/commit/49f73c55d56edffebde4bca4a407ad69c1cae433"
+  ],
+  "PYSEC-2024-37": [
+    "https://github.com/nonebot/nonebot2/pull/2509"
+  ],
+  "PYSEC-2017-101": [
+    "https://github.com/grpc/grpc/commit/6544a2d5d9ecdb64214da1d228886a7d15bbf5c7"
+  ],
+  "PYSEC-2023-113": [
+    "https://github.com/zopefoundation/Products.CMFCore/commit/40f03f43a60f28ca9485c8ef429efef729be54e5"
+  ],
+  "PYSEC-2021-375": [
+    "https://github.com/cobbler/cobbler/commit/d8f60bbf14a838c8c8a1dba98086b223e35fe70a"
+  ],
+  "PYSEC-2021-374": [
+    "https://github.com/cobbler/cobbler/commit/d8f60bbf14a838c8c8a1dba98086b223e35fe70a"
+  ],
+  "PYSEC-2022-177": [
+    "https://github.com/cobbler/cobbler/commit/9044aa990a94752fa5bd5a24051adde099280bfa"
+  ],
+  "PYSEC-2021-373": [
+    "https://github.com/cobbler/cobbler/commit/d8f60bbf14a838c8c8a1dba98086b223e35fe70a"
+  ],
+  "PYSEC-2021-385": [
+    "https://github.com/Morgan-Phoenix/EnroCrypt/commit/e652d56ac60eadfc26489ab83927af13a9b9d8ce"
+  ],
+  "PYSEC-2018-141": [
+    "https://github.com/Exiv2/exiv2/pull/518"
+  ],
+  "PYSEC-2024-107": [
+    "https://github.com/Exiv2/exiv2/pull/2337"
+  ],
+  "PYSEC-2023-233": [
+    "https://github.com/Exiv2/exiv2/commit/e884a0955359107f4031c74a07406df7e99929a5"
+  ],
+  "PYSEC-2024-106": [
+    "https://github.com/Exiv2/exiv2/pull/2337"
+  ],
+  "PYSEC-2018-142": [
+    "https://github.com/Exiv2/exiv2/pull/518"
+  ],
+  "PYSEC-2020-344": [
+    "https://github.com/Exiv2/exiv2/commit/a82098f4f90cd86297131b5663c3dec6a34470e8"
+  ],
+  "PYSEC-2021-427": [
+    "https://github.com/fredrik-johansson/mpmath/commit/46d44c3c8f3244017fe1eb102d564eb4ab8ef750"
+  ],
+  "PYSEC-2021-130": [
+    "https://github.com/jupyterlab/jupyterlab/commit/504825938c0abfa2fb8ff8d529308830a5ae42ed"
+  ],
+  "PYSEC-2021-59": [
+    "https://github.com/urllib3/urllib3/commit/8d65ea1ecf6e2cdc27d42124e587c1b83a3118b0"
+  ],
+  "PYSEC-2023-212": [
+    "https://github.com/urllib3/urllib3/commit/4e98d57809dacab1cbe625fddeec1a290c478ea9"
+  ],
+  "PYSEC-2021-108": [
+    "https://github.com/urllib3/urllib3/commit/2d4a3fee6de2fa45eb82169361918f759269b4ec"
+  ],
+  "PYSEC-2020-148": [
+    "https://github.com/urllib3/urllib3/commit/1dd69c5c5982fae7c87a620d487c2ebf7a6b436b"
+  ],
+  "PYSEC-2020-149": [
+    "https://github.com/urllib3/urllib3/commit/a74c9cfbaed9f811e7563cfc3dce894928e0221a"
+  ],
+  "PYSEC-2023-192": [
+    "https://github.com/urllib3/urllib3/commit/644124ecd0b6e417c527191f866daa05a5a2056d"
+  ],
+  "PYSEC-2023-207": [
+    "https://github.com/urllib3/urllib3/commit/adb358f8e06865406d1f05e581a16cbea2136fbc"
+  ],
+  "PYSEC-2024-60": [
+    "https://github.com/kjd/idna/commit/1d365e17e10d72d0b7876316fc7b9ca0eebdd38d"
+  ],
+  "PYSEC-2021-376": [
+    "https://github.com/theupdateframework/python-tuf/commit/4ad7ae48fda594b640139c3b7eae21ed5155a102"
+  ],
+  "PYSEC-2020-145": [
+    "https://github.com/theupdateframework/tuf/commit/3d342e648fbacdf43a13d7ba8886aaaf07334af7"
+  ],
+  "PYSEC-2022-43143": [
+    "https://github.com/OpenZeppelin/cairo-contracts/pull/387"
+  ],
+  "PYSEC-2024-154": [
+    "https://github.com/ultralytics/ultralytics/pull/18052"
+  ],
+  "PYSEC-2025-23": [
+    "https://github.com/ray-project/ray/commit/64a2e4010522d60b90c389634f24df77b603d85d"
+  ],
+  "PYSEC-2022-42995": [
+    "https://github.com/keylime/keylime/pull/1128"
+  ],
+  "PYSEC-2023-160": [
+    "https://github.com/keylime/keylime/commit/9e5ac9f25cd400b16d5969f531cee28290543f2a"
+  ],
+  "PYSEC-2023-128": [
+    "https://github.com/keylime/keylime/commit/95ce3d86bd2c53009108ffda2dcf553312d733db"
+  ],
+  "PYSEC-2022-184": [
+    "https://github.com/keylime/keylime/commit/bd5de712acdd77860e7dc58969181e16c7a8dc5d"
+  ],
+  "PYSEC-2023-62": [
+    "https://github.com/pallets/flask/commit/70f906c51ce49c485f1d355703e9cc3386b1cc2b"
+  ],
+  "PYSEC-2022-193": [
+    "https://github.com/Tethik/flask-session-captcha/commit/2811ae23a38d33b620fb7a07de8837c6d65c13e4"
+  ],
+  "PYSEC-2023-265": [
+    "https://github.com/apache/airflow/pull/34366"
+  ],
+  "PYSEC-2022-42983": [
+    "https://github.com/apache/airflow/pull/26635"
+  ],
+  "PYSEC-2022-42971": [
+    "https://github.com/apache/airflow/pull/27143"
+  ],
+  "PYSEC-2023-119": [
+    "https://github.com/apache/airflow/pull/32014"
+  ],
+  "PYSEC-2022-42982": [
+    "https://github.com/apache/airflow/pull/25960"
+  ],
+  "PYSEC-2023-204": [
+    "https://github.com/apache/airflow/pull/34712"
+  ],
+  "PYSEC-2024-189": [
+    "https://github.com/apache/airflow/pull/40475"
+  ],
+  "PYSEC-2023-267": [
+    "https://github.com/apache/airflow/pull/33932"
+  ],
+  "PYSEC-2023-202": [
+    "https://github.com/apache/airflow/pull/34355"
+  ],
+  "PYSEC-2024-195": [
+    "https://github.com/apache/airflow/pull/39550"
+  ],
+  "PYSEC-2023-266": [
+    "https://github.com/apache/airflow/pull/36026"
+  ],
+  "PYSEC-2023-218": [
+    "https://github.com/apache/airflow/pull/32261"
+  ],
+  "PYSEC-2024-190": [
+    "https://github.com/apache/airflow/pull/40522"
+  ],
+  "PYSEC-2024-181": [
+    "https://github.com/apache/airflow/pull/40933"
+  ],
+  "PYSEC-2022-42981": [
+    "https://github.com/apache/airflow/pull/22754"
+  ],
+  "PYSEC-2023-264": [
+    "https://github.com/apache/airflow/pull/35460"
+  ],
+  "PYSEC-2022-42984": [
+    "https://github.com/apache/airflow/pull/27576"
+  ],
+  "PYSEC-2023-152": [
+    "https://github.com/apache/airflow/pull/32052"
+  ],
+  "PYSEC-2023-203": [
+    "https://github.com/apache/airflow/pull/34366"
+  ],
+  "PYSEC-2024-66": [
+    "https://github.com/dbt-labs/dbt-core/commit/3c82a0296d227cb1be295356df314c11716f4ff6"
+  ],
+  "PYSEC-2023-65": [
+    "https://github.com/matrix-org/synapse/pull/13823"
+  ],
+  "PYSEC-2020-236": [
+    "https://github.com/matrix-org/synapse/commit/3ce2f303f15f6ac3dc352298972dc6e04d9b7a8b"
+  ],
+  "PYSEC-2021-131": [
+    "https://github.com/matrix-org/synapse/commit/30fba6210834a4ecd91badf0c8f3eb278b72e746"
+  ],
+  "PYSEC-2023-199": [
+    "https://github.com/matrix-org/synapse/pull/16360"
+  ],
+  "PYSEC-2023-67": [
+    "https://github.com/matrix-org/synapse/pull/14642"
+  ],
+  "PYSEC-2021-424": [
+    "https://github.com/matrix-org/synapse/commit/cb35df940a"
+  ],
+  "PYSEC-2023-185": [
+    "https://github.com/matrix-org/synapse/pull/16272"
+  ],
+  "PYSEC-2023-66": [
+    "https://github.com/matrix-org/synapse/pull/13723"
+  ],
+  "PYSEC-2023-85": [
+    "https://github.com/matrix-org/synapse/pull/15601"
+  ],
+  "PYSEC-2023-230": [
+    "https://github.com/matrix-org/synapse/commit/daec55e1fe120c564240c5386e77941372bf458f"
+  ],
+  "PYSEC-2021-436": [
+    "https://github.com/matrix-org/synapse/commit/91f2bd090"
+  ],
+  "PYSEC-2022-224": [
+    "https://github.com/matrix-org/synapse/commit/fa1308061802ac7b7d20e954ba7372c5ac292333"
+  ],
+  "PYSEC-2023-84": [
+    "https://github.com/matrix-org/synapse/pull/15624"
+  ],
+  "PYSEC-2021-425": [
+    "https://github.com/matrix-org/synapse/commit/cb35df940a"
+  ],
+  "PYSEC-2024-50": [
+    "https://github.com/element-hq/synapse/commit/55b0aa847a61774b6a3acdc4b177a20dc019f01a"
+  ],
+  "PYSEC-2021-135": [
+    "https://github.com/matrix-org/synapse/commit/03318a766cac9f8b053db2214d9c332a977d226c"
+  ],
+  "PYSEC-2021-132": [
+    "https://github.com/matrix-org/synapse/commit/ff5c4da1289cb5e097902b3e55b771be342c29d6"
+  ],
+  "PYSEC-2023-180": [
+    "https://github.com/matrix-org/synapse/pull/16327"
+  ],
+  "PYSEC-2021-134": [
+    "https://github.com/matrix-org/synapse/commit/e54746bdf7d5c831eabe4dcea76a7626f1de73df"
+  ],
+  "PYSEC-2021-133": [
+    "https://github.com/matrix-org/synapse/commit/e54746bdf7d5c831eabe4dcea76a7626f1de73df"
+  ],
+  "PYSEC-2022-288": [
+    "https://github.com/joblib/joblib/commit/b90f10efeb670a2cc877fb88ebb3f2019189e059"
+  ],
+  "PYSEC-2024-230": [
+    "https://github.com/certifi/python-certifi/commit/bd8153872e9c6fc98f4023df9c2deaffea2fa463"
+  ],
+  "PYSEC-2022-43152": [
+    "https://opendev.org/x/python-scciclient/commit/274dca0344b65b4ac113d3271d21c17e970a636c"
+  ],
+  "PYSEC-2020-144": [
+    "https://github.com/tortoise/tortoise-orm/commit/91c364053e0ddf77edc5442914c6f049512678b3"
+  ],
+  "PYSEC-2024-92": [
+    "https://github.com/micropython/micropython/commit/4bed614e707c0644c06e117f848fa12605c711cd"
+  ],
+  "PYSEC-2024-91": [
+    "https://github.com/micropython/micropython/commit/29943546343c92334e8518695a11fc0e2ceea68b"
+  ],
+  "PYSEC-2023-256": [
+    "https://github.com/jimmo/micropython/commit/8b24aa36ba978eafc6114b6798b47b7bfecdca26"
+  ],
+  "PYSEC-2024-87": [
+    "https://github.com/micropython/micropython/commit/908ab1ceca15ee6fd0ef82ca4cba770a3ec41894"
+  ],
+  "PYSEC-2021-838": [
+    "https://github.com/inveniosoftware/invenio-drafts-resources/commit/039b0cff1ad4b952000f4d8c3a93f347108b6626"
+  ],
+  "PYSEC-2023-58": [
+    "https://github.com/pallets/werkzeug/commit/517cac5a804e8c4dc4ed038bb20dacd038e7a9f1"
+  ],
+  "PYSEC-2019-140": [
+    "https://github.com/pallets/werkzeug/commit/00bc43b1672e662e5e3b8cecd79e67fc968fa246"
+  ],
+  "PYSEC-2023-221": [
+    "https://github.com/pallets/werkzeug/commit/f3c803b3ade485a45f12b6d6617595350c0f03e2"
+  ],
+  "PYSEC-2023-57": [
+    "https://github.com/pallets/werkzeug/commit/cf275f42acad1b5950c50ffe8ef58fe62cdce028"
+  ],
+  "PYSEC-2022-203": [
+    "https://github.com/pallets/werkzeug/commit/9a3a981d70d2e9ec3344b5192f86fcaf3210cd85"
+  ],
+  "PYSEC-2021-325": [
+    "https://github.com/python-restx/flask-restx/commit/bab31e085f355dd73858fd3715f7ed71849656da"
+  ],
+  "PYSEC-2024-48": [
+    "https://github.com/psf/black/commit/f00093672628d212b8965a8993cee8bedf5fe9b8"
+  ],
+  "PYSEC-2024-6": [
+    "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/pull/3",
+    "https://github.com/casework/CASE-Utilities-Python/commit/00864cd12de7c50d882dd1a74915d32e939c25f9"
+  ],
+  "PYSEC-2024-117": [
+    "https://github.com/man-group/dtale/commit/32bd6fb4a63de779ff1e51823a456865ea3cbd13"
+  ],
+  "PYSEC-2023-179": [
+    "https://github.com/dgilland/pydash/commit/6ff0831ad285fff937cafd2a853f20cc9ae92021"
+  ],
+  "PYSEC-2024-186": [
+    "https://github.com/zopefoundation/RestrictedPython/commit/d701cc36cccac36b21fa200f1f2d1945a9a215e6"
+  ],
+  "PYSEC-2023-159": [
+    "https://github.com/zopefoundation/RestrictedPython/commit/4134aedcff17c977da7717693ed89ce56d54c120"
+  ],
+  "PYSEC-2023-118": [
+    "https://github.com/zopefoundation/RestrictedPython/commit/c8eca66ae49081f0016d2e1f094c3d72095ef531"
+  ],
+  "PYSEC-2021-97": [
+    "https://github.com/nvbn/thefuck/commit/e343c577cd7da4d304b837d4a07ab4df1e023092"
+  ],
+  "PYSEC-2025-22": [
+    "https://github.com/mljar/plotai/commit/bdcfb13484f0b85703a4c1ddfd71cb21840e7fde"
+  ],
+  "PYSEC-2023-182": [
+    "https://github.com/opencv/opencv/pull/24274"
+  ],
+  "PYSEC-2024-222": [
+    "https://github.com/onnx/onnx/commit/66b7fb630903fdcf3e83b6b6d56d82e904264a20"
+  ],
+  "PYSEC-2023-38": [
+    "https://github.com/onnx/onnx/commit/f369b0e859024095d721f1d1612da5a8fa38988d"
+  ],
+  "PYSEC-2024-223": [
+    "https://github.com/onnx/onnx/commit/08a399ba75a805b7813ab8936b91d0e274b08287"
+  ],
+  "PYSEC-2022-43175": [
+    "https://github.com/openedx/xblock-drag-and-drop-v2/pull/295#issuecomment-1277693864"
+  ],
+  "PYSEC-2023-241": [
+    "https://github.com/piccolo-orm/piccolo/commit/82679eb8cd1449cf31d87c9914a072e70168b6eb"
+  ],
+  "PYSEC-2023-173": [
+    "https://github.com/piccolo-orm/piccolo/commit/edcfe3568382922ba3e3b65896e6e7272f972261"
+  ],
+  "PYSEC-2021-64": [
+    "https://github.com/carltongibson/django-filter/commit/340cf7a23a2b3dcd7183f6a0d6c383e85b130d2b"
+  ],
+  "PYSEC-2021-463": [
+    "https://github.com/tensorflow/tensorflow/commit/efea03b38fb8d3b81762237dc85e579cc5fc6e87"
+  ],
+  "PYSEC-2021-484": [
+    "https://github.com/tensorflow/tensorflow/commit/4071d8e2f6c45c1955a811fee757ca2adbe462c1"
+  ],
+  "PYSEC-2021-559": [
+    "https://github.com/tensorflow/tensorflow/commit/c283e542a3f422420cfdb332414543b62fc4e4a5"
+  ],
+  "PYSEC-2021-448": [
+    "https://github.com/tensorflow/tensorflow/commit/8f37b52e1320d8d72a9529b2468277791a261197"
+  ],
+  "PYSEC-2022-85": [
+    "https://github.com/tensorflow/tensorflow/commit/b9bd6cfd1c50e6807846af9a86f9b83cafc9c8ae"
+  ],
+  "PYSEC-2021-548": [
+    "https://github.com/tensorflow/tensorflow/commit/87158f43f05f2720a374f3e6d22a7aaa3a33f750"
+  ],
+  "PYSEC-2021-464": [
+    "https://github.com/tensorflow/tensorflow/commit/a324ac84e573fba362a5e53d4e74d5de6729933e"
+  ],
+  "PYSEC-2021-589": [
+    "https://github.com/tensorflow/tensorflow/commit/578e634b4f1c1c684d4b4294f9e5281b2133b3ed"
+  ],
+  "PYSEC-2022-77": [
+    "https://github.com/tensorflow/tensorflow/commit/b51b82fe65ebace4475e3c54eb089c18a4403f1c"
+  ],
+  "PYSEC-2021-587": [
+    "https://github.com/tensorflow/tensorflow/commit/136b51f10903e044308cf77117c0ed9871350475"
+  ],
+  "PYSEC-2021-558": [
+    "https://github.com/tensorflow/tensorflow/commit/96f364a1ca3009f98980021c4b32be5fdcca33a1"
+  ],
+  "PYSEC-2022-50": [
+    "https://github.com/tensorflow/tensorflow/commit/23968a8bf65b009120c43b5ebcceaf52dbc9e943"
+  ],
+  "PYSEC-2021-521": [
+    "https://github.com/tensorflow/tensorflow/commit/2c74674348a4708ced58ad6eb1b23354df8ee044"
+  ],
+  "PYSEC-2022-62": [
+    "https://github.com/tensorflow/tensorflow/commit/6f4d3e8139ec724dbbcb40505891c81dd1052c4a"
+  ],
+  "PYSEC-2021-586": [
+    "https://github.com/tensorflow/tensorflow/commit/d7de67733925de196ec8863a33445b73f9562d1d"
+  ],
+  "PYSEC-2021-553": [
+    "https://github.com/tensorflow/tensorflow/commit/4923de56ec94fff7770df259ab7f2288a74feb41"
+  ],
+  "PYSEC-2021-458": [
+    "https://github.com/tensorflow/tensorflow/commit/e6a7c7cc18c3aaad1ae0872cb0a959f5c923d2bd"
+  ],
+  "PYSEC-2021-540": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2021-585": [
+    "https://github.com/tensorflow/tensorflow/commit/a4e138660270e7599793fa438cd7b2fc2ce215a6"
+  ],
+  "PYSEC-2020-303": [
+    "https://github.com/tensorflow/tensorflow/commit/5ac1b9e24ff6afc465756edf845d2e9660bd34bf"
+  ],
+  "PYSEC-2021-572": [
+    "https://github.com/tensorflow/tensorflow/commit/93f428fd1768df147171ed674fee1fc5ab8309ec"
+  ],
+  "PYSEC-2021-511": [
+    "https://github.com/tensorflow/tensorflow/commit/6972f9dfe325636b3db4e0bc517ee22a159365c0"
+  ],
+  "PYSEC-2021-542": [
+    "https://github.com/tensorflow/tensorflow/commit/698e01511f62a3c185754db78ebce0eee1f0184d"
+  ],
+  "PYSEC-2021-532": [
+    "https://github.com/tensorflow/tensorflow/commit/5117e0851348065ed59c991562c0ec80d9193db2"
+  ],
+  "PYSEC-2021-500": [
+    "https://github.com/tensorflow/tensorflow/commit/f7cc8755ac6683131fdfa7a8a121f9d7a9dec6fb"
+  ],
+  "PYSEC-2021-496": [
+    "https://github.com/tensorflow/tensorflow/commit/5e52ef5a461570cfb68f3bdbbebfe972cb4e0fd8"
+  ],
+  "PYSEC-2020-270": [
+    "https://github.com/tensorflow/tensorflow/commit/da8558533d925694483d2c136a9220d6d49d843c"
+  ],
+  "PYSEC-2021-617": [
+    "https://github.com/tensorflow/tensorflow/commit/5c8c9a8bfe750f9743d0c859bae112060b216f5c"
+  ],
+  "PYSEC-2022-92": [
+    "https://github.com/tensorflow/tensorflow/commit/a7c02f1a9bbc35473969618a09ee5f9f5d3e52d9"
+  ],
+  "PYSEC-2021-608": [
+    "https://github.com/tensorflow/tensorflow/commit/9294094df6fea79271778eb7e7ae1bad8b5ef98f"
+  ],
+  "PYSEC-2020-299": [
+    "https://github.com/tensorflow/tensorflow/commit/c1e1fc899ad5f8c725dcbb6470069890b5060bc7"
+  ],
+  "PYSEC-2021-552": [
+    "https://github.com/tensorflow/tensorflow/commit/9e82dce6e6bd1f36a57e08fa85af213e2b2f2622"
+  ],
+  "PYSEC-2021-603": [
+    "https://github.com/tensorflow/tensorflow/commit/ee119d4a498979525046fba1c3dd3f13a039fbb1"
+  ],
+  "PYSEC-2022-80": [
+    "https://github.com/tensorflow/tensorflow/commit/5b491cd5e41ad63735161cec9c2a568172c8b6a3"
+  ],
+  "PYSEC-2021-486": [
+    "https://github.com/tensorflow/tensorflow/commit/8ba6fa29cd8bf9cef9b718dc31c78c73081f5b31"
+  ],
+  "PYSEC-2022-100": [
+    "https://github.com/tensorflow/tensorflow/commit/448a16182065bd08a202d9057dd8ca541e67996c"
+  ],
+  "PYSEC-2021-623": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2021-519": [
+    "https://github.com/tensorflow/tensorflow/commit/9c1dc920d8ffb4893d6c9d27d1f039607b326743"
+  ],
+  "PYSEC-2021-480": [
+    "https://github.com/tensorflow/tensorflow/commit/704866eabe03a9aeda044ec91a8d0c83fc1ebdbe"
+  ],
+  "PYSEC-2021-449": [
+    "https://github.com/tensorflow/tensorflow/commit/c57c0b9f3a4f8684f3489dd9a9ec627ad8b599f5"
+  ],
+  "PYSEC-2021-475": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2021-444": [
+    "https://github.com/tensorflow/tensorflow/commit/b055b9c474cd376259dde8779908f9eeaf097d93"
+  ],
+  "PYSEC-2021-635": [
+    "https://github.com/tensorflow/tensorflow/commit/f410212e373eb2aec4c9e60bf3702eba99a38aba"
+  ],
+  "PYSEC-2021-546": [
+    "https://github.com/tensorflow/tensorflow/commit/1dc6a7ce6e0b3e27a7ae650bfc05b195ca793f88"
+  ],
+  "PYSEC-2021-440": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-573": [
+    "https://github.com/tensorflow/tensorflow/commit/e86605c0a336c088b638da02135ea6f9f6753618"
+  ],
+  "PYSEC-2021-616": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2021-523": [
+    "https://github.com/tensorflow/tensorflow/commit/106d8f4fb89335a2c52d7c895b7a7485465ca8d9"
+  ],
+  "PYSEC-2021-574": [
+    "https://github.com/tensorflow/tensorflow/commit/8a84f7a2b5a2b27ecf88d25bad9ac777cd2f7992"
+  ],
+  "PYSEC-2021-571": [
+    "https://github.com/tensorflow/tensorflow/commit/ff8894044dfae5568ecbf2ed514c1a37dc394f1b"
+  ],
+  "PYSEC-2021-543": [
+    "https://github.com/tensorflow/tensorflow/commit/e07e1c3d26492c06f078c7e5bf2d138043e199c1"
+  ],
+  "PYSEC-2021-503": [
+    "https://github.com/tensorflow/tensorflow/commit/ecf768cbe50cedc0a45ce1ee223146a3d3d26d23"
+  ],
+  "PYSEC-2021-565": [
+    "https://github.com/tensorflow/tensorflow/commit/5ecec9c6fbdbc6be03295685190a45e7eee726ab"
+  ],
+  "PYSEC-2021-490": [
+    "https://github.com/tensorflow/tensorflow/commit/1c56f53be0b722ca657cbc7df461ed676c8642a2"
+  ],
+  "PYSEC-2021-580": [
+    "https://github.com/tensorflow/tensorflow/commit/2e0ee46f1a47675152d3d865797a18358881d7a6"
+  ],
+  "PYSEC-2021-476": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2021-445": [
+    "https://github.com/tensorflow/tensorflow/commit/799f835a3dfa00a4d852defa29b15841eea9d64f"
+  ],
+  "PYSEC-2021-568": [
+    "https://github.com/tensorflow/tensorflow/commit/01cff3f986259d661103412a20745928c727326f"
+  ],
+  "PYSEC-2021-462": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2021-452": [
+    "https://github.com/tensorflow/tensorflow/commit/fca9874a9b42a2134f907d2fb46ab774a831404a"
+  ],
+  "PYSEC-2021-467": [
+    "https://github.com/tensorflow/tensorflow/commit/4f663d4b8f0bec1b48da6fa091a7d29609980fa4"
+  ],
+  "PYSEC-2021-529": [
+    "https://github.com/tensorflow/tensorflow/commit/4253f96a58486ffe84b61c0415bb234a4632ee73"
+  ],
+  "PYSEC-2022-65": [
+    "https://github.com/tensorflow/tensorflow/commit/e5b0eec199c2d03de54fd6a7fd9275692218e2bc"
+  ],
+  "PYSEC-2021-512": [
+    "https://github.com/tensorflow/tensorflow/commit/4c0ee937c0f61c4fc5f5d32d9bb4c67428012a60"
+  ],
+  "PYSEC-2021-451": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2022-63": [
+    "https://github.com/tensorflow/tensorflow/commit/53b0dd6dc5957652f35964af16b892ec9af4a559"
+  ],
+  "PYSEC-2021-494": [
+    "https://github.com/tensorflow/tensorflow/commit/3f6fe4dfef6f57e768260b48166c27d148f3015f"
+  ],
+  "PYSEC-2021-502": [
+    "https://github.com/tensorflow/tensorflow/commit/a3d9f9be9ac2296615644061b40cefcee341dcc4"
+  ],
+  "PYSEC-2021-844": [
+    "https://github.com/tensorflow/tensorflow/commit/e9c81c1e1a9cd8dd31f4e83676cab61b60658429"
+  ],
+  "PYSEC-2021-488": [
+    "https://github.com/tensorflow/tensorflow/commit/a84358aa12f0b1518e606095ab9cfddbf597c121"
+  ],
+  "PYSEC-2020-280": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-545": [
+    "https://github.com/tensorflow/tensorflow/commit/890f7164b70354c57d40eda52dcdd7658677c09f"
+  ],
+  "PYSEC-2021-556": [
+    "https://github.com/tensorflow/tensorflow/commit/482da92095c4d48f8784b1f00dda4f81c28d2988"
+  ],
+  "PYSEC-2021-633": [
+    "https://github.com/tensorflow/tensorflow/commit/67bfd9feeecfb3c61d80f0e46d89c170fbee682b"
+  ],
+  "PYSEC-2021-601": [
+    "https://github.com/tensorflow/tensorflow/commit/15691e456c7dc9bd6be203b09765b063bf4a380c"
+  ],
+  "PYSEC-2022-64": [
+    "https://github.com/tensorflow/tensorflow/commit/2b7100d6cdff36aa21010a82269bc05a6d1cc74a"
+  ],
+  "PYSEC-2021-527": [
+    "https://github.com/tensorflow/tensorflow/commit/b22786e7e9b7bdb6a56936ff29cc7e9968d7bc1d"
+  ],
+  "PYSEC-2020-300": [
+    "https://github.com/tensorflow/tensorflow/commit/8b5b9dc96666a3a5d27fad7179ff215e3b74b67c"
+  ],
+  "PYSEC-2021-567": [
+    "https://github.com/tensorflow/tensorflow/commit/bc9c546ce7015c57c2f15c168b3d9201de679a1d"
+  ],
+  "PYSEC-2022-95": [
+    "https://github.com/tensorflow/tensorflow/commit/3d89911481ba6ebe8c88c1c0b595412121e6c645"
+  ],
+  "PYSEC-2022-70": [
+    "https://github.com/tensorflow/tensorflow/commit/6c0b2b70eeee588591680f5b7d5d38175fd7cdf6"
+  ],
+  "PYSEC-2021-637": [
+    "https://github.com/tensorflow/tensorflow/commit/8b202f08d52e8206af2bdb2112a62fafbc546ec7"
+  ],
+  "PYSEC-2021-487": [
+    "https://github.com/tensorflow/tensorflow/commit/51300ba1cc2f487aefec6e6631fef03b0e08b298"
+  ],
+  "PYSEC-2021-473": [
+    "https://github.com/tensorflow/tensorflow/commit/1e922ccdf6bf46a3a52641f99fd47d54c1decd13"
+  ],
+  "PYSEC-2022-49": [
+    "https://github.com/tensorflow/tensorflow/commit/3218043d6d3a019756607643cf65574fbfef5d7a"
+  ],
+  "PYSEC-2022-96": [
+    "https://github.com/tensorflow/tensorflow/commit/0aaaae6eca5a7175a193696383f582f53adab23f"
+  ],
+  "PYSEC-2021-583": [
+    "https://github.com/tensorflow/tensorflow/commit/42459e4273c2e47a3232cc16c4f4fff3b3a35c38"
+  ],
+  "PYSEC-2021-450": [
+    "https://github.com/tensorflow/tensorflow/commit/311403edbc9816df80274bd1ea8b3c0c0f22c3fa"
+  ],
+  "PYSEC-2020-273": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-569": [
+    "https://github.com/tensorflow/tensorflow/commit/1071f554dbd09f7e101324d366eec5f4fe5a3ece"
+  ],
+  "PYSEC-2021-631": [
+    "https://github.com/tensorflow/tensorflow/commit/25d622ffc432acc736b14ca3904177579e733cc6"
+  ],
+  "PYSEC-2021-629": [
+    "https://github.com/tensorflow/tensorflow/commit/ca38dab9d3ee66c5de06f11af9a4b1200da5ef75"
+  ],
+  "PYSEC-2021-453": [
+    "https://github.com/tensorflow/tensorflow/commit/2be2cdf3a123e231b16f766aa0e27d56b4606535"
+  ],
+  "PYSEC-2022-55": [
+    "https://github.com/tensorflow/tensorflow/commit/08d7b00c0a5a20926363849f611729f53f3ec022"
+  ],
+  "PYSEC-2021-636": [
+    "https://github.com/tensorflow/tensorflow/commit/3712a2d3455e6ccb924daa5724a3652a86f6b585"
+  ],
+  "PYSEC-2021-555": [
+    "https://github.com/tensorflow/tensorflow/commit/4aacb30888638da75023e6601149415b39763d76"
+  ],
+  "PYSEC-2020-298": [
+    "https://github.com/tensorflow/tensorflow/commit/ebc70b7a592420d3d2f359e4b1694c236b82c7ae"
+  ],
+  "PYSEC-2021-483": [
+    "https://github.com/tensorflow/tensorflow/commit/1a2a87229d1d61e23a39373777c056161eb4084d"
+  ],
+  "PYSEC-2021-499": [
+    "https://github.com/tensorflow/tensorflow/commit/79865b542f9ffdc9caeb255631f7c56f1d4b6517"
+  ],
+  "PYSEC-2021-626": [
+    "https://github.com/tensorflow/tensorflow/commit/05cbebd3c6bb8f517a158b0155debb8df79017ff"
+  ],
+  "PYSEC-2021-544": [
+    "https://github.com/tensorflow/tensorflow/commit/e6340f0665d53716ef3197ada88936c2a5f7a2d3"
+  ],
+  "PYSEC-2022-86": [
+    "https://github.com/tensorflow/tensorflow/commit/4f38b1ac8e42727e18a2f0bde06d3bee8e77b250"
+  ],
+  "PYSEC-2021-612": [
+    "https://github.com/tensorflow/tensorflow/commit/1b0e0ec27e7895b9985076eab32445026ae5ca94"
+  ],
+  "PYSEC-2021-582": [
+    "https://github.com/tensorflow/tensorflow/commit/3a7362750d5c372420aa8f0caf7bf5b5c3d0f52d"
+  ],
+  "PYSEC-2022-56": [
+    "https://github.com/tensorflow/tensorflow/commit/e3749a6d5d1e8d11806d4a2e9cc3123d1a90b75e"
+  ],
+  "PYSEC-2021-621": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2022-71": [
+    "https://github.com/tensorflow/tensorflow/commit/f0147751fd5d2ff23251149ebad9af9f03010732"
+  ],
+  "PYSEC-2021-611": [
+    "https://github.com/tensorflow/tensorflow/commit/f09caa532b6e1ac8d2aa61b7832c78c5b79300c6"
+  ],
+  "PYSEC-2021-492": [
+    "https://github.com/tensorflow/tensorflow/commit/f4c364a5d6880557f6f5b6eb5cee2c407f0186b3"
+  ],
+  "PYSEC-2020-285": [
+    "https://github.com/tensorflow/tensorflow/commit/0462de5b544ed4731aa2fb23946ac22c01856b80"
+  ],
+  "PYSEC-2021-478": [
+    "https://github.com/tensorflow/tensorflow/commit/548b5eaf23685d86f722233d8fbc21d0a4aecb96"
+  ],
+  "PYSEC-2022-61": [
+    "https://github.com/tensorflow/tensorflow/commit/7019ce4f68925fd01cdafde26f8d8c938f47e6f9"
+  ],
+  "PYSEC-2022-69": [
+    "https://github.com/tensorflow/tensorflow/commit/6364463d6f5b6254cac3d6aedf999b6a96225038"
+  ],
+  "PYSEC-2021-510": [
+    "https://github.com/tensorflow/tensorflow/commit/5899741d0421391ca878da47907b1452f06aaf1b"
+  ],
+  "PYSEC-2021-588": [
+    "https://github.com/tensorflow/tensorflow/commit/8a793b5d7f59e37ac7f3cd0954a750a2fe76bad4"
+  ],
+  "PYSEC-2022-79": [
+    "https://github.com/tensorflow/tensorflow/commit/8a513cec4bec15961fbfdedcaa5376522980455c"
+  ],
+  "PYSEC-2021-482": [
+    "https://github.com/tensorflow/tensorflow/commit/da5ff2daf618591f64b2b62d9d9803951b945e9f"
+  ],
+  "PYSEC-2021-599": [
+    "https://github.com/tensorflow/tensorflow/commit/dfa22b348b70bb89d6d6ec0ff53973bacb4f4695"
+  ],
+  "PYSEC-2020-297": [
+    "https://github.com/tensorflow/tensorflow/commit/ace0c15a22f7f054abcc1f53eabbcb0a1239a9e2"
+  ],
+  "PYSEC-2022-53": [
+    "https://github.com/tensorflow/tensorflow/commit/58b34c6c8250983948b5a781b426f6aa01fd47af"
+  ],
+  "PYSEC-2021-578": [
+    "https://github.com/tensorflow/tensorflow/commit/9e62869465573cb2d9b5053f1fa02a81fce21d69"
+  ],
+  "PYSEC-2021-607": [
+    "https://github.com/tensorflow/tensorflow/commit/a871989d7b6c18cdebf2fb4f0e5c5b62fbc19edf"
+  ],
+  "PYSEC-2021-591": [
+    "https://github.com/tensorflow/tensorflow/commit/23d6383eb6c14084a8fc3bdf164043b974818012"
+  ],
+  "PYSEC-2021-619": [
+    "https://github.com/tensorflow/tensorflow/commit/701cfaca222a82afbeeb17496bd718baa65a67d2"
+  ],
+  "PYSEC-2021-501": [
+    "https://github.com/tensorflow/tensorflow/commit/376c352a37ce5a68b721406dc7e77ac4b6cf483d"
+  ],
+  "PYSEC-2020-272": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2022-57": [
+    "https://github.com/tensorflow/tensorflow/commit/f68fdab93fb7f4ddb4eb438c8fe052753c9413e8"
+  ],
+  "PYSEC-2022-82": [
+    "https://github.com/tensorflow/tensorflow/commit/ef1d027be116f25e25bb94a60da491c2cf55bd0b"
+  ],
+  "PYSEC-2021-547": [
+    "https://github.com/tensorflow/tensorflow/commit/82e6203221865de4008445b13c69b6826d2b28d9"
+  ],
+  "PYSEC-2022-93": [
+    "https://github.com/tensorflow/tensorflow/commit/e746adbfcfee15e9cfdb391ff746c765b99bdf9b"
+  ],
+  "PYSEC-2021-469": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2021-533": [
+    "https://github.com/tensorflow/tensorflow/commit/7c8cc4ec69cd348e44ad6a2699057ca88faad3e5"
+  ],
+  "PYSEC-2021-624": [
+    "https://github.com/tensorflow/tensorflow/commit/d3738dd70f1c9ceb547258cbb82d853da8771850"
+  ],
+  "PYSEC-2022-91": [
+    "https://github.com/tensorflow/tensorflow/commit/c2426bba00a01de6913738df8fa78e0215fcce02"
+  ],
+  "PYSEC-2021-479": [
+    "https://github.com/tensorflow/tensorflow/commit/480641e3599775a8895254ffbc0fc45621334f68"
+  ],
+  "PYSEC-2021-549": [
+    "https://github.com/tensorflow/tensorflow/commit/d9204be9f49520cdaaeb2541d1dc5187b23f31d9"
+  ],
+  "PYSEC-2021-610": [
+    "https://github.com/tensorflow/tensorflow/commit/874bda09e6702cd50bac90b453b50bcc65b2769e"
+  ],
+  "PYSEC-2020-278": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2022-67": [
+    "https://github.com/tensorflow/tensorflow/commit/a1e1511dde36b3f8aa27a6ec630838e7ea40e091"
+  ],
+  "PYSEC-2021-554": [
+    "https://github.com/tensorflow/tensorflow/commit/a2b743f6017d7b97af1fe49087ae15f0ac634373"
+  ],
+  "PYSEC-2021-576": [
+    "https://github.com/tensorflow/tensorflow/commit/6da6620efad397c85493b8f8667b821403516708"
+  ],
+  "PYSEC-2020-290": [
+    "https://github.com/tensorflow/tensorflow/commit/d58c96946b2880991d63d1dacacb32f0a4dfa453"
+  ],
+  "PYSEC-2021-446": [
+    "https://github.com/tensorflow/tensorflow/commit/ff70c47a396ef1e3cb73c90513da4f5cb71bebba"
+  ],
+  "PYSEC-2020-301": [
+    "https://github.com/tensorflow/tensorflow/commit/14755416e364f17fb1870882fa778c7fec7f16e3"
+  ],
+  "PYSEC-2021-596": [
+    "https://github.com/tensorflow/tensorflow/commit/1e206baedf8bef0334cca3eb92bab134ef525a28"
+  ],
+  "PYSEC-2021-570": [
+    "https://github.com/tensorflow/tensorflow/commit/f2a673bd34f0d64b8e40a551ac78989d16daad09"
+  ],
+  "PYSEC-2022-60": [
+    "https://github.com/tensorflow/tensorflow/commit/965b97e4a9650495cda5a8c210ef6684b4b9eceb"
+  ],
+  "PYSEC-2022-68": [
+    "https://github.com/tensorflow/tensorflow/commit/a4e401da71458d253b05e41f28637b65baf64be4"
+  ],
+  "PYSEC-2021-530": [
+    "https://github.com/tensorflow/tensorflow/commit/cbda3c6b2dbbd3fbdc482ff8c0170a78ec2e97d0"
+  ],
+  "PYSEC-2021-566": [
+    "https://github.com/tensorflow/tensorflow/commit/ac117ee8a8ea57b73d34665cdf00ef3303bc0b11"
+  ],
+  "PYSEC-2022-74": [
+    "https://github.com/tensorflow/tensorflow/commit/c2b31ff2d3151acb230edc3f5b1832d2c713a9e0"
+  ],
+  "PYSEC-2021-485": [
+    "https://github.com/tensorflow/tensorflow/commit/7f283ff806b2031f407db64c4d3edcda8fb9f9f5"
+  ],
+  "PYSEC-2021-514": [
+    "https://github.com/tensorflow/tensorflow/commit/5f7975d09eac0f10ed8a17dbb6f5964977725adc"
+  ],
+  "PYSEC-2020-279": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-470": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2021-528": [
+    "https://github.com/tensorflow/tensorflow/commit/3ebedd7e345453d68e279cfc3e4072648e5e12e5"
+  ],
+  "PYSEC-2021-579": [
+    "https://github.com/tensorflow/tensorflow/commit/be7a4de6adfbd303ce08be4332554dff70362612"
+  ],
+  "PYSEC-2020-288": [
+    "https://github.com/tensorflow/tensorflow/commit/8ee24e7949a203d234489f9da2c5bf45a7d5157d"
+  ],
+  "PYSEC-2021-505": [
+    "https://github.com/tensorflow/tensorflow/commit/6fc9141f42f6a72180ecd24021c3e6b36165fe0d"
+  ],
+  "PYSEC-2021-584": [
+    "https://github.com/tensorflow/tensorflow/commit/532f5c5a547126c634fefd43bbad1dc6417678ac"
+  ],
+  "PYSEC-2022-52": [
+    "https://github.com/tensorflow/tensorflow/commit/37c01fb5e25c3d80213060460196406c43d31995"
+  ],
+  "PYSEC-2021-516": [
+    "https://github.com/tensorflow/tensorflow/commit/801c1c6be5324219689c98e1bd3e0ca365ee834d"
+  ],
+  "PYSEC-2021-622": [
+    "https://github.com/tensorflow/tensorflow/commit/afac8158d43691661ad083f6dd9e56f327c1dcb7"
+  ],
+  "PYSEC-2021-560": [
+    "https://github.com/tensorflow/tensorflow/commit/02cc160e29d20631de3859c6653184e3f876b9d7"
+  ],
+  "PYSEC-2022-102": [
+    "https://github.com/tensorflow/tensorflow/commit/35f0fabb4c178253a964d7aabdbb15c6a398b69a"
+  ],
+  "PYSEC-2021-459": [
+    "https://github.com/tensorflow/tensorflow/commit/26eb323554ffccd173e8a79a8c05c15b685ae4d1"
+  ],
+  "PYSEC-2022-58": [
+    "https://github.com/tensorflow/tensorflow/commit/f57315566d7094f322b784947093406c2aea0d7d"
+  ],
+  "PYSEC-2022-98": [
+    "https://github.com/tensorflow/tensorflow/commit/0a365c029e437be0349c31f8d4c9926b69fa3fa1"
+  ],
+  "PYSEC-2021-593": [
+    "https://github.com/tensorflow/tensorflow/commit/718721986aa137691ee23f03638867151f74935f"
+  ],
+  "PYSEC-2021-538": [
+    "https://github.com/tensorflow/tensorflow/commit/c5b0d5f8ac19888e46ca14b0e27562e7fbbee9a9"
+  ],
+  "PYSEC-2021-524": [
+    "https://github.com/tensorflow/tensorflow/commit/f61c57bd425878be108ec787f4d96390579fb83e"
+  ],
+  "PYSEC-2021-457": [
+    "https://github.com/tensorflow/tensorflow/commit/f851613f8f0fb0c838d160ced13c134f778e3ce7"
+  ],
+  "PYSEC-2022-103": [
+    "https://github.com/tensorflow/tensorflow/commit/e21af685e1828f7ca65038307df5cc06de4479e8"
+  ],
+  "PYSEC-2021-508": [
+    "https://github.com/tensorflow/tensorflow/commit/32fdcbff9d06d010d908fcc4bd4b36eb3ce15925"
+  ],
+  "PYSEC-2021-534": [
+    "https://github.com/tensorflow/tensorflow/commit/ae2daeb45abfe2c6dda539cf8d0d6f653d3ef412"
+  ],
+  "PYSEC-2020-269": [
+    "https://github.com/tensorflow/tensorflow/commit/49f73c55d56edffebde4bca4a407ad69c1cae433"
+  ],
+  "PYSEC-2022-66": [
+    "https://github.com/tensorflow/tensorflow/commit/8c6f391a2282684a25cbfec7687bd5d35261a209"
+  ],
+  "PYSEC-2021-441": [
+    "https://github.com/tensorflow/tensorflow/commit/030af767d357d1b4088c4a25c72cb3906abac489"
+  ],
+  "PYSEC-2021-634": [
+    "https://github.com/tensorflow/tensorflow/commit/68867bf01239d9e1048f98cbad185bf4761bedd3"
+  ],
+  "PYSEC-2021-495": [
+    "https://github.com/tensorflow/tensorflow/commit/7ae2af34087fb4b5c8915279efd03da3b81028bc"
+  ],
+  "PYSEC-2020-287": [
+    "https://github.com/tensorflow/tensorflow/commit/2d88f470dea2671b430884260f3626b1fe99830a"
+  ],
+  "PYSEC-2020-274": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2022-75": [
+    "https://github.com/tensorflow/tensorflow/commit/97282c6d0d34476b6ba033f961590b783fa184cd"
+  ],
+  "PYSEC-2020-283": [
+    "https://github.com/tensorflow/tensorflow/commit/33be22c65d86256e6826666662e40dbdfe70ee83"
+  ],
+  "PYSEC-2021-562": [
+    "https://github.com/tensorflow/tensorflow/commit/7bdf50bb4f5c54a4997c379092888546c97c3ebd"
+  ],
+  "PYSEC-2021-845": [
+    "https://github.com/tensorflow/tensorflow/commit/68422b215e618df5ad375bcdc6d2052e9fd3080a"
+  ],
+  "PYSEC-2021-460": [
+    "https://github.com/tensorflow/tensorflow/commit/44b7f486c0143f68b56c34e2d01e146ee445134a"
+  ],
+  "PYSEC-2021-497": [
+    "https://github.com/tensorflow/tensorflow/commit/ef0c008ee84bad91ec6725ddc42091e19a30cf0e"
+  ],
+  "PYSEC-2019-227": [
+    "https://github.com/tensorflow/tensorflow/commit/db4f9717c41bccc3ce10099ab61996b246099892"
+  ],
+  "PYSEC-2020-302": [
+    "https://github.com/tensorflow/tensorflow/commit/0cc38aaa4064fd9e79101994ce9872c6d91f816b"
+  ],
+  "PYSEC-2021-472": [
+    "https://github.com/tensorflow/tensorflow/commit/20431e9044cf2ad3c0323c34888b192f3289af6b"
+  ],
+  "PYSEC-2021-595": [
+    "https://github.com/tensorflow/tensorflow/commit/537bc7c723439b9194a358f64d871dd326c18887"
+  ],
+  "PYSEC-2021-614": [
+    "https://github.com/tensorflow/tensorflow/commit/7731e8dfbe4a56773be5dc94d631611211156659"
+  ],
+  "PYSEC-2021-618": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2021-493": [
+    "https://github.com/tensorflow/tensorflow/commit/faa76f39014ed3b5e2c158593b1335522e573c7f"
+  ],
+  "PYSEC-2020-294": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-557": [
+    "https://github.com/tensorflow/tensorflow/commit/8a6e874437670045e6c7dc6154c7412b4a2135e2"
+  ],
+  "PYSEC-2020-284": [
+    "https://github.com/tensorflow/tensorflow/commit/9a133d73ae4b4664d22bd1aa6d654fec13c52ee1"
+  ],
+  "PYSEC-2021-535": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2022-76": [
+    "https://github.com/tensorflow/tensorflow/commit/e952a89b7026b98fe8cbe626514a93ed68b7c510"
+  ],
+  "PYSEC-2022-54": [
+    "https://github.com/tensorflow/tensorflow/commit/002408c3696b173863228223d535f9de72a101a9"
+  ],
+  "PYSEC-2022-51": [
+    "https://github.com/tensorflow/tensorflow/commit/b64638ec5ccaa77b7c1eb90958e3d85ce381f91b"
+  ],
+  "PYSEC-2021-590": [
+    "https://github.com/tensorflow/tensorflow/commit/da857cfa0fde8f79ad0afdbc94e88b5d4bbec764"
+  ],
+  "PYSEC-2021-581": [
+    "https://github.com/tensorflow/tensorflow/commit/a776040a5e7ebf76eeb7eb923bf1ae417dd4d233"
+  ],
+  "PYSEC-2021-520": [
+    "https://github.com/tensorflow/tensorflow/commit/f8378920345f4f4604202d4ab15ef64b2aceaa16"
+  ],
+  "PYSEC-2020-275": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2021-536": [
+    "https://github.com/tensorflow/tensorflow/commit/c4d7afb6a5986b04505aca4466ae1951686c80f6"
+  ],
+  "PYSEC-2021-609": [
+    "https://github.com/tensorflow/tensorflow/commit/e5272d4204ff5b46136a1ef1204fc00597e21837"
+  ],
+  "PYSEC-2022-101": [
+    "https://github.com/tensorflow/tensorflow/commit/c99d98cd189839dcf51aee94e7437b54b31f8abd"
+  ],
+  "PYSEC-2021-564": [
+    "https://github.com/tensorflow/tensorflow/commit/0f931751fb20f565c4e94aa6df58d54a003cdb30"
+  ],
+  "PYSEC-2020-282": [
+    "https://github.com/tensorflow/tensorflow/commit/27b417360cbd671ef55915e4bb6bb06af8b8a832"
+  ],
+  "PYSEC-2021-526": [
+    "https://github.com/tensorflow/tensorflow/commit/6841e522a3e7d48706a02e8819836e809f738682"
+  ],
+  "PYSEC-2021-481": [
+    "https://github.com/tensorflow/tensorflow/commit/99085e8ff02c3763a0ec2263e44daec416f6a387"
+  ],
+  "PYSEC-2020-289": [
+    "https://github.com/tensorflow/tensorflow/commit/0b5662bc2be13a8c8f044d925d87fb6e56247cd8"
+  ],
+  "PYSEC-2020-293": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-456": [
+    "https://github.com/tensorflow/tensorflow/commit/a1b11d2fdd1e51bfe18bb1ede804f60abfa92da6"
+  ],
+  "PYSEC-2021-518": [
+    "https://github.com/tensorflow/tensorflow/commit/953f28dca13c92839ba389c055587cfe6c723578"
+  ],
+  "PYSEC-2021-465": [
+    "https://github.com/tensorflow/tensorflow/commit/f6c40f0c6cbf00d46c7717a26419f2062f2f8694"
+  ],
+  "PYSEC-2021-628": [
+    "https://github.com/tensorflow/tensorflow/commit/e6cf28c72ba2eb949ca950d834dd6d66bb01cfae"
+  ],
+  "PYSEC-2021-600": [
+    "https://github.com/tensorflow/tensorflow/commit/eb921122119a6b6e470ee98b89e65d721663179d"
+  ],
+  "PYSEC-2021-509": [
+    "https://github.com/tensorflow/tensorflow/commit/b1b323042264740c398140da32e93fb9c2c9f33e"
+  ],
+  "PYSEC-2021-498": [
+    "https://github.com/tensorflow/tensorflow/commit/dcd7867de0fea4b72a2b34bd41eb74548dc23886"
+  ],
+  "PYSEC-2020-277": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2022-87": [
+    "https://github.com/tensorflow/tensorflow/commit/c79ccba517dbb1a0ccb9b01ee3bd2a63748b60dd"
+  ],
+  "PYSEC-2020-281": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-474": [
+    "https://github.com/tensorflow/tensorflow/commit/67784700869470d65d5f2ef20aeb5e97c31673cb"
+  ],
+  "PYSEC-2022-97": [
+    "https://github.com/tensorflow/tensorflow/commit/6b5adc0877de832b2a7c189532dbbbc64622eeb6"
+  ],
+  "PYSEC-2021-537": [
+    "https://github.com/tensorflow/tensorflow/commit/41727ff06111117bdf86b37db198217fd7a143cc"
+  ],
+  "PYSEC-2021-627": [
+    "https://github.com/tensorflow/tensorflow/commit/a8ad3e5e79c75f36edb81e0ba3f3c0c5442aeddc"
+  ],
+  "PYSEC-2021-551": [
+    "https://github.com/tensorflow/tensorflow/commit/301ae88b331d37a2a16159b65b255f4f9eb39314"
+  ],
+  "PYSEC-2021-620": [
+    "https://github.com/tensorflow/tensorflow/commit/a0d64445116c43cf46a5666bd4eee28e7a82f244"
+  ],
+  "PYSEC-2021-625": [
+    "https://github.com/tensorflow/tensorflow/commit/c79ba87153ee343401dbe9d1954d7f79e521eb14"
+  ],
+  "PYSEC-2021-471": [
+    "https://github.com/tensorflow/tensorflow/commit/ea3b43e98c32c97b35d52b4c66f9107452ca8fb2"
+  ],
+  "PYSEC-2021-455": [
+    "https://github.com/tensorflow/tensorflow/commit/cfa91be9863a91d5105a3b4941096044ab32036b"
+  ],
+  "PYSEC-2021-632": [
+    "https://github.com/tensorflow/tensorflow/commit/aab9998916c2ffbd8f0592059fad352622f89cda"
+  ],
+  "PYSEC-2022-99": [
+    "https://github.com/tensorflow/tensorflow/commit/955059813cc325dc1db5e2daa6221271406d4439"
+  ],
+  "PYSEC-2021-561": [
+    "https://github.com/tensorflow/tensorflow/commit/9728c60e136912a12d99ca56e106b7cce7af5986"
+  ],
+  "PYSEC-2021-606": [
+    "https://github.com/tensorflow/tensorflow/commit/12b1ff82b3f26ff8de17e58703231d5a02ef1b8b"
+  ],
+  "PYSEC-2021-525": [
+    "https://github.com/tensorflow/tensorflow/commit/6d36ba65577006affb272335b7c1abd829010708"
+  ],
+  "PYSEC-2020-295": [
+    "https://github.com/tensorflow/tensorflow/commit/eccb7ec454e6617738554a255d77f08e60ee0808"
+  ],
+  "PYSEC-2020-271": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-541": [
+    "https://github.com/tensorflow/tensorflow/commit/14607c0707040d775e06b6817325640cb4b5864c"
+  ],
+  "PYSEC-2021-477": [
+    "https://github.com/tensorflow/tensorflow/commit/744009c9e5cc5d0447f0dc39d055f917e1fd9e16"
+  ],
+  "PYSEC-2020-291": [
+    "https://github.com/tensorflow/tensorflow/commit/e11f55585f614645b360563072ffeb5c3eeff162"
+  ],
+  "PYSEC-2021-454": [
+    "https://github.com/tensorflow/tensorflow/commit/b12aa1d44352de21d1a6faaf04172d8c2508b42b"
+  ],
+  "PYSEC-2022-89": [
+    "https://github.com/tensorflow/tensorflow/commit/1361fb7e29449629e1df94d44e0427ebec8c83c7"
+  ],
+  "PYSEC-2021-575": [
+    "https://github.com/tensorflow/tensorflow/commit/9c87c32c710d0b5b53dc6fd3bfde4046e1f7a5ad"
+  ],
+  "PYSEC-2022-59": [
+    "https://github.com/tensorflow/tensorflow/commit/ba4e8ac4dc2991e350d5cc407f8598c8d4ee70fb"
+  ],
+  "PYSEC-2021-602": [
+    "https://github.com/tensorflow/tensorflow/commit/d6b57f461b39fd1aa8c1b870f1b974aac3554955"
+  ],
+  "PYSEC-2021-539": [
+    "https://github.com/tensorflow/tensorflow/commit/1d04d7d93f4ed3854abf75d6b712d72c3f70d6b6"
+  ],
+  "PYSEC-2021-504": [
+    "https://github.com/tensorflow/tensorflow/commit/63c6a29d0f2d692b247f7bf81f8732d6442fad09"
+  ],
+  "PYSEC-2021-489": [
+    "https://github.com/tensorflow/tensorflow/commit/77dd114513d7796e1e2b8aece214a380af26fbf4"
+  ],
+  "PYSEC-2022-84": [
+    "https://github.com/tensorflow/tensorflow/commit/fcd18ce3101f245b083b30655c27b239dc72221e"
+  ],
+  "PYSEC-2021-592": [
+    "https://github.com/tensorflow/tensorflow/commit/4e2565483d0ffcadc719bd44893fb7f609bb5f12"
+  ],
+  "PYSEC-2022-83": [
+    "https://github.com/tensorflow/tensorflow/commit/0657c83d08845cc434175934c642299de2c0f042"
+  ],
+  "PYSEC-2021-468": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2021-443": [
+    "https://github.com/tensorflow/tensorflow/commit/a7116dd3913c4a4afd2a3a938573aa7c785fdfc6"
+  ],
+  "PYSEC-2020-286": [
+    "https://github.com/tensorflow/tensorflow/commit/adf095206f25471e864a8e63a0f1caef53a0e3a6"
+  ],
+  "PYSEC-2020-276": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2022-94": [
+    "https://github.com/tensorflow/tensorflow/commit/ab51e5b813573dc9f51efa335aebcf2994125ee9"
+  ],
+  "PYSEC-2022-81": [
+    "https://github.com/tensorflow/tensorflow/commit/cb164786dc891ea11d3a900e90367c339305dc7b"
+  ],
+  "PYSEC-2021-491": [
+    "https://github.com/tensorflow/tensorflow/commit/31bd5026304677faa8a0b77602c6154171b9aec1"
+  ],
+  "PYSEC-2022-73": [
+    "https://github.com/tensorflow/tensorflow/commit/14fea662350e7c26eb5fe1be2ac31704e5682ee6"
+  ],
+  "PYSEC-2021-563": [
+    "https://github.com/tensorflow/tensorflow/commit/e0b6e58c328059829c3eb968136f17aa72b6c876"
+  ],
+  "PYSEC-2020-292": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-594": [
+    "https://github.com/tensorflow/tensorflow/commit/5b048e87e4e55990dae6b547add4dae59f4e1c76"
+  ],
+  "PYSEC-2021-615": [
+    "https://github.com/tensorflow/tensorflow/commit/7cf73a2274732c9d82af51c2bc2cf90d13cd7e6d"
+  ],
+  "PYSEC-2021-605": [
+    "https://github.com/tensorflow/tensorflow/commit/8721ba96e5760c229217b594f6d2ba332beedf22"
+  ],
+  "PYSEC-2021-598": [
+    "https://github.com/tensorflow/tensorflow/commit/d94ffe08a65400f898241c0374e9edc6fa8ed257"
+  ],
+  "PYSEC-2021-550": [
+    "https://github.com/tensorflow/tensorflow/commit/5dc7f6981fdaf74c8c5be41f393df705841fb7c5"
+  ],
+  "PYSEC-2021-522": [
+    "https://github.com/tensorflow/tensorflow/commit/ff489d95a9006be080ad14feb378f2b4dac35552"
+  ],
+  "PYSEC-2021-577": [
+    "https://github.com/tensorflow/tensorflow/commit/e84c975313e8e8e38bb2ea118196369c45c51378"
+  ],
+  "PYSEC-2021-517": [
+    "https://github.com/tensorflow/tensorflow/commit/8e45822aa0b9f5df4b4c64f221e64dc930a70a9d"
+  ],
+  "PYSEC-2021-613": [
+    "https://github.com/tensorflow/tensorflow/commit/368af875869a204b4ac552b9ddda59f6a46a56ec"
+  ],
+  "PYSEC-2021-507": [
+    "https://github.com/tensorflow/tensorflow/commit/a74768f8e4efbda4def9f16ee7e13cf3922ac5f7"
+  ],
+  "PYSEC-2021-515": [
+    "https://github.com/tensorflow/tensorflow/commit/0d45ea1ca641b21b73bcf9c00e0179cda284e7e7"
+  ],
+  "PYSEC-2021-506": [
+    "https://github.com/tensorflow/tensorflow/commit/12c727cee857fa19be717f336943d95fca4ffe4f"
+  ],
+  "PYSEC-2022-88": [
+    "https://github.com/tensorflow/tensorflow/commit/92dba16749fae36c246bec3f9ba474d9ddeb7662"
+  ],
+  "PYSEC-2021-604": [
+    "https://github.com/tensorflow/tensorflow/commit/0575b640091680cfb70f4dd93e70658de43b94f9"
+  ],
+  "PYSEC-2021-442": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-447": [
+    "https://github.com/tensorflow/tensorflow/commit/b1cc5e5a50e7cee09f2c6eb48eb40ee9c4125025"
+  ],
+  "PYSEC-2021-513": [
+    "https://github.com/tensorflow/tensorflow/commit/49847ae69a4e1a97ae7f2db5e217c77721e37948"
+  ],
+  "PYSEC-2021-466": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2021-531": [
+    "https://github.com/tensorflow/tensorflow/commit/c59c37e7b2d563967da813fa50fe20b21f4da683"
+  ],
+  "PYSEC-2021-461": [
+    "https://github.com/tensorflow/tensorflow/commit/b432a38fe0e1b4b904a6c222cbce794c39703e87"
+  ],
+  "PYSEC-2021-630": [
+    "https://github.com/tensorflow/tensorflow/commit/af5fcebb37c8b5d71c237f4e59c6477015c78ce6"
+  ],
+  "PYSEC-2022-90": [
+    "https://github.com/tensorflow/tensorflow/commit/1fb27733f943295d874417630edd3b38b34ce082"
+  ],
+  "PYSEC-2014-25": [
+    "https://github.com/toastdriven/django-tastypie/commit/e8af315211b07c8f48f32a063233cc3f76dd5bc2"
+  ],
+  "PYSEC-2021-363": [
+    "https://github.com/scrapy/scrapy/commit/b01d69a1bf48060daec8f751368622352d8b85a6"
+  ],
+  "PYSEC-2024-162": [
+    "https://github.com/scrapy/scrapy/commit/479619b340f197a8f24c5db45bc068fb8755f2c5"
+  ],
+  "PYSEC-2022-159": [
+    "https://github.com/scrapy/scrapy/commit/8ce01b3b76d4634f55067d6cfdf632ec70ba304a"
+  ],
+  "PYSEC-2024-22": [
+    "https://github.com/i3thuan5/TuiTse-TsuSin/pull/22"
+  ],
+  "PYSEC-2021-321": [
+    "https://github.com/bytecodealliance/wasmtime/commit/398a73f0dd862dbe703212ebae8e34036a18c11c"
+  ],
+  "PYSEC-2021-322": [
+    "https://github.com/bytecodealliance/wasmtime/commit/b39f087414f27ae40c44449ed5d1154e03449bff"
+  ],
+  "PYSEC-2021-320": [
+    "https://github.com/bytecodealliance/wasmtime/commit/101998733b74624cbd348a2366d05760b40181f3"
+  ],
+  "PYSEC-2021-87": [
+    "https://github.com/bytecodealliance/wasmtime/commit/95559c01aaa7c061088a433040f31e8291fb09d0"
+  ],
+  "PYSEC-2023-164": [
+    "https://github.com/borgbackup/borg/commit/3eb070191da10c2d3f7bc6484cf3d51c3045f884"
+  ],
+  "PYSEC-2012-29": [
+    "https://github.com/openstack/glance/commit/90bcdc5a89e350a358cf320a03f5afe99795f6f6"
+  ],
+  "PYSEC-2012-30": [
+    "https://github.com/openstack/glance/commit/fc0ee7623ec59c87ac6fc671e95a9798d6f2e2c3"
+  ],
+  "PYSEC-2013-37": [
+    "https://github.com/openstack/glance/commit/e96273112b5b5da58d970796b7cfce04c5030a89"
+  ],
+  "PYSEC-2022-23": [
+    "https://github.com/janeczku/calibre-web/commit/3b216bfa07ec7992eff03e55d61732af6df9bb92"
+  ],
+  "PYSEC-2022-22": [
+    "https://github.com/janeczku/calibre-web/commit/0c0313f375bed7b035c8c0482bbb09599e16bfcf"
+  ],
+  "PYSEC-2022-18": [
+    "https://github.com/janeczku/calibre-web/commit/6bf07539788004513c3692c074ebc7ba4ce005e1"
+  ],
+  "PYSEC-2022-43051": [
+    "https://github.com/fluture-js/fluture-node/commit/0c99bc511533d48be17dc6bfe641f7d0aeb34d77",
+    "https://github.com/psf/requests/pull/4718"
+  ],
+  "PYSEC-2022-43151": [
+    "https://github.com/NixOS/patchelf/pull/419"
+  ],
+  "PYSEC-2017-102": [
+    "https://github.com/Kozea/Radicale/commit/190b1dd795f0c552a4992445a231da760211183b"
+  ],
+  "PYSEC-2016-37": [
+    "https://github.com/Unrud/Radicale/commit/4bfe7c9f7991d534c8b9fbe153af9d341f925f98"
+  ],
+  "PYSEC-2016-36": [
+    "https://github.com/Unrud/Radicale/commit/bcaf452e516c02c9bed584a73736431c5e8831f1"
+  ],
+  "PYSEC-2023-178": [
+    "https://github.com/plone/plone.rest/commit/77846a9842889b24f35e8bedc2e9d461388d3302"
+  ],
+  "PYSEC-2022-42988": [
+    "https://github.com/collective/collective.contact.widget/commit/5da36305ca7ed433782be8901c47387406fcda12"
+  ],
+  "PYSEC-2022-43061": [
+    "https://github.com/richardbarran/django-photologue/commit/960cb060ce5e2964e6d716ff787c72fc18a371e7"
+  ],
+  "PYSEC-2025-9": [
+    "https://github.com/invoke-ai/invokeai/commit/756008dc5899081c5aa51e5bd8f24c1b3975a59e"
+  ],
+  "PYSEC-2019-104": [
+    "https://github.com/dw/mitogen/commit/5924af1566763e48c42028399ea0cd95c457b3dc"
+  ],
+  "PYSEC-2024-124": [
+    "https://github.com/django-cms/django-cms/commit/241d1cbe47a68f5d271ce4d27ad5e32e2c360ec3"
+  ],
+  "PYSEC-2017-11": [
+    "https://github.com/divio/django-cms/commit/f77cbc607d6e2a62e63287d37ad320109a2cc78a"
+  ],
+  "PYSEC-2017-5": [
+    "https://github.com/tomoh1r/ansible-vault/commit/3f8f659ef443ab870bb19f95d43543470168ae04"
+  ],
+  "PYSEC-2012-1": [
+    "https://github.com/bbangert/beaker/commit/91becae76101cf87ce8cbfabe3af2622fc328fe5"
+  ],
+  "PYSEC-2017-70": [
+    "https://github.com/saltstack/salt/commit/28aa9b105804ff433d8f663b2f9b804f2b75495a"
+  ],
+  "PYSEC-2017-36": [
+    "https://github.com/saltstack/salt/commit/80d90307b07b3703428ecbb7c8bb468e28a9ae6d"
+  ],
+  "PYSEC-2017-37": [
+    "https://github.com/saltstack/salt/commit/5f8b5e1a0f23fe0f2be5b3c3e04199b57a53db5b"
+  ],
+  "PYSEC-2017-29": [
+    "https://github.com/saltstack/salt/commit/e11298d7155e9982749483ca5538e46090caef9c"
+  ],
+  "PYSEC-2017-71": [
+    "https://github.com/twangboy/salt/commit/c0689e32154c41f59840ae10ffc5fbfa30618710"
+  ],
+  "PYSEC-2017-30": [
+    "https://github.com/saltstack/salt/commit/b49d0d4b5ca5c6f31f03e2caf97cef1088eeed81"
+  ],
+  "PYSEC-2021-116": [
+    "https://github.com/tabatkins/bikeshed/commit/b2f668fca204260b1cad28d5078e93471cb6b2dd"
+  ],
+  "PYSEC-2021-117": [
+    "https://github.com/tabatkins/bikeshed/commit/b2f668fca204260b1cad28d5078e93471cb6b2dd"
+  ],
+  "PYSEC-2020-72": [
+    "https://github.com/OpenSlides/OpenSlides/commit/f3809fc8a97ee305d721662a75f788f9e9d21938"
+  ],
+  "PYSEC-2023-107": [
+    "https://github.com/ethyca/fides/commit/f526d9ffb176006d701493c9d0eff6b4884e811f"
+  ],
+  "PYSEC-2021-364": [
+    "https://github.com/scrapy-plugins/scrapy-splash/commit/2b253e57fe64ec575079c8cdc99fe2013502ea31"
+  ],
+  "PYSEC-2021-115": [
+    "https://github.com/nicolargo/glances/commit/85d5a6b4af31fcf785d5a61086cbbd166b40b07a"
+  ],
+  "PYSEC-2020-97": [
+    "https://github.com/qutebrowser/qutebrowser/commit/19f01bb42d02da539446a52a25bb0c1232b86327"
+  ],
+  "PYSEC-2018-26": [
+    "https://github.com/qutebrowser/qutebrowser/commit/5a7869f2feaa346853d2a85413d6527c87ef0d9f"
+  ],
+  "PYSEC-2021-382": [
+    "https://github.com/qutebrowser/qutebrowser/commit/8f46ba3f6dc7b18375f7aa63c48a1fe461190430"
+  ],
+  "PYSEC-2018-27": [
+    "https://github.com/qutebrowser/qutebrowser/commit/43e58ac865ff862c2008c510fc5f7627e10b4660"
+  ],
+  "PYSEC-2022-175": [
+    "https://github.com/horovod/horovod/commit/b96ecae4dc69fc0a83c7c2d3f1dde600c20a1b41"
+  ],
+  "PYSEC-2014-17": [
+    "https://github.com/alex/rply/commit/fc9bbcd25b0b4f09bbd6339f710ad24c129d5d7c"
+  ],
+  "PYSEC-2017-21": [
+    "https://github.com/openstack/nova-lxd/commit/1b76cefb92081efa1e88cd8f330253f857028bd2"
+  ],
+  "PYSEC-2021-355": [
+    "https://github.com/shuup/shuup/commit/0a2db392e8518410c282412561461cd8797eea51"
+  ],
+  "PYSEC-2021-350": [
+    "https://github.com/shuup/shuup/commit/75714c37e32796eb7cbb0d977af5bcaa26573588"
+  ],
+  "PYSEC-2021-868": [
+    "https://github.com/unicorn-engine/unicorn/commit/c733bbada356b0373fa8aa72c044574bb855fd24"
+  ],
+  "PYSEC-2023-255": [
+    "https://github.com/gradio-app/gradio/commit/5b5af1899dd98d63e1f9b48a93601c2db1f56520"
+  ],
+  "PYSEC-2023-90": [
+    "https://github.com/gradio-app/gradio/pull/4370"
+  ],
+  "PYSEC-2022-229": [
+    "https://github.com/gradio-app/gradio/commit/80fea89117358ee105973453fdc402398ae20239"
+  ],
+  "PYSEC-2023-249": [
+    "https://github.com/gradio-app/gradio/commit/1b9d4234d6c25ef250d882c7b90e1f4039ed2d76"
+  ],
+  "PYSEC-2021-873": [
+    "https://github.com/gradio-app/gradio/commit/41bd3645bdb616e1248b2167ca83636a2653f781"
+  ],
+  "PYSEC-2024-184": [
+    "https://github.com/gradio-app/gradio/commit/ee1e2942e0a1ae84a08a05464e41c8108a03fa9c"
+  ],
+  "PYSEC-2018-8": [
+    "https://github.com/pyeve/eve/commit/f8f7019ffdf9b4e05faf95e1f04e204aa4c91f98"
+  ],
+  "PYSEC-2021-44": [
+    "https://github.com/zopefoundation/Products.PluggableAuthService/commit/2dad81128250cb2e5d950cddc9d3c0314a80b4bb"
+  ],
+  "PYSEC-2021-45": [
+    "https://github.com/zopefoundation/Products.PluggableAuthService/commit/7eead067898852ebd3e0f143bc51295928528dfa"
+  ],
+  "PYSEC-2023-137": [
+    "https://github.com/gitpython-developers/GitPython/commit/ca965ecc81853bca7675261729143f54e5bf4cdd"
+  ],
+  "PYSEC-2024-4": [
+    "https://github.com/gitpython-developers/GitPython/pull/1792"
+  ],
+  "PYSEC-2024-226": [
+    "https://github.com/materialsproject/pymatgen/commit/c231cbd3d5147ee920a37b6ee9dd236b376bcf5a"
+  ],
+  "PYSEC-2022-43162": [
+    "https://github.com/redis/redis/commit/4a7a4e42db8ff757cdf3f4a824f66426036034ef"
+  ],
+  "PYSEC-2021-351": [
+    "https://github.com/esphome/esphome/commit/2234f6aacf8cc653307fed80f3750317a82c4f83"
+  ],
+  "PYSEC-2022-42998": [
+    "https://github.com/miurahr/py7zr/commit/1bb43f17515c7f69673a1c88ab9cc72a7bbef406"
+  ],
+  "PYSEC-2023-64": [
+    "https://github.com/mage-ai/mage-ai/commit/f63cd00f6a3be372397d37a4c9a49bfaf50d7650"
+  ],
+  "PYSEC-2018-19": [
+    "https://github.com/paramiko/paramiko/commit/fa29bd8446c8eab237f5187d28787727b4610516"
+  ],
+  "PYSEC-2012-11": [
+    "https://github.com/pediapress/pyfribidi/commit/d2860c655357975e7b32d84e6b45e98f0dcecd7a"
+  ],
+  "PYSEC-2020-217": [
+    "https://github.com/libgit2/libgit2/commit/928429c5c96a701bcbcafacb2421a82602b36915"
+  ],
+  "PYSEC-2018-7": [
+    "https://github.com/anymail/django-anymail/commit/db586ede1fbb41dce21310ea28ae15a1cf1286c5"
+  ],
+  "PYSEC-2018-46": [
+    "https://github.com/anymail/django-anymail/commit/1a6086f2b58478d71f89bf27eb034ed81aefe5ef"
+  ],
+  "PYSEC-2022-21": [
+    "https://github.com/plone/Products.ATContentTypes/commit/fc793f88f35a15a68b52e4abed77af0da5fdbab8"
+  ],
+  "PYSEC-2017-78": [
+    "https://github.com/bbengfort/confire/commit/8cc86a5ec2327e070f1d576d61bbaadf861597ea"
+  ],
+  "PYSEC-2024-235": [
+    "https://github.com/langchain-ai/langchain/commit/bf0b3cc0b5ade1fb95a5b1b6fa260e99064c2e22"
+  ],
+  "PYSEC-2023-86": [
+    "https://github.com/geopython/OWSLib/pull/863/commits/b92687702be9576c0681bb11cad21eb631b9122f"
+  ],
+  "PYSEC-2019-126": [
+    "https://github.com/Supervisor/supervisor/commit/4e334d9cf2a1daff685893e35e72398437df3dcb"
+  ],
+  "PYSEC-2015-2": [
+    "https://github.com/ceph/ceph-deploy/commit/eee56770393bf19ed2dd5389226c6190c08dee3f"
+  ],
+  "PYSEC-2023-130": [
+    "https://github.com/getsentry/sentry/commit/e932b15435bf36239431eaa3790a6bcfa47046a9"
+  ],
+  "PYSEC-2023-115": [
+    "https://github.com/getsentry/sentry/commit/ee44c6be35e5e464bc40637580f39867898acd8b"
+  ],
+  "PYSEC-2022-195": [
+    "https://github.com/twisted/twisted/commit/592217e951363d60e9cd99c5bbfd23d4615043ac"
+  ],
+  "PYSEC-2022-160": [
+    "https://github.com/twisted/twisted/commit/89c395ee794e85a9657b112c4351417850330ef9"
+  ],
+  "PYSEC-2019-128": [
+    "https://github.com/twisted/twisted/commit/6c61fc4503ae39ab8ecee52d10f10ee2c371d7e2"
+  ],
+  "PYSEC-2022-27": [
+    "https://github.com/twisted/twisted/commit/af8fe78542a6f2bf2235ccee8158d9c88d31e8e2"
+  ],
+  "PYSEC-2024-75": [
+    "https://github.com/twisted/twisted/commit/046a164f89a0f08d3239ecebd750360f8914df33"
+  ],
+  "PYSEC-2022-42989": [
+    "https://github.com/collective/collective.dms.basecontent/commit/6c4d616fcc771822a14ebae5e23f3f6d96d134bd"
+  ],
+  "PYSEC-2020-51": [
+    "https://github.com/jupyterhub/kubespawner/commit/3dfe870a7f5e98e2e398b01996ca6b8eff4bb1d0"
+  ],
+  "PYSEC-2014-82": [
+    "https://github.com/mitsuhiko/jinja2/commit/acb672b6a179567632e032f547582f30fa2f4aa7"
+  ],
+  "PYSEC-2019-220": [
+    "https://github.com/pallets/jinja/commit/9b53045c34e61013dc8f09b7e52a555fa16bed16"
+  ],
+  "PYSEC-2023-190": [
+    "https://github.com/FreeOpcUa/opcua-asyncio/pull/1039"
+  ],
+  "PYSEC-2023-189": [
+    "https://github.com/FreeOpcUa/opcua-asyncio/commit/b4106dfd5037423c9d1810b48a97296b59cde513"
+  ],
+  "PYSEC-2021-379": [
+    "https://github.com/ome/omero-web/commit/0168067accde5e635341b3c714b1d53ae92ba424"
+  ],
+  "PYSEC-2023-63": [
+    "https://github.com/in-toto/in-toto/commit/3a21d84f40811b7d191fa7bd17265c1f99599afd"
+  ],
+  "PYSEC-2021-333": [
+    "https://github.com/andialbrecht/sqlparse/commit/8238a9e450ed1524e40cb3a8b0b3c00606903aeb"
+  ],
+  "PYSEC-2023-87": [
+    "https://github.com/andialbrecht/sqlparse/commit/c457abd5f097dd13fb21543381e7cfafe7d31cfb"
+  ],
+  "PYSEC-2024-96": [
+    "https://github.com/micropython/micropython/commit/29943546343c92334e8518695a11fc0e2ceea68b"
+  ],
+  "PYSEC-2023-246": [
+    "https://github.com/aio-libs/aiohttp/commit/d5c12ba890557a575c313bb3017910d7616fce3d"
+  ],
+  "PYSEC-2024-26": [
+    "https://github.com/aio-libs/aiohttp/pull/8074"
+  ],
+  "PYSEC-2023-251": [
+    "https://github.com/aio-libs/aiohttp/commit/e4ae01c2077d2cfa116aa82e4ff6866857f7c466"
+  ],
+  "PYSEC-2024-24": [
+    "https://github.com/aio-libs/aiohttp/pull/8079"
+  ],
+  "PYSEC-2023-247": [
+    "https://github.com/aio-libs/aiohttp/commit/f016f0680e4ace6742b03a70cb0382ce86abe371"
+  ],
+  "PYSEC-2023-250": [
+    "https://github.com/aio-libs/aiohttp/commit/1e86b777e61cf4eefc7d92fa57fa19dcc676013b"
+  ],
+  "PYSEC-2021-76": [
+    "https://github.com/aio-libs/aiohttp/commit/2545222a3853e31ace15d87ae0e2effb7da0c96b"
+  ],
+  "PYSEC-2024-155": [
+    "https://github.com/agronholm/cbor2/commit/387755eacf0be35591a478d3c67fe10618a6d542"
+  ],
+  "PYSEC-2014-78": [
+    "https://github.com/djblets/djblets/commit/50000d0bbb983fa8c097b588d06b64df8df483bd"
+  ],
+  "PYSEC-2014-79": [
+    "https://github.com/djblets/djblets/commit/50000d0bbb983fa8c097b588d06b64df8df483bd"
+  ],
+  "PYSEC-2022-304": [
+    "https://github.com/django/django/commit/5b6b257fa7ec37ff27965358800c67e2dd11c924"
+  ],
+  "PYSEC-2013-19": [
+    "https://github.com/django/django/commit/90363e388c61874add3f3557ee654a996ec75d78"
+  ],
+  "PYSEC-2014-7": [
+    "https://github.com/django/django/commit/2b31342cdf14fc20e07c43d258f1e7334ad664a6"
+  ],
+  "PYSEC-2012-7": [
+    "https://github.com/django/django/commit/9305c0e12d43c4df999c3301a1f0c742264a657e"
+  ],
+  "PYSEC-2016-16": [
+    "https://github.com/django/django/commit/67b46ba7016da2d259c1ecc7d666d11f5e1cfaab"
+  ],
+  "PYSEC-2020-35": [
+    "https://github.com/django/django/commit/eb31d845323618d688ad429479c6dda973056136"
+  ],
+  "PYSEC-2016-15": [
+    "https://github.com/django/django/commit/c5544d289233f501917e25970c03ed444abbd4f0"
+  ],
+  "PYSEC-2016-2": [
+    "https://github.com/django/django/commit/d03bf6fe4e9bf5b07de62c1a271c4b41a7d3d158"
+  ],
+  "PYSEC-2013-21": [
+    "https://github.com/django/django/commit/ec67af0bd609c412b76eaa4cc89968a2a8e5ad6a"
+  ],
+  "PYSEC-2015-11": [
+    "https://github.com/django/django/commit/316bc3fc9437c5960c24baceb93c73f1939711e4"
+  ],
+  "PYSEC-2023-25": [
+    "https://github.com/python-mechanize/mechanize/commit/dd05334448e9f39814bab044d2eaa5ef69b410d6"
+  ],
+  "PYSEC-2019-131": [
+    "https://github.com/python/typed_ast/commit/156afcb26c198e162504a57caddfe0acd9ed7dce",
+    "https://github.com/python/cpython/commit/dcfcd146f8e6fc5c2fc16a4c192a0c5f5ca8c53c"
+  ],
+  "PYSEC-2019-130": [
+    "https://github.com/python/typed_ast/commit/156afcb26c198e162504a57caddfe0acd9ed7dce",
+    "https://github.com/python/cpython/commit/dcfcd146f8e6fc5c2fc16a4c192a0c5f5ca8c53c"
+  ],
+  "PYSEC-2021-120": [
+    "https://github.com/webrecorder/pywb/commit/f7bd84cdacdd665ff73ae8d09a202f60be2ebae9"
+  ],
+  "PYSEC-2017-148": [
+    "https://github.com/zopefoundation/Zope/commit/2abdf14620f146857dc8e3ffd2b6a754884c331d"
+  ],
+  "PYSEC-2023-193": [
+    "https://github.com/zopefoundation/Zope/commit/aeaf2cdc80dff60815e3706af448f086ddc3b98d"
+  ],
+  "PYSEC-2021-104": [
+    "https://github.com/zopefoundation/Zope/commit/1d897910139e2c0b11984fc9b78c1da1365bec21"
+  ],
+  "PYSEC-2021-875": [
+    "https://github.com/zopefoundation/AccessControl/commit/b42dd4badf803bb9fb71ac34cd9cb0c249262f2c"
+  ],
+  "PYSEC-2021-368": [
+    "https://github.com/zopefoundation/Zope/commit/f72a18dda8e9bf2aedb46168761668464a4be988"
+  ],
+  "PYSEC-2021-88": [
+    "https://github.com/zopefoundation/Zope/commit/1f8456bf1f908ea46012537d52bd7e752a532c91"
+  ],
+  "PYSEC-2022-239": [
+    "https://github.com/beancount/fava/commit/ca9e3882c7b5fbf5273ba52340b9fea6a99f3711"
+  ],
+  "PYSEC-2022-246": [
+    "https://github.com/beancount/fava/commit/68bbb6e39319deb35ab9f18d0b6aa9fa70472539"
+  ],
+  "PYSEC-2022-240": [
+    "https://github.com/beancount/fava/commit/dccfb6a2f4567f35ce2e9a78e24f92ebf946bc9b"
+  ],
+  "PYSEC-2021-31": [
+    "https://github.com/ome/omero-web/commit/952f8e5d28532fbb14fb665982211329d137908c"
+  ],
+  "PYSEC-2021-372": [
+    "https://github.com/ome/omero-web/commit/0168067accde5e635341b3c714b1d53ae92ba424"
+  ],
+  "PYSEC-2021-32": [
+    "https://github.com/ome/omero-web/commit/952f8e5d28532fbb14fb665982211329d137908c"
+  ],
+  "PYSEC-2024-110": [
+    "https://github.com/scikit-learn/scikit-learn/commit/70ca21f106b603b611da73012c9ade7cd8e438b8"
+  ],
+  "PYSEC-2020-267": [
+    "https://github.com/Cog-Creators/Red-DiscordBot/commit/726bfd38adfdfaef760412a68e01447b470f438b"
+  ],
+  "PYSEC-2022-178": [
+    "https://github.com/irrdnet/irrd/commit/fdffaf8dd71713f06e99dff417e6aa1e6fa84b70"
+  ],
+  "PYSEC-2022-43012": [
+    "https://github.com/pypa/setuptools/commit/43a9c9bfa6aa626ec2a22540bea28d2ca77964be"
+  ],
+  "PYSEC-2017-15": [
+    "https://github.com/html5lib/html5lib-python/commit/9b8d8eb5afbc066b7fac9390f5ec75e5e8a7cab7"
+  ],
+  "PYSEC-2017-14": [
+    "https://github.com/html5lib/html5lib-python/commit/9b8d8eb5afbc066b7fac9390f5ec75e5e8a7cab7"
+  ],
+  "PYSEC-2024-35": [
+    "https://github.com/plotly/dash/pull/2732"
+  ],
+  "PYSEC-2022-42991": [
+    "https://github.com/python/cpython/pull/17157"
+  ],
+  "PYSEC-2021-431": [
+    "https://github.com/django-helpdesk/django-helpdesk/commit/04483bdac3b5196737516398b5ce0383875a5c60"
+  ],
+  "PYSEC-2021-430": [
+    "https://github.com/django-helpdesk/django-helpdesk/commit/2c7065e0c4296e0c692fb4a7ee19c7357583af30"
+  ],
+  "PYSEC-2021-438": [
+    "https://github.com/django-helpdesk/django-helpdesk/commit/a22eb0673fe0b7784f99c6b5fd343b64a6700f06"
+  ],
+  "PYSEC-2020-46": [
+    "https://github.com/httplib2/httplib2/commit/a1457cc31f3206cf691d11d2bf34e98865873e9e"
+  ],
+  "PYSEC-2021-16": [
+    "https://github.com/httplib2/httplib2/commit/bd9ee252c8f099608019709e22c0d705e98d26bc"
+  ],
+  "PYSEC-2021-60": [
+    "https://github.com/tenable/integration-jira-cloud/commit/f8c2095fd529e664e7fa25403a0a4a85bb3907d0"
+  ],
+  "PYSEC-2023-43": [
+    "https://github.com/NYUCCL/psiTurk/commit/47787e15cecd66f2aa87687bf852ae0194a4335f"
+  ],
+  "PYSEC-2023-258": [
+    "https://github.com/jimmo/micropython/commit/8b24aa36ba978eafc6114b6798b47b7bfecdca26"
+  ],
+  "PYSEC-2024-89": [
+    "https://github.com/micropython/micropython/commit/908ab1ceca15ee6fd0ef82ca4cba770a3ec41894"
+  ],
+  "PYSEC-2025-26": [
+    "https://github.com/snowflakedb/snowflake-connector-python/commit/f3f9b666518d29c31a49384bbaa9a65889e72056"
+  ],
+  "PYSEC-2025-28": [
+    "https://github.com/snowflakedb/snowflake-connector-python/commit/3769b43822357c3874c40f5e74068458c2dc79af"
+  ],
+  "PYSEC-2024-191": [
+    "https://github.com/snowflakedb/snowflake-connector-python/commit/dbc9284a3c0382c131b971b35e8d6ab93c46f37a"
+  ],
+  "PYSEC-2023-88": [
+    "https://github.com/snowflakedb/snowflake-connector-python/commit/1cdbd3b1403c5ef520d7f4d9614fe35165e101ac"
+  ],
+  "PYSEC-2025-27": [
+    "https://github.com/snowflakedb/snowflake-connector-python/commit/3769b43822357c3874c40f5e74068458c2dc79af"
+  ],
+  "PYSEC-2023-292": [
+    "https://github.com/pyinstaller/pyinstaller/pull/7827"
+  ],
+  "PYSEC-2024-95": [
+    "https://github.com/micropython/micropython/commit/29943546343c92334e8518695a11fc0e2ceea68b"
+  ],
+  "PYSEC-2022-237": [
+    "https://github.com/lepture/mistune/commit/a6d43215132fe4f3d93f8d7e90ba83b16a0838b2"
+  ],
+  "PYSEC-2017-18": [
+    "https://github.com/lepture/mistune/commit/5f06d724bc05580e7f203db2d4a4905fc1127f98"
+  ],
+  "PYSEC-2012-32": [
+    "https://github.com/openstack/horizon/commit/7f8c788aa70db98ac904f37fa4197fcabb802942"
+  ],
+  "PYSEC-2012-33": [
+    "https://github.com/openstack/horizon/commit/041b1c44c7d6cf5429505067c32f8f35166a8bab"
+  ],
+  "PYSEC-2012-18": [
+    "https://github.com/openstack/horizon/commit/35eada8a27323c0f83c400177797927aba6bc99b"
+  ],
+  "PYSEC-2020-50": [
+    "https://github.com/jupyter-server/jupyter_server/commit/85e4abccf6ea9321d29153f73b0bd72ccb3a6bca"
+  ],
+  "PYSEC-2024-165": [
+    "https://github.com/jupyter-server/jupyter_server/commit/79fbf801c5908f4d1d9bc90004b74cfaaeeed2df"
+  ],
+  "PYSEC-2023-155": [
+    "https://github.com/jupyter-server/jupyter_server/commit/290362593b2ffb23c59f8114d76f77875de4b925"
+  ],
+  "PYSEC-2023-157": [
+    "https://github.com/jupyter-server/jupyter_server/commit/87a4927272819f0b1cae1afa4c8c86ee2da002fd"
+  ],
+  "PYSEC-2023-272": [
+    "https://github.com/jupyter-server/jupyter_server/commit/0056c3aa52cbb28b263a7a609ae5f17618b36652"
+  ],
+  "PYSEC-2022-179": [
+    "https://github.com/jupyter-server/jupyter_server/commit/a5683aca0b0e412672ac6218d09f74d44ca0de5a"
+  ],
+  "PYSEC-2020-234": [
+    "https://github.com/jupyter-server/jupyter_server/commit/3d83e49090289c431da253e2bdb8dc479cbcb157"
+  ],
+  "PYSEC-2024-178": [
+    "https://github.com/litestar-org/litestar/commit/53c1473b5ff7502816a9a339ffc90731bb0c2138"
+  ],
+  "PYSEC-2023-108": [
+    "https://github.com/MechanicalSoup/MechanicalSoup/commit/d57c4a269bba3b9a0c5bfa20292955b849006d9e"
+  ],
+  "PYSEC-2021-432": [
+    "https://github.com/nanopb/nanopb/commit/e2f0ccf939d9f82931d085acb6df8e9a182a4261"
+  ],
+  "PYSEC-2023-109": [
+    "https://github.com/langchain-ai/langchain/pull/8425"
+  ],
+  "PYSEC-2024-111": [
+    "https://github.com/langchain-ai/langchainjs/commit/a0fad77d6b569e5872bd4a9d33be0c0785e538a9"
+  ],
+  "PYSEC-2024-118": [
+    "https://github.com/langchain-ai/langchain/commit/73c42306745b0831aa6fe7fe4eeb70d2c2d87a82"
+  ],
+  "PYSEC-2024-115": [
+    "https://github.com/langchain-ai/langchain/commit/c2a3021bb0c5f54649d380b42a0684ca5778c255"
+  ],
+  "PYSEC-2023-110": [
+    "https://github.com/langchain-ai/langchain/pull/8425"
+  ],
+  "PYSEC-2023-91": [
+    "https://github.com/langchain-ai/langchain/pull/6992"
+  ],
+  "PYSEC-2023-146": [
+    "https://github.com/hwchase17/langchain/pull/6003"
+  ],
+  "PYSEC-2024-114": [
+    "https://github.com/langchain-ai/langchainjs/commit/615b9d9ab30a2d23a2f95fb8d7acfdf4b41ad7a6"
+  ],
+  "PYSEC-2023-162": [
+    "https://github.com/langchain-ai/langchain/pull/11302"
+  ],
+  "PYSEC-2023-147": [
+    "https://github.com/langchain-ai/langchain/pull/5640"
+  ],
+  "PYSEC-2023-205": [
+    "https://github.com/langchain-ai/langchain/commit/9ecb7240a480720ec9d739b3877a52f76098a2b8"
+  ],
+  "PYSEC-2024-158": [
+    "https://github.com/sunscrapers/djoser/commit/d33c3993c0c735f23cbedc60fa59fce69354f19d"
+  ],
+  "PYSEC-2017-72": [
+    "https://github.com/sosreport/sos/commit/d7759d3ddae5fe99a340c88a1d370d65cfa73fd6"
+  ],
+  "PYSEC-2021-345": [
+    "https://github.com/aresch/rencode/commit/572ff74586d9b1daab904c6f7f7009ce0143bb75"
+  ],
+  "PYSEC-2021-61": [
+    "https://github.com/mymarilyn/clickhouse-driver/commit/d708ed548e1d6f254ba81a21de8ba543a53b5598"
+  ],
+  "PYSEC-2017-96": [
+    "https://github.com/trevp/tlslite/commit/aca8d4f898b436ff6754e1a9ab96cae976c8a853"
+  ],
+  "PYSEC-2020-215": [
+    "https://github.com/jupyter/notebook/commit/3cec4bbe21756de9f0c4bccf18cf61d840314d74"
+  ],
+  "PYSEC-2018-17": [
+    "https://github.com/jupyter/notebook/commit/107a89fce5f413fb5728c1c5d2c7788e1fb17491"
+  ],
+  "PYSEC-2015-26": [
+    "https://github.com/jupyter/notebook/commit/35f32dd2da804d108a3a3585b69ec3295b2677ed",
+    "https://github.com/ipython/ipython/commit/3ab41641cf6fce3860c73d5cf4645aa12e1e5892"
+  ],
+  "PYSEC-2021-118": [
+    "https://github.com/jupyter/notebook/commit/79fc76e890a8ec42f73a3d009e44ef84c14ef0d5"
+  ],
+  "PYSEC-2018-18": [
+    "https://github.com/jupyter/notebook/commit/288b73e1edbf527740e273fcc69b889460871648"
+  ],
+  "PYSEC-2015-27": [
+    "https://github.com/jupyter/notebook/commit/9e63dd89b603dfbe3a7e774d8a962ee0fa30c0b5",
+    "https://github.com/ipython/ipython/commit/0a8096adf165e2465550bd5893d7e352544e5967"
+  ],
+  "PYSEC-2023-236": [
+    "https://github.com/remarshal-project/remarshal/commit/fd6ac799a02f533c3fc243b49cdd6d21aa7ee494"
+  ],
+  "PYSEC-2024-54": [
+    "https://github.com/Ericsson/codechecker/commit/46bada41e32f3ba0f6011d5c556b579f6dddf07a"
+  ],
+  "PYSEC-2022-233": [
+    "https://github.com/scottcwang/openssh_key_parser/commit/d5b53b4b7e76c5b666fc657019dbf864fb04076c"
+  ],
+  "PYSEC-2017-100": [
+    "https://github.com/devsnd/cherrymusic/commit/62dec34a1ea0741400dd6b6c660d303dcd651e86"
+  ],
+  "PYSEC-2017-99": [
+    "https://github.com/devsnd/cherrymusic/commit/62dec34a1ea0741400dd6b6c660d303dcd651e86"
+  ],
+  "PYSEC-2019-102": [
+    "https://github.com/ProgVal/Limnoria/commit/3848ae78de45b35c029cc333963d436b9d2f0a35"
+  ],
+  "PYSEC-2022-265": [
+    "https://github.com/hyperledger/indy-node/commit/fe507474f77084faef4539101e2bbb4d508a97f5"
+  ],
+  "PYSEC-2022-270": [
+    "https://github.com/hyperledger/indy-node/commit/53a2a1bf1a26cb8ba710fd6adc8bcf275186a4b3"
+  ],
+  "PYSEC-2020-48": [
+    "https://github.com/hyperledger/indy-node/commit/55056f22c83b7c3520488b615e1577e0f895d75a"
+  ],
+  "PYSEC-2023-184": [
+    "https://github.com/opencv/opencv/pull/24274"
+  ],
+  "PYSEC-2018-34": [
+    "https://github.com/numpy/numpy/commit/0bb46c1448b0d3f5453d5182a17ea7ac5854ee15"
+  ],
+  "PYSEC-2018-33": [
+    "https://github.com/numpy/numpy/commit/0bb46c1448b0d3f5453d5182a17ea7ac5854ee15"
+  ],
+  "PYSEC-2024-179": [
+    "https://github.com/OctoPrint/OctoPrint/commit/779894c1bc6478332d14bc9ed1006df1354eb517"
+  ],
+  "PYSEC-2022-286": [
+    "https://github.com/octoprint/octoprint/commit/3e3c11811e216fb371a33e28412df83f9701e5b0"
+  ],
+  "PYSEC-2022-282": [
+    "https://github.com/octoprint/octoprint/commit/40e6217ac1a85cc5ed592873ae49db01d3005da4"
+  ],
+  "PYSEC-2022-200": [
+    "https://github.com/octoprint/octoprint/commit/8087528e4a7ddd15c7d95ff662deb5ef7de90045"
+  ],
+  "PYSEC-2022-283": [
+    "https://github.com/octoprint/octoprint/commit/ef95ef1c101b79394f134e8fce000e6bae046571"
+  ],
+  "PYSEC-2022-201": [
+    "https://github.com/octoprint/octoprint/commit/6d259d7e6f5b0de9a1c762831537a386e53978d3"
+  ],
+  "PYSEC-2022-42975": [
+    "https://github.com/octoprint/octoprint/commit/3cca3a43f3d085e9bbe5a5840c8255bb1b5d052e"
+  ],
+  "PYSEC-2023-195": [
+    "https://github.com/OctoPrint/OctoPrint/commit/d0072cff894509c77e243d6562245ad3079e17db"
+  ],
+  "PYSEC-2024-29": [
+    "https://github.com/OctoPrint/OctoPrint/commit/1729d167b4ae4a5835bbc7211b92c6828b1c4125"
+  ],
+  "PYSEC-2022-43142": [
+    "https://github.com/octoprint/octoprint/commit/1453076ee3e47fcab2dc73664ec2d61d3ef7fc4f"
+  ],
+  "PYSEC-2024-237": [
+    "https://github.com/OctoPrint/OctoPrint/commit/5afbec8d23508edc25b0f1bdef1620580136add4"
+  ],
+  "PYSEC-2022-192": [
+    "https://github.com/xi/django-mfa3/commit/32f656e22df120b84bdf010e014bb19bd97971de"
+  ],
+  "PYSEC-2023-129": [
+    "https://github.com/indico/indico/commit/2ee636d318653fb1ab193803dafbfe3e371d4130"
+  ],
+  "PYSEC-2024-90": [
+    "https://github.com/indico/flask-multipass/commit/0bdcf656d469e5f675cb56fd644d82fea3a97c2a",
+    "https://github.com/indico/indico/commit/7dcb573837b9fd09d95f74d1baeae225b164cc8f"
+  ],
+  "PYSEC-2023-311": [
+    "https://github.com/plone/plone.namedfile/commit/188f66a4577021cf8f2bf7c0f5150f9b9573f167"
+  ],
+  "PYSEC-2022-264": [
+    "https://github.com/mansuf/mangadex-downloader/commit/439cc2825198ebc12b3310c95c39a8c7710c9b42"
+  ],
+  "PYSEC-2019-155": [
+    "https://github.com/martinpitt/python-dbusmock/commit/4e7d0df9093"
+  ],
+  "PYSEC-2022-42996": [
+    "https://github.com/joniles/mpxj/commit/287ad0234213c52b0638565e14bd9cf3ed44cedd"
+  ],
+  "PYSEC-2024-221": [
+    "https://github.com/aio-libs/aiosmtpd/commit/24b6c79c8921cf1800e27ca144f4f37023982bbb"
+  ],
+  "PYSEC-2021-141": [
+    "https://github.com/pygments/pygments/commit/2e7e8c4a7b318f4032493773732754e418279a14"
+  ],
+  "PYSEC-2021-850": [
+    "https://github.com/django-wiki/django-wiki/commit/9eaccc7519e4206a4d2f22640882f0737b2da9c5"
+  ],
+  "PYSEC-2023-291": [
+    "https://github.com/iterative/PyDrive2/commit/c57355dc2033ad90b7050d681b2c3ba548ff0004"
+  ],
+  "PYSEC-2022-302": [
+    "https://github.com/ikus060/rdiffweb/commit/323383d1db656f1b1291be529947bd943a6b0e99"
+  ],
+  "PYSEC-2022-297": [
+    "https://github.com/ikus060/rdiffweb/commit/ee98e5af78ec60db8a17fef6ea0ca250e3f31eec"
+  ],
+  "PYSEC-2022-271": [
+    "https://github.com/ikus060/rdiffweb/commit/f2de2371c5e13ce1c6fd6f9a1ed3e5d46b93cd7e"
+  ],
+  "PYSEC-2022-272": [
+    "https://github.com/ikus060/rdiffweb/commit/233befc33bdc45d4838c773d5aed4408720504c5"
+  ],
+  "PYSEC-2022-42978": [
+    "https://github.com/ikus060/rdiffweb/commit/c27c46bac656b1da74f28eac1b52dfa5df76e6f2"
+  ],
+  "PYSEC-2022-43000": [
+    "https://github.com/ikus060/rdiffweb/commit/6efb995bc32c8a8e9ad755eb813dec991dffb2b8"
+  ],
+  "PYSEC-2022-291": [
+    "https://github.com/ikus060/rdiffweb/commit/667657c6fe2b336c90be37f37fb92f65df4feee3"
+  ],
+  "PYSEC-2022-292": [
+    "https://github.com/ikus060/rdiffweb/commit/667657c6fe2b336c90be37f37fb92f65df4feee3"
+  ],
+  "PYSEC-2022-43001": [
+    "https://github.com/ikus060/rdiffweb/commit/f2a32f2a9f3fb8be1a9432ac3d81d3aacdb13095"
+  ],
+  "PYSEC-2022-281": [
+    "https://github.com/ikus060/rdiffweb/commit/422791ea45713aaaa865bdca74addb9fffd93a71"
+  ],
+  "PYSEC-2022-42977": [
+    "https://github.com/ikus060/rdiffweb/commit/f2a32f2a9f3fb8be1a9432ac3d81d3aacdb13095"
+  ],
+  "PYSEC-2022-43161": [
+    "https://github.com/ikus060/rdiffweb/commit/afc1bdfab5161c74012ff2590a6ec49cc0d8fde0"
+  ],
+  "PYSEC-2023-186": [
+    "https://github.com/ikus060/rdiffweb/commit/06f89b43469aae70e8833e55192721523f86c5a2"
+  ],
+  "PYSEC-2022-289": [
+    "https://github.com/ikus060/rdiffweb/commit/e974df75bdbcff3996ad70bd1b4424ec1485ea3f"
+  ],
+  "PYSEC-2022-43006": [
+    "https://github.com/ikus060/rdiffweb/commit/6afaae56a29536f0118b3380d296c416aa6d078d"
+  ],
+  "PYSEC-2022-43008": [
+    "https://github.com/ikus060/rdiffweb/commit/d1aaa96b665a39fba9e98d6054a9de511ba0a837"
+  ],
+  "PYSEC-2022-298": [
+    "https://github.com/ikus060/rdiffweb/commit/b62c479ff6979563c7c23e7182942bc4f460a2c7"
+  ],
+  "PYSEC-2022-43004": [
+    "https://github.com/ikus060/rdiffweb/commit/e6f0d8002129be90fe82fa3e3ea0a6942caba398"
+  ],
+  "PYSEC-2022-284": [
+    "https://github.com/ikus060/rdiffweb/commit/20fc0d304412cc569b21f31e52cb8b94094d6314"
+  ],
+  "PYSEC-2022-299": [
+    "https://github.com/ikus060/rdiffweb/commit/b62c479ff6979563c7c23e7182942bc4f460a2c7"
+  ],
+  "PYSEC-2022-296": [
+    "https://github.com/ikus060/rdiffweb/commit/2406780831618405a13113377a784f3102465f40"
+  ],
+  "PYSEC-2022-273": [
+    "https://github.com/ikus060/rdiffweb/commit/233befc33bdc45d4838c773d5aed4408720504c5"
+  ],
+  "PYSEC-2022-290": [
+    "https://github.com/ikus060/rdiffweb/commit/39e7dcd4a1f44d2a7bd92b79d78a800910b1b22b"
+  ],
+  "PYSEC-2022-285": [
+    "https://github.com/ikus060/rdiffweb/commit/18a5aabd48fa6d2d2771a25f95610c28a1a097ca"
+  ],
+  "PYSEC-2022-43159": [
+    "https://github.com/ikus060/rdiffweb/commit/b78ec09f4582e363f6f449df6f987127e126c311"
+  ],
+  "PYSEC-2022-43160": [
+    "https://github.com/ikus060/rdiffweb/commit/b78ec09f4582e363f6f449df6f987127e126c311"
+  ],
+  "PYSEC-2022-268": [
+    "https://github.com/ikus060/rdiffweb/commit/7294bb7466532762c93d711211e5958940c1b428"
+  ],
+  "PYSEC-2022-278": [
+    "https://github.com/ikus060/rdiffweb/commit/9125f5a2d918fed0f3fc1c86fa94cd1779ed9f73"
+  ],
+  "PYSEC-2022-43156": [
+    "https://github.com/ikus060/rdiffweb/commit/b5e3bb0a98268d18ceead36ab9b2b7eaacd659a8"
+  ],
+  "PYSEC-2022-43157": [
+    "https://github.com/ikus060/rdiffweb/commit/2ffc2af65c8f8113b06e0b89929c604bcdf844b9"
+  ],
+  "PYSEC-2022-43158": [
+    "https://github.com/ikus060/rdiffweb/commit/4d464b467f14b8eb9103d7f5f0774e49995527c7"
+  ],
+  "PYSEC-2022-43002": [
+    "https://github.com/ikus060/rdiffweb/commit/b2df3679564d0daa2856213bb307d3e34bd89a25"
+  ],
+  "PYSEC-2022-294": [
+    "https://github.com/ikus060/rdiffweb/commit/626cca1b75b6c587afd4241a9692e8929b1921a5"
+  ],
+  "PYSEC-2022-43003": [
+    "https://github.com/ikus060/rdiffweb/commit/5f861670ef8f38ca8eea52a98672d0e0fabb5368"
+  ],
+  "PYSEC-2022-295": [
+    "https://github.com/ikus060/rdiffweb/commit/5ac38b2a75becbab9f948bd5e37ecbcd9f0b362e"
+  ],
+  "PYSEC-2022-43005": [
+    "https://github.com/ikus060/rdiffweb/commit/bc4bed89affcba71251fe54ed10639da9d392c1d"
+  ],
+  "PYSEC-2022-43007": [
+    "https://github.com/ikus060/rdiffweb/commit/6afaae56a29536f0118b3380d296c416aa6d078d"
+  ],
+  "PYSEC-2022-293": [
+    "https://github.com/ikus060/rdiffweb/commit/667657c6fe2b336c90be37f37fb92f65df4feee3"
+  ],
+  "PYSEC-2022-43009": [
+    "https://github.com/ikus060/rdiffweb/commit/6e9ee210548f6d3210704cac302cfc7cdb239765"
+  ],
+  "PYSEC-2022-43010": [
+    "https://github.com/ikus060/rdiffweb/commit/c4a19cf67d575c4886171b8efcbf4675d51f3929"
+  ],
+  "PYSEC-2022-287": [
+    "https://github.com/ikus060/rdiffweb/commit/ac334dd27ceadac0661b1e2e059a8423433c3fee"
+  ],
+  "PYSEC-2023-17": [
+    "https://github.com/ipython/ipython/commit/385d69325319a5972ee9b5983638e3617f21cb1f"
+  ],
+  "PYSEC-2017-46": [
+    "https://github.com/ipython/ipython/commit/c2078a53543ed502efd968649fee1125e0eb549c"
+  ],
+  "PYSEC-2017-45": [
+    "https://github.com/ipython/ipython/commit/c2078a53543ed502efd968649fee1125e0eb549c"
+  ],
+  "PYSEC-2017-47": [
+    "https://github.com/ipython/ipython/commit/a05fe052a18810e92d9be8c1185952c13fe4e5b0"
+  ],
+  "PYSEC-2022-12": [
+    "https://github.com/ipython/ipython/commit/46a51ed69cdf41b4333943d9ceeb945c4ede5668"
+  ],
+  "PYSEC-2015-24": [
+    "https://github.com/jupyter/notebook/commit/35f32dd2da804d108a3a3585b69ec3295b2677ed",
+    "https://github.com/ipython/ipython/commit/3ab41641cf6fce3860c73d5cf4645aa12e1e5892"
+  ],
+  "PYSEC-2015-25": [
+    "https://github.com/jupyter/notebook/commit/9e63dd89b603dfbe3a7e774d8a962ee0fa30c0b5",
+    "https://github.com/ipython/ipython/commit/0a8096adf165e2465550bd5893d7e352544e5967"
+  ],
+  "PYSEC-2022-43016": [
+    "https://github.com/jrspruitt/ubi_reader/commit/d5d68e6b1b9f7070c29df5f67fc060f579ae9139"
+  ],
+  "PYSEC-2022-301": [
+    "https://github.com/pyupio/dparse/commit/8c990170bbd6c0cf212f1151e9025486556062d5"
+  ],
+  "PYSEC-2021-851": [
+    "https://github.com/dpgaspar/Flask-AppBuilder/commit/eba517aab121afa3f3f2edb011ec6bc4efd61fbc"
+  ],
+  "PYSEC-2021-90": [
+    "https://github.com/dpgaspar/Flask-AppBuilder/commit/780bd0e8fbf2d36ada52edb769477e0a4edae580"
+  ],
+  "PYSEC-2021-359": [
+    "https://github.com/dpgaspar/Flask-AppBuilder/commit/6af28521589599b1dbafd6313256229ee9a4fa74"
+  ],
+  "PYSEC-2023-94": [
+    "https://github.com/dpgaspar/Flask-AppBuilder/commit/ae25ad4c87a9051ebe4a4e8f02aee73232642626"
+  ],
+  "PYSEC-2024-100": [
+    "https://github.com/OpenC3/cosmos/commit/762d7e0e93bdc2f340b1e42acccedc78994a576e"
+  ],
+  "PYSEC-2024-121": [
+    "https://github.com/OpenC3/cosmos/commit/b5ab34fe7fa54c0c8171c4aa3caf4e03d6f63bd7"
+  ],
+  "PYSEC-2024-101": [
+    "https://github.com/OpenC3/cosmos/commit/a34e61aea5a465f0ab3e57d833ae7ff4cafd710b"
+  ],
+  "PYSEC-2021-369": [
+    "https://github.com/adamghill/django-unicorn/commit/3a832a9e3f6455ddd3b87f646247269918ad10c6"
+  ],
+  "PYSEC-2022-43062": [
+    "https://github.com/manugarg/pacparser/commit/853e8f45607cb07b877ffd270c63dbcdd5201ad9"
+  ],
+  "PYSEC-2020-42": [
+    "https://github.com/AntonKueltz/fastecdsa/commit/4a16daeaf139be20654ef58a9fe4c79dc030458c"
+  ],
+  "PYSEC-2024-39": [
+    "https://github.com/AntonKueltz/fastecdsa/commit/57fc5689c95d649dab7ef60cc99ac64589f01e36"
+  ],
+  "PYSEC-2022-248": [
+    "https://github.com/streamlit/streamlit/commit/80d9979d5f4a00217743d607078a1d867fad8acf"
+  ],
+  "PYSEC-2024-153": [
+    "https://github.com/streamlit/streamlit/commit/3a639859cfdfba2187c81897d44a3e33825eb0a3"
+  ],
+  "PYSEC-2023-50": [
+    "https://github.com/streamlit/streamlit/commit/afcf880c60e5d7538936cc2d9721b9e1bc02b075"
+  ],
+  "PYSEC-2020-66": [
+    "https://github.com/MISP/MISP-maltego/commit/3ccde66dab4096ab5663e69f352992cc73e1160b"
+  ],
+  "PYSEC-2023-262": [
+    "https://github.com/ArjunSharda/Searchor/pull/130"
+  ],
+  "PYSEC-2021-315": [
+    "https://github.com/jupyterhub/nbgitpuller/commit/07690644f29a566011dd0d7ba14cae3eb0490481"
+  ],
+  "PYSEC-2022-42993": [
+    "https://github.com/DataDog/guarddog/commit/37c7d0767ba28f4df46117d478f97652594c491c"
+  ],
+  "PYSEC-2022-42994": [
+    "https://github.com/DataDog/guarddog/pull/89/commits/a56aff58264cb6b7855d71b00dc10c39a5dbd306"
+  ],
+  "PYSEC-2016-24": [
+    "https://github.com/bottlepy/bottle/commit/6d7e13da0f998820800ecb3fe9ccee4189aefb54"
+  ],
+  "PYSEC-2022-227": [
+    "https://github.com/bottlepy/bottle/commit/e140e1b54da721a660f2eb9d58a106b7b3ff2f00"
+  ],
+  "PYSEC-2020-30": [
+    "https://github.com/ilanschnell/bsdiff4/commit/49a4cee2feef7deaf9d89e5e793a8824930284d7"
+  ],
+  "PYSEC-2023-24": [
+    "https://github.com/executablebooks/markdown-it-py/commit/ae03c6107dfa18e648f6fdd1280f5b89092d5d49"
+  ],
+  "PYSEC-2023-23": [
+    "https://github.com/executablebooks/markdown-it-py/commit/53ca3e9c2b9e9b295f6abf7f4ad2730a9b70f68c"
+  ],
+  "PYSEC-2018-108": [
+    "https://github.com/ronf/asyncssh/commit/c161e26cdc0d41b745b63d9f17b437f073bf7ba4"
+  ],
+  "PYSEC-2021-48": [
+    "https://github.com/IdentityPython/pysaml2/commit/1d8fd268f5bf887480a403a7a5ef8f048157cc14"
+  ],
+  "PYSEC-2017-25": [
+    "https://github.com/rohe/pysaml2/commit/6e09a25d9b4b7aa7a506853210a9a14100b8bc9b"
+  ],
+  "PYSEC-2020-94": [
+    "https://github.com/IdentityPython/pysaml2/commit/f27c7e7a7010f83380566a219fd6a290a00f2b6e"
+  ],
+  "PYSEC-2021-49": [
+    "https://github.com/IdentityPython/pysaml2/commit/46578df0695269a16f1c94171f1429873f90ed99"
+  ],
+  "PYSEC-2017-67": [
+    "https://github.com/rohe/pysaml2/commit/6e09a25d9b4b7aa7a506853210a9a14100b8bc9b"
+  ],
+  "PYSEC-2022-267": [
+    "https://github.com/osuosl/twisted_vncauthproxy/commit/edc149af29242178091b2d6fcd42c3ef0851644b"
+  ],
+  "PYSEC-2022-14": [
+    "https://github.com/delgan/loguru/commit/ea39375e62f9b8f18e2ca798a5c0fb8c972b7eaa"
+  ],
+  "PYSEC-2022-238": [
+    "https://github.com/codecov/codecov-python/commit/2a80aa434f74feb31242b6f213b75ce63ae97902"
+  ],
+  "PYSEC-2022-34": [
+    "https://github.com/httpie/httpie/commit/65ab7d5caaaf2f95e61f9dd65441801c2ddee38b"
+  ],
+  "PYSEC-2022-167": [
+    "https://github.com/httpie/httpie/commit/65ab7d5caaaf2f95e61f9dd65441801c2ddee38b"
+  ],
+  "PYSEC-2024-119": [
+    "https://github.com/gaizhenbiao/chuanhuchatgpt/commit/919222d285d73b9dcd71fb34de379eef8c90d175"
+  ],
+  "PYSEC-2024-112": [
+    "https://github.com/gaizhenbiao/chuanhuchatgpt/commit/2836fd1db3efcd5ede63c0e7fbbdf677730dbb51"
+  ],
+  "PYSEC-2024-113": [
+    "https://github.com/gaizhenbiao/chuanhuchatgpt/commit/ccc7479ace5c9e1a1d9f4daf2e794ffd3865fc2b"
+  ],
+  "PYSEC-2024-170": [
+    "https://github.com/zenml-io/zenml/commit/68bcb3ba60cba9729c9713a49c39502d40fb945e"
+  ],
+  "PYSEC-2024-105": [
+    "https://github.com/zenml-io/zenml/commit/afcaf741ef9114c9b32f722f101b97de3d8d147b"
+  ],
+  "PYSEC-2024-176": [
+    "https://github.com/zenml-io/zenml/commit/21edd863c0ba53c1110b6f018a07c2d6853cf6d4"
+  ],
+  "PYSEC-2024-194": [
+    "https://github.com/zenml-io/zenml/commit/f863fde1269bc355951f8cfc826c0244d88ad5e9"
+  ],
+  "PYSEC-2024-169": [
+    "https://github.com/zenml-io/zenml/commit/b95f083efffa56831cd41d8ed536aeb0b6038fa3"
+  ],
+  "PYSEC-2024-193": [
+    "https://github.com/zenml-io/zenml/commit/58cb3d987372c91eb605853c35325701733337c2"
+  ],
+  "PYSEC-2023-19": [
+    "https://github.com/kakwa/ldapcherry/pull/16"
+  ],
+  "PYSEC-2024-94": [
+    "https://github.com/micropython/micropython/commit/4bed614e707c0644c06e117f848fa12605c711cd"
+  ],
+  "PYSEC-2023-257": [
+    "https://github.com/jimmo/micropython/commit/8b24aa36ba978eafc6114b6798b47b7bfecdca26"
+  ],
+  "PYSEC-2024-88": [
+    "https://github.com/micropython/micropython/commit/908ab1ceca15ee6fd0ef82ca4cba770a3ec41894"
+  ],
+  "PYSEC-2024-93": [
+    "https://github.com/micropython/micropython/commit/29943546343c92334e8518695a11fc0e2ceea68b"
+  ],
+  "PYSEC-2024-72": [
+    "https://github.com/lf-edge/ekuiper/commit/1a9c745649438feaac357d282959687012b65503"
+  ],
+  "PYSEC-2021-21": [
+    "https://github.com/matrix-org/sydent/commit/0523511d2fb40f2738f8a8549868f44b96e5dab7"
+  ],
+  "PYSEC-2023-139": [
+    "https://github.com/matrix-org/sydent/commit/1cd748307c6b168b66154e6c4db715d4b9551261"
+  ],
+  "PYSEC-2021-23": [
+    "https://github.com/matrix-org/sydent/commit/4469d1d42b2b1612b70638224c07e19623039c42"
+  ],
+  "PYSEC-2021-22": [
+    "https://github.com/matrix-org/sydent/commit/3d531ed50d2fd41ac387f36d44d3fb2c62dd22d3"
+  ],
+  "PYSEC-2019-241": [
+    "https://github.com/OSGeo/gdal/commit/148115fcc40f1651a5d15fa34c9a8c528e7147bb"
+  ],
+  "PYSEC-2022-43065": [
+    "https://github.com/OSGeo/gdal/pull/4944"
+  ],
+  "PYSEC-2021-888": [
+    "https://github.com/OSGeo/gdal/commit/767e3a56144f676ca738ef8f700e0e56035bd05a"
+  ],
+  "PYSEC-2022-33": [
+    "https://github.com/Backblaze/b2-sdk-python/commit/62476638986e5b6d7459aca5ef8ce220760226e0"
+  ],
+  "PYSEC-2017-113": [
+    "https://github.com/aquynh/capstone/commit/6fe86eef621b9849f51a5e1e5d73258a93440403"
+  ],
+  "PYSEC-2019-242": [
+    "https://github.com/aquynh/capstone/commit/87a25bb543c8e4c09b48d4b4a6c7db31ce58df06"
+  ],
+  "PYSEC-2021-428": [
+    "https://github.com/jupyter/nbdime/commit/e44a5cc7677f24b45ebafc756db49058c2f750ea"
+  ],
+  "PYSEC-2016-4": [
+    "https://github.com/latchset/jwcrypto/commit/eb5be5bd94c8cae1d7f3ba9801377084d8e5a7ba"
+  ],
+  "PYSEC-2021-47": [
+    "https://github.com/samuelcolvin/pydantic/commit/7e83fdd2563ffac081db7ecdf1affa65ef38c468"
+  ],
+  "PYSEC-2023-82": [
+    "https://github.com/django-ses/django-ses/commit/b71b5f413293a13997b6e6314086cb9c22629795"
+  ],
+  "PYSEC-2017-68": [
+    "https://github.com/recurly/recurly-client-python/commit/049c74699ce93cf126feff06d632ea63fba36742"
+  ],
+  "PYSEC-2023-206": [
+    "https://github.com/seleniumhq/selenium/commit/023a0d52f106321838ab1c0997e76693f4dcbdf6"
+  ],
+  "PYSEC-2017-104": [
+    "https://github.com/poezio/slixmpp/commit/22664ee7b86c8e010f312b66d12590fb47160ad8"
+  ],
+  "PYSEC-2021-334": [
+    "https://github.com/facebookresearch/ParlAI/commit/507d066ef432ea27d3e201da08009872a2f37725"
+  ],
+  "PYSEC-2024-97": [
+    "https://github.com/apache/submarine/pull/1125"
+  ],
+  "PYSEC-2025-11": [
+    "https://github.com/run-llama/llama_index/commit/159ce485a1168100bb219dc1b93133f1121579d9"
+  ],
+  "PYSEC-2021-860": [
+    "https://github.com/croatiacontrolltd/asterix/commit/3f765d387d239ccc44e278a2ffa600fb6a6587f9"
+  ],
+  "PYSEC-2021-853": [
+    "https://github.com/peopledoc/vault-cli/commit/3ba3955887fd6b7d4d646c8b260f21cebf5db852"
+  ],
+  "PYSEC-2020-333": [
+    "https://github.com/tensorflow/tensorflow/commit/ebc70b7a592420d3d2f359e4b1694c236b82c7ae"
+  ],
+  "PYSEC-2020-325": [
+    "https://github.com/tensorflow/tensorflow/commit/d58c96946b2880991d63d1dacacb32f0a4dfa453"
+  ],
+  "PYSEC-2022-113": [
+    "https://github.com/tensorflow/tensorflow/commit/f57315566d7094f322b784947093406c2aea0d7d"
+  ],
+  "PYSEC-2022-151": [
+    "https://github.com/tensorflow/tensorflow/commit/0aaaae6eca5a7175a193696383f582f53adab23f"
+  ],
+  "PYSEC-2021-745": [
+    "https://github.com/tensorflow/tensorflow/commit/82e6203221865de4008445b13c69b6826d2b28d9"
+  ],
+  "PYSEC-2021-700": [
+    "https://github.com/tensorflow/tensorflow/commit/a3d9f9be9ac2296615644061b40cefcee341dcc4"
+  ],
+  "PYSEC-2021-645": [
+    "https://github.com/tensorflow/tensorflow/commit/b1cc5e5a50e7cee09f2c6eb48eb40ee9c4125025"
+  ],
+  "PYSEC-2021-702": [
+    "https://github.com/tensorflow/tensorflow/commit/63c6a29d0f2d692b247f7bf81f8732d6442fad09"
+  ],
+  "PYSEC-2020-321": [
+    "https://github.com/tensorflow/tensorflow/commit/adf095206f25471e864a8e63a0f1caef53a0e3a6"
+  ],
+  "PYSEC-2021-815": [
+    "https://github.com/tensorflow/tensorflow/commit/5c8c9a8bfe750f9743d0c859bae112060b216f5c"
+  ],
+  "PYSEC-2021-708": [
+    "https://github.com/tensorflow/tensorflow/commit/5899741d0421391ca878da47907b1452f06aaf1b"
+  ],
+  "PYSEC-2022-142": [
+    "https://github.com/tensorflow/tensorflow/commit/c79ccba517dbb1a0ccb9b01ee3bd2a63748b60dd"
+  ],
+  "PYSEC-2021-752": [
+    "https://github.com/tensorflow/tensorflow/commit/a2b743f6017d7b97af1fe49087ae15f0ac634373"
+  ],
+  "PYSEC-2022-119": [
+    "https://github.com/tensorflow/tensorflow/commit/2b7100d6cdff36aa21010a82269bc05a6d1cc74a"
+  ],
+  "PYSEC-2020-308": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-707": [
+    "https://github.com/tensorflow/tensorflow/commit/b1b323042264740c398140da32e93fb9c2c9f33e"
+  ],
+  "PYSEC-2021-756": [
+    "https://github.com/tensorflow/tensorflow/commit/96f364a1ca3009f98980021c4b32be5fdcca33a1"
+  ],
+  "PYSEC-2020-305": [
+    "https://github.com/tensorflow/tensorflow/commit/da8558533d925694483d2c136a9220d6d49d843c"
+  ],
+  "PYSEC-2021-789": [
+    "https://github.com/tensorflow/tensorflow/commit/23d6383eb6c14084a8fc3bdf164043b974818012"
+  ],
+  "PYSEC-2022-109": [
+    "https://github.com/tensorflow/tensorflow/commit/002408c3696b173863228223d535f9de72a101a9"
+  ],
+  "PYSEC-2022-146": [
+    "https://github.com/tensorflow/tensorflow/commit/c2426bba00a01de6913738df8fa78e0215fcce02"
+  ],
+  "PYSEC-2021-661": [
+    "https://github.com/tensorflow/tensorflow/commit/efea03b38fb8d3b81762237dc85e579cc5fc6e87"
+  ],
+  "PYSEC-2021-767": [
+    "https://github.com/tensorflow/tensorflow/commit/1071f554dbd09f7e101324d366eec5f4fe5a3ece"
+  ],
+  "PYSEC-2022-137": [
+    "https://github.com/tensorflow/tensorflow/commit/ef1d027be116f25e25bb94a60da491c2cf55bd0b"
+  ],
+  "PYSEC-2020-324": [
+    "https://github.com/tensorflow/tensorflow/commit/0b5662bc2be13a8c8f044d925d87fb6e56247cd8"
+  ],
+  "PYSEC-2021-679": [
+    "https://github.com/tensorflow/tensorflow/commit/99085e8ff02c3763a0ec2263e44daec416f6a387"
+  ],
+  "PYSEC-2022-143": [
+    "https://github.com/tensorflow/tensorflow/commit/92dba16749fae36c246bec3f9ba474d9ddeb7662"
+  ],
+  "PYSEC-2021-764": [
+    "https://github.com/tensorflow/tensorflow/commit/ac117ee8a8ea57b73d34665cdf00ef3303bc0b11"
+  ],
+  "PYSEC-2021-804": [
+    "https://github.com/tensorflow/tensorflow/commit/12b1ff82b3f26ff8de17e58703231d5a02ef1b8b"
+  ],
+  "PYSEC-2021-817": [
+    "https://github.com/tensorflow/tensorflow/commit/701cfaca222a82afbeeb17496bd718baa65a67d2"
+  ],
+  "PYSEC-2021-799": [
+    "https://github.com/tensorflow/tensorflow/commit/15691e456c7dc9bd6be203b09765b063bf4a380c"
+  ],
+  "PYSEC-2021-754": [
+    "https://github.com/tensorflow/tensorflow/commit/482da92095c4d48f8784b1f00dda4f81c28d2988"
+  ],
+  "PYSEC-2022-126": [
+    "https://github.com/tensorflow/tensorflow/commit/f0147751fd5d2ff23251149ebad9af9f03010732"
+  ],
+  "PYSEC-2021-790": [
+    "https://github.com/tensorflow/tensorflow/commit/4e2565483d0ffcadc719bd44893fb7f609bb5f12"
+  ],
+  "PYSEC-2021-766": [
+    "https://github.com/tensorflow/tensorflow/commit/01cff3f986259d661103412a20745928c727326f"
+  ],
+  "PYSEC-2021-694": [
+    "https://github.com/tensorflow/tensorflow/commit/5e52ef5a461570cfb68f3bdbbebfe972cb4e0fd8"
+  ],
+  "PYSEC-2021-692": [
+    "https://github.com/tensorflow/tensorflow/commit/3f6fe4dfef6f57e768260b48166c27d148f3015f"
+  ],
+  "PYSEC-2021-639": [
+    "https://github.com/tensorflow/tensorflow/commit/030af767d357d1b4088c4a25c72cb3906abac489"
+  ],
+  "PYSEC-2022-155": [
+    "https://github.com/tensorflow/tensorflow/commit/448a16182065bd08a202d9057dd8ca541e67996c"
+  ],
+  "PYSEC-2022-144": [
+    "https://github.com/tensorflow/tensorflow/commit/1361fb7e29449629e1df94d44e0427ebec8c83c7"
+  ],
+  "PYSEC-2021-800": [
+    "https://github.com/tensorflow/tensorflow/commit/d6b57f461b39fd1aa8c1b870f1b974aac3554955"
+  ],
+  "PYSEC-2022-104": [
+    "https://github.com/tensorflow/tensorflow/commit/3218043d6d3a019756607643cf65574fbfef5d7a"
+  ],
+  "PYSEC-2021-723": [
+    "https://github.com/tensorflow/tensorflow/commit/6d36ba65577006affb272335b7c1abd829010708"
+  ],
+  "PYSEC-2021-688": [
+    "https://github.com/tensorflow/tensorflow/commit/1c56f53be0b722ca657cbc7df461ed676c8642a2"
+  ],
+  "PYSEC-2021-658": [
+    "https://github.com/tensorflow/tensorflow/commit/44b7f486c0143f68b56c34e2d01e146ee445134a"
+  ],
+  "PYSEC-2021-805": [
+    "https://github.com/tensorflow/tensorflow/commit/a871989d7b6c18cdebf2fb4f0e5c5b62fbc19edf"
+  ],
+  "PYSEC-2021-660": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2022-123": [
+    "https://github.com/tensorflow/tensorflow/commit/a4e401da71458d253b05e41f28637b65baf64be4"
+  ],
+  "PYSEC-2021-683": [
+    "https://github.com/tensorflow/tensorflow/commit/7f283ff806b2031f407db64c4d3edcda8fb9f9f5"
+  ],
+  "PYSEC-2020-327": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2022-153": [
+    "https://github.com/tensorflow/tensorflow/commit/0a365c029e437be0349c31f8d4c9926b69fa3fa1"
+  ],
+  "PYSEC-2021-685": [
+    "https://github.com/tensorflow/tensorflow/commit/51300ba1cc2f487aefec6e6631fef03b0e08b298"
+  ],
+  "PYSEC-2020-323": [
+    "https://github.com/tensorflow/tensorflow/commit/8ee24e7949a203d234489f9da2c5bf45a7d5157d"
+  ],
+  "PYSEC-2022-120": [
+    "https://github.com/tensorflow/tensorflow/commit/e5b0eec199c2d03de54fd6a7fd9275692218e2bc"
+  ],
+  "PYSEC-2021-835": [
+    "https://github.com/tensorflow/tensorflow/commit/8b202f08d52e8206af2bdb2112a62fafbc546ec7"
+  ],
+  "PYSEC-2021-812": [
+    "https://github.com/tensorflow/tensorflow/commit/7731e8dfbe4a56773be5dc94d631611211156659"
+  ],
+  "PYSEC-2021-710": [
+    "https://github.com/tensorflow/tensorflow/commit/4c0ee937c0f61c4fc5f5d32d9bb4c67428012a60"
+  ],
+  "PYSEC-2021-782": [
+    "https://github.com/tensorflow/tensorflow/commit/532f5c5a547126c634fefd43bbad1dc6417678ac"
+  ],
+  "PYSEC-2022-138": [
+    "https://github.com/tensorflow/tensorflow/commit/0657c83d08845cc434175934c642299de2c0f042"
+  ],
+  "PYSEC-2021-827": [
+    "https://github.com/tensorflow/tensorflow/commit/ca38dab9d3ee66c5de06f11af9a4b1200da5ef75"
+  ],
+  "PYSEC-2020-315": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-646": [
+    "https://github.com/tensorflow/tensorflow/commit/8f37b52e1320d8d72a9529b2468277791a261197"
+  ],
+  "PYSEC-2021-739": [
+    "https://github.com/tensorflow/tensorflow/commit/14607c0707040d775e06b6817325640cb4b5864c"
+  ],
+  "PYSEC-2021-706": [
+    "https://github.com/tensorflow/tensorflow/commit/32fdcbff9d06d010d908fcc4bd4b36eb3ce15925"
+  ],
+  "PYSEC-2021-726": [
+    "https://github.com/tensorflow/tensorflow/commit/3ebedd7e345453d68e279cfc3e4072648e5e12e5"
+  ],
+  "PYSEC-2021-677": [
+    "https://github.com/tensorflow/tensorflow/commit/480641e3599775a8895254ffbc0fc45621334f68"
+  ],
+  "PYSEC-2022-157": [
+    "https://github.com/tensorflow/tensorflow/commit/35f0fabb4c178253a964d7aabdbb15c6a398b69a"
+  ],
+  "PYSEC-2021-825": [
+    "https://github.com/tensorflow/tensorflow/commit/a8ad3e5e79c75f36edb81e0ba3f3c0c5442aeddc"
+  ],
+  "PYSEC-2022-145": [
+    "https://github.com/tensorflow/tensorflow/commit/1fb27733f943295d874417630edd3b38b34ce082"
+  ],
+  "PYSEC-2021-741": [
+    "https://github.com/tensorflow/tensorflow/commit/e07e1c3d26492c06f078c7e5bf2d138043e199c1"
+  ],
+  "PYSEC-2021-653": [
+    "https://github.com/tensorflow/tensorflow/commit/cfa91be9863a91d5105a3b4941096044ab32036b"
+  ],
+  "PYSEC-2020-304": [
+    "https://github.com/tensorflow/tensorflow/commit/49f73c55d56edffebde4bca4a407ad69c1cae433"
+  ],
+  "PYSEC-2021-763": [
+    "https://github.com/tensorflow/tensorflow/commit/5ecec9c6fbdbc6be03295685190a45e7eee726ab"
+  ],
+  "PYSEC-2022-125": [
+    "https://github.com/tensorflow/tensorflow/commit/6c0b2b70eeee588591680f5b7d5d38175fd7cdf6"
+  ],
+  "PYSEC-2021-642": [
+    "https://github.com/tensorflow/tensorflow/commit/b055b9c474cd376259dde8779908f9eeaf097d93"
+  ],
+  "PYSEC-2021-673": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2022-106": [
+    "https://github.com/tensorflow/tensorflow/commit/b64638ec5ccaa77b7c1eb90958e3d85ce381f91b"
+  ],
+  "PYSEC-2020-307": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-760": [
+    "https://github.com/tensorflow/tensorflow/commit/7bdf50bb4f5c54a4997c379092888546c97c3ebd"
+  ],
+  "PYSEC-2020-314": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-703": [
+    "https://github.com/tensorflow/tensorflow/commit/6fc9141f42f6a72180ecd24021c3e6b36165fe0d"
+  ],
+  "PYSEC-2022-134": [
+    "https://github.com/tensorflow/tensorflow/commit/8a513cec4bec15961fbfdedcaa5376522980455c"
+  ],
+  "PYSEC-2021-747": [
+    "https://github.com/tensorflow/tensorflow/commit/d9204be9f49520cdaaeb2541d1dc5187b23f31d9"
+  ],
+  "PYSEC-2022-108": [
+    "https://github.com/tensorflow/tensorflow/commit/58b34c6c8250983948b5a781b426f6aa01fd47af"
+  ],
+  "PYSEC-2021-724": [
+    "https://github.com/tensorflow/tensorflow/commit/6841e522a3e7d48706a02e8819836e809f738682"
+  ],
+  "PYSEC-2021-691": [
+    "https://github.com/tensorflow/tensorflow/commit/faa76f39014ed3b5e2c158593b1335522e573c7f"
+  ],
+  "PYSEC-2022-150": [
+    "https://github.com/tensorflow/tensorflow/commit/3d89911481ba6ebe8c88c1c0b595412121e6c645"
+  ],
+  "PYSEC-2021-777": [
+    "https://github.com/tensorflow/tensorflow/commit/be7a4de6adfbd303ce08be4332554dff70362612"
+  ],
+  "PYSEC-2021-770": [
+    "https://github.com/tensorflow/tensorflow/commit/93f428fd1768df147171ed674fee1fc5ab8309ec"
+  ],
+  "PYSEC-2021-666": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2020-311": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-676": [
+    "https://github.com/tensorflow/tensorflow/commit/548b5eaf23685d86f722233d8fbc21d0a4aecb96"
+  ],
+  "PYSEC-2020-335": [
+    "https://github.com/tensorflow/tensorflow/commit/8b5b9dc96666a3a5d27fad7179ff215e3b74b67c"
+  ],
+  "PYSEC-2022-107": [
+    "https://github.com/tensorflow/tensorflow/commit/37c01fb5e25c3d80213060460196406c43d31995"
+  ],
+  "PYSEC-2021-695": [
+    "https://github.com/tensorflow/tensorflow/commit/ef0c008ee84bad91ec6725ddc42091e19a30cf0e"
+  ],
+  "PYSEC-2021-730": [
+    "https://github.com/tensorflow/tensorflow/commit/5117e0851348065ed59c991562c0ec80d9193db2"
+  ],
+  "PYSEC-2021-686": [
+    "https://github.com/tensorflow/tensorflow/commit/a84358aa12f0b1518e606095ab9cfddbf597c121"
+  ],
+  "PYSEC-2021-665": [
+    "https://github.com/tensorflow/tensorflow/commit/4f663d4b8f0bec1b48da6fa091a7d29609980fa4"
+  ],
+  "PYSEC-2022-132": [
+    "https://github.com/tensorflow/tensorflow/commit/b51b82fe65ebace4475e3c54eb089c18a4403f1c"
+  ],
+  "PYSEC-2021-638": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-652": [
+    "https://github.com/tensorflow/tensorflow/commit/b12aa1d44352de21d1a6faaf04172d8c2508b42b"
+  ],
+  "PYSEC-2021-833": [
+    "https://github.com/tensorflow/tensorflow/commit/f410212e373eb2aec4c9e60bf3702eba99a38aba"
+  ],
+  "PYSEC-2021-689": [
+    "https://github.com/tensorflow/tensorflow/commit/31bd5026304677faa8a0b77602c6154171b9aec1"
+  ],
+  "PYSEC-2020-332": [
+    "https://github.com/tensorflow/tensorflow/commit/ace0c15a22f7f054abcc1f53eabbcb0a1239a9e2"
+  ],
+  "PYSEC-2021-746": [
+    "https://github.com/tensorflow/tensorflow/commit/87158f43f05f2720a374f3e6d22a7aaa3a33f750"
+  ],
+  "PYSEC-2021-749": [
+    "https://github.com/tensorflow/tensorflow/commit/301ae88b331d37a2a16159b65b255f4f9eb39314"
+  ],
+  "PYSEC-2020-310": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2021-753": [
+    "https://github.com/tensorflow/tensorflow/commit/4aacb30888638da75023e6601149415b39763d76"
+  ],
+  "PYSEC-2020-306": [
+    "https://github.com/tensorflow/tensorflow/commit/22e07fb204386768e5bcbea563641ea11f96ceb8"
+  ],
+  "PYSEC-2021-733": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2022-112": [
+    "https://github.com/tensorflow/tensorflow/commit/f68fdab93fb7f4ddb4eb438c8fe052753c9413e8"
+  ],
+  "PYSEC-2021-721": [
+    "https://github.com/tensorflow/tensorflow/commit/106d8f4fb89335a2c52d7c895b7a7485465ca8d9"
+  ],
+  "PYSEC-2021-816": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2021-826": [
+    "https://github.com/tensorflow/tensorflow/commit/e6cf28c72ba2eb949ca950d834dd6d66bb01cfae"
+  ],
+  "PYSEC-2021-832": [
+    "https://github.com/tensorflow/tensorflow/commit/68867bf01239d9e1048f98cbad185bf4761bedd3"
+  ],
+  "PYSEC-2021-772": [
+    "https://github.com/tensorflow/tensorflow/commit/8a84f7a2b5a2b27ecf88d25bad9ac777cd2f7992"
+  ],
+  "PYSEC-2022-117": [
+    "https://github.com/tensorflow/tensorflow/commit/6f4d3e8139ec724dbbcb40505891c81dd1052c4a"
+  ],
+  "PYSEC-2021-792": [
+    "https://github.com/tensorflow/tensorflow/commit/5b048e87e4e55990dae6b547add4dae59f4e1c76"
+  ],
+  "PYSEC-2021-664": [
+    "https://github.com/tensorflow/tensorflow/commit/c570e2ecfc822941335ad48f6e10df4e21f11c96"
+  ],
+  "PYSEC-2021-769": [
+    "https://github.com/tensorflow/tensorflow/commit/ff8894044dfae5568ecbf2ed514c1a37dc394f1b"
+  ],
+  "PYSEC-2021-727": [
+    "https://github.com/tensorflow/tensorflow/commit/4253f96a58486ffe84b61c0415bb234a4632ee73"
+  ],
+  "PYSEC-2021-670": [
+    "https://github.com/tensorflow/tensorflow/commit/20431e9044cf2ad3c0323c34888b192f3289af6b"
+  ],
+  "PYSEC-2021-722": [
+    "https://github.com/tensorflow/tensorflow/commit/f61c57bd425878be108ec787f4d96390579fb83e"
+  ],
+  "PYSEC-2021-798": [
+    "https://github.com/tensorflow/tensorflow/commit/eb921122119a6b6e470ee98b89e65d721663179d"
+  ],
+  "PYSEC-2021-656": [
+    "https://github.com/tensorflow/tensorflow/commit/e6a7c7cc18c3aaad1ae0872cb0a959f5c923d2bd"
+  ],
+  "PYSEC-2021-768": [
+    "https://github.com/tensorflow/tensorflow/commit/f2a673bd34f0d64b8e40a551ac78989d16daad09"
+  ],
+  "PYSEC-2021-697": [
+    "https://github.com/tensorflow/tensorflow/commit/79865b542f9ffdc9caeb255631f7c56f1d4b6517"
+  ],
+  "PYSEC-2022-154": [
+    "https://github.com/tensorflow/tensorflow/commit/955059813cc325dc1db5e2daa6221271406d4439"
+  ],
+  "PYSEC-2022-135": [
+    "https://github.com/tensorflow/tensorflow/commit/5b491cd5e41ad63735161cec9c2a568172c8b6a3"
+  ],
+  "PYSEC-2021-773": [
+    "https://github.com/tensorflow/tensorflow/commit/9c87c32c710d0b5b53dc6fd3bfde4046e1f7a5ad"
+  ],
+  "PYSEC-2021-681": [
+    "https://github.com/tensorflow/tensorflow/commit/1a2a87229d1d61e23a39373777c056161eb4084d"
+  ],
+  "PYSEC-2021-663": [
+    "https://github.com/tensorflow/tensorflow/commit/f6c40f0c6cbf00d46c7717a26419f2062f2f8694"
+  ],
+  "PYSEC-2021-654": [
+    "https://github.com/tensorflow/tensorflow/commit/a1b11d2fdd1e51bfe18bb1ede804f60abfa92da6"
+  ],
+  "PYSEC-2021-719": [
+    "https://github.com/tensorflow/tensorflow/commit/2c74674348a4708ced58ad6eb1b23354df8ee044"
+  ],
+  "PYSEC-2021-720": [
+    "https://github.com/tensorflow/tensorflow/commit/ff489d95a9006be080ad14feb378f2b4dac35552"
+  ],
+  "PYSEC-2021-705": [
+    "https://github.com/tensorflow/tensorflow/commit/a74768f8e4efbda4def9f16ee7e13cf3922ac5f7"
+  ],
+  "PYSEC-2021-814": [
+    "https://github.com/tensorflow/tensorflow/commit/f2c3931113eaafe9ef558faaddd48e00a6606235"
+  ],
+  "PYSEC-2021-813": [
+    "https://github.com/tensorflow/tensorflow/commit/7cf73a2274732c9d82af51c2bc2cf90d13cd7e6d"
+  ],
+  "PYSEC-2021-743": [
+    "https://github.com/tensorflow/tensorflow/commit/890f7164b70354c57d40eda52dcdd7658677c09f"
+  ],
+  "PYSEC-2021-775": [
+    "https://github.com/tensorflow/tensorflow/commit/e84c975313e8e8e38bb2ea118196369c45c51378"
+  ],
+  "PYSEC-2021-788": [
+    "https://github.com/tensorflow/tensorflow/commit/da857cfa0fde8f79ad0afdbc94e88b5d4bbec764"
+  ],
+  "PYSEC-2020-312": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-662": [
+    "https://github.com/tensorflow/tensorflow/commit/a324ac84e573fba362a5e53d4e74d5de6729933e"
+  ],
+  "PYSEC-2021-821": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2020-326": [
+    "https://github.com/tensorflow/tensorflow/commit/e11f55585f614645b360563072ffeb5c3eeff162"
+  ],
+  "PYSEC-2021-698": [
+    "https://github.com/tensorflow/tensorflow/commit/f7cc8755ac6683131fdfa7a8a121f9d7a9dec6fb"
+  ],
+  "PYSEC-2021-818": [
+    "https://github.com/tensorflow/tensorflow/commit/a0d64445116c43cf46a5666bd4eee28e7a82f244"
+  ],
+  "PYSEC-2022-152": [
+    "https://github.com/tensorflow/tensorflow/commit/6b5adc0877de832b2a7c189532dbbbc64622eeb6"
+  ],
+  "PYSEC-2021-657": [
+    "https://github.com/tensorflow/tensorflow/commit/26eb323554ffccd173e8a79a8c05c15b685ae4d1"
+  ],
+  "PYSEC-2020-316": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2021-725": [
+    "https://github.com/tensorflow/tensorflow/commit/b22786e7e9b7bdb6a56936ff29cc7e9968d7bc1d"
+  ],
+  "PYSEC-2020-329": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2022-140": [
+    "https://github.com/tensorflow/tensorflow/commit/b9bd6cfd1c50e6807846af9a86f9b83cafc9c8ae"
+  ],
+  "PYSEC-2021-655": [
+    "https://github.com/tensorflow/tensorflow/commit/f851613f8f0fb0c838d160ced13c134f778e3ce7"
+  ],
+  "PYSEC-2022-158": [
+    "https://github.com/tensorflow/tensorflow/commit/e21af685e1828f7ca65038307df5cc06de4479e8"
+  ],
+  "PYSEC-2021-834": [
+    "https://github.com/tensorflow/tensorflow/commit/3712a2d3455e6ccb924daa5724a3652a86f6b585"
+  ],
+  "PYSEC-2021-671": [
+    "https://github.com/tensorflow/tensorflow/commit/1e922ccdf6bf46a3a52641f99fd47d54c1decd13"
+  ],
+  "PYSEC-2021-718": [
+    "https://github.com/tensorflow/tensorflow/commit/f8378920345f4f4604202d4ab15ef64b2aceaa16"
+  ],
+  "PYSEC-2021-774": [
+    "https://github.com/tensorflow/tensorflow/commit/6da6620efad397c85493b8f8667b821403516708"
+  ],
+  "PYSEC-2021-644": [
+    "https://github.com/tensorflow/tensorflow/commit/ff70c47a396ef1e3cb73c90513da4f5cb71bebba"
+  ],
+  "PYSEC-2021-641": [
+    "https://github.com/tensorflow/tensorflow/commit/a7116dd3913c4a4afd2a3a938573aa7c785fdfc6"
+  ],
+  "PYSEC-2021-669": [
+    "https://github.com/tensorflow/tensorflow/commit/ea3b43e98c32c97b35d52b4c66f9107452ca8fb2"
+  ],
+  "PYSEC-2021-729": [
+    "https://github.com/tensorflow/tensorflow/commit/c59c37e7b2d563967da813fa50fe20b21f4da683"
+  ],
+  "PYSEC-2020-320": [
+    "https://github.com/tensorflow/tensorflow/commit/0462de5b544ed4731aa2fb23946ac22c01856b80"
+  ],
+  "PYSEC-2022-110": [
+    "https://github.com/tensorflow/tensorflow/commit/08d7b00c0a5a20926363849f611729f53f3ec022"
+  ],
+  "PYSEC-2021-758": [
+    "https://github.com/tensorflow/tensorflow/commit/02cc160e29d20631de3859c6653184e3f876b9d7"
+  ],
+  "PYSEC-2020-328": [
+    "https://github.com/tensorflow/tensorflow/commit/204945b19e44b57906c9344c0d00120eeeae178a"
+  ],
+  "PYSEC-2021-715": [
+    "https://github.com/tensorflow/tensorflow/commit/8e45822aa0b9f5df4b4c64f221e64dc930a70a9d"
+  ],
+  "PYSEC-2021-732": [
+    "https://github.com/tensorflow/tensorflow/commit/ae2daeb45abfe2c6dda539cf8d0d6f653d3ef412"
+  ],
+  "PYSEC-2022-121": [
+    "https://github.com/tensorflow/tensorflow/commit/8c6f391a2282684a25cbfec7687bd5d35261a209"
+  ],
+  "PYSEC-2021-650": [
+    "https://github.com/tensorflow/tensorflow/commit/fca9874a9b42a2134f907d2fb46ab774a831404a"
+  ],
+  "PYSEC-2021-806": [
+    "https://github.com/tensorflow/tensorflow/commit/9294094df6fea79271778eb7e7ae1bad8b5ef98f"
+  ],
+  "PYSEC-2021-709": [
+    "https://github.com/tensorflow/tensorflow/commit/6972f9dfe325636b3db4e0bc517ee22a159365c0"
+  ],
+  "PYSEC-2021-791": [
+    "https://github.com/tensorflow/tensorflow/commit/718721986aa137691ee23f03638867151f74935f"
+  ],
+  "PYSEC-2022-124": [
+    "https://github.com/tensorflow/tensorflow/commit/6364463d6f5b6254cac3d6aedf999b6a96225038"
+  ],
+  "PYSEC-2021-659": [
+    "https://github.com/tensorflow/tensorflow/commit/b432a38fe0e1b4b904a6c222cbce794c39703e87"
+  ],
+  "PYSEC-2021-750": [
+    "https://github.com/tensorflow/tensorflow/commit/9e82dce6e6bd1f36a57e08fa85af213e2b2f2622"
+  ],
+  "PYSEC-2021-693": [
+    "https://github.com/tensorflow/tensorflow/commit/7ae2af34087fb4b5c8915279efd03da3b81028bc"
+  ],
+  "PYSEC-2020-338": [
+    "https://github.com/tensorflow/tensorflow/commit/5ac1b9e24ff6afc465756edf845d2e9660bd34bf"
+  ],
+  "PYSEC-2021-780": [
+    "https://github.com/tensorflow/tensorflow/commit/3a7362750d5c372420aa8f0caf7bf5b5c3d0f52d"
+  ],
+  "PYSEC-2021-712": [
+    "https://github.com/tensorflow/tensorflow/commit/5f7975d09eac0f10ed8a17dbb6f5964977725adc"
+  ],
+  "PYSEC-2021-742": [
+    "https://github.com/tensorflow/tensorflow/commit/e6340f0665d53716ef3197ada88936c2a5f7a2d3"
+  ],
+  "PYSEC-2021-831": [
+    "https://github.com/tensorflow/tensorflow/commit/67bfd9feeecfb3c61d80f0e46d89c170fbee682b"
+  ],
+  "PYSEC-2021-797": [
+    "https://github.com/tensorflow/tensorflow/commit/dfa22b348b70bb89d6d6ec0ff53973bacb4f4695"
+  ],
+  "PYSEC-2022-111": [
+    "https://github.com/tensorflow/tensorflow/commit/e3749a6d5d1e8d11806d4a2e9cc3123d1a90b75e"
+  ],
+  "PYSEC-2021-678": [
+    "https://github.com/tensorflow/tensorflow/commit/704866eabe03a9aeda044ec91a8d0c83fc1ebdbe"
+  ],
+  "PYSEC-2021-714": [
+    "https://github.com/tensorflow/tensorflow/commit/801c1c6be5324219689c98e1bd3e0ca365ee834d"
+  ],
+  "PYSEC-2021-690": [
+    "https://github.com/tensorflow/tensorflow/commit/f4c364a5d6880557f6f5b6eb5cee2c407f0186b3"
+  ],
+  "PYSEC-2020-336": [
+    "https://github.com/tensorflow/tensorflow/commit/14755416e364f17fb1870882fa778c7fec7f16e3"
+  ],
+  "PYSEC-2021-672": [
+    "https://github.com/tensorflow/tensorflow/commit/67784700869470d65d5f2ef20aeb5e97c31673cb"
+  ],
+  "PYSEC-2021-783": [
+    "https://github.com/tensorflow/tensorflow/commit/a4e138660270e7599793fa438cd7b2fc2ce215a6"
+  ],
+  "PYSEC-2021-785": [
+    "https://github.com/tensorflow/tensorflow/commit/136b51f10903e044308cf77117c0ed9871350475"
+  ],
+  "PYSEC-2021-736": [
+    "https://github.com/tensorflow/tensorflow/commit/c5b0d5f8ac19888e46ca14b0e27562e7fbbee9a9"
+  ],
+  "PYSEC-2021-687": [
+    "https://github.com/tensorflow/tensorflow/commit/77dd114513d7796e1e2b8aece214a380af26fbf4"
+  ],
+  "PYSEC-2021-794": [
+    "https://github.com/tensorflow/tensorflow/commit/1e206baedf8bef0334cca3eb92bab134ef525a28"
+  ],
+  "PYSEC-2022-118": [
+    "https://github.com/tensorflow/tensorflow/commit/53b0dd6dc5957652f35964af16b892ec9af4a559"
+  ],
+  "PYSEC-2021-830": [
+    "https://github.com/tensorflow/tensorflow/commit/aab9998916c2ffbd8f0592059fad352622f89cda"
+  ],
+  "PYSEC-2022-122": [
+    "https://github.com/tensorflow/tensorflow/commit/a1e1511dde36b3f8aa27a6ec630838e7ea40e091"
+  ],
+  "PYSEC-2022-148": [
+    "https://github.com/tensorflow/tensorflow/commit/e746adbfcfee15e9cfdb391ff746c765b99bdf9b"
+  ],
+  "PYSEC-2021-846": [
+    "https://github.com/tensorflow/tensorflow/commit/e9c81c1e1a9cd8dd31f4e83676cab61b60658429"
+  ],
+  "PYSEC-2020-337": [
+    "https://github.com/tensorflow/tensorflow/commit/0cc38aaa4064fd9e79101994ce9872c6d91f816b"
+  ],
+  "PYSEC-2021-828": [
+    "https://github.com/tensorflow/tensorflow/commit/af5fcebb37c8b5d71c237f4e59c6477015c78ce6"
+  ],
+  "PYSEC-2021-761": [
+    "https://github.com/tensorflow/tensorflow/commit/e0b6e58c328059829c3eb968136f17aa72b6c876"
+  ],
+  "PYSEC-2022-136": [
+    "https://github.com/tensorflow/tensorflow/commit/cb164786dc891ea11d3a900e90367c339305dc7b"
+  ],
+  "PYSEC-2019-234": [
+    "https://github.com/tensorflow/tensorflow/commit/db4f9717c41bccc3ce10099ab61996b246099892"
+  ],
+  "PYSEC-2021-787": [
+    "https://github.com/tensorflow/tensorflow/commit/578e634b4f1c1c684d4b4294f9e5281b2133b3ed"
+  ],
+  "PYSEC-2021-779": [
+    "https://github.com/tensorflow/tensorflow/commit/a776040a5e7ebf76eeb7eb923bf1ae417dd4d233"
+  ],
+  "PYSEC-2021-829": [
+    "https://github.com/tensorflow/tensorflow/commit/25d622ffc432acc736b14ca3904177579e733cc6"
+  ],
+  "PYSEC-2021-648": [
+    "https://github.com/tensorflow/tensorflow/commit/311403edbc9816df80274bd1ea8b3c0c0f22c3fa"
+  ],
+  "PYSEC-2021-847": [
+    "https://github.com/tensorflow/tensorflow/commit/68422b215e618df5ad375bcdc6d2052e9fd3080a"
+  ],
+  "PYSEC-2021-668": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2022-105": [
+    "https://github.com/tensorflow/tensorflow/commit/23968a8bf65b009120c43b5ebcceaf52dbc9e943"
+  ],
+  "PYSEC-2021-731": [
+    "https://github.com/tensorflow/tensorflow/commit/7c8cc4ec69cd348e44ad6a2699057ca88faad3e5"
+  ],
+  "PYSEC-2021-759": [
+    "https://github.com/tensorflow/tensorflow/commit/9728c60e136912a12d99ca56e106b7cce7af5986"
+  ],
+  "PYSEC-2021-711": [
+    "https://github.com/tensorflow/tensorflow/commit/49847ae69a4e1a97ae7f2db5e217c77721e37948"
+  ],
+  "PYSEC-2022-149": [
+    "https://github.com/tensorflow/tensorflow/commit/ab51e5b813573dc9f51efa335aebcf2994125ee9"
+  ],
+  "PYSEC-2021-704": [
+    "https://github.com/tensorflow/tensorflow/commit/12c727cee857fa19be717f336943d95fca4ffe4f"
+  ],
+  "PYSEC-2021-674": [
+    "https://github.com/tensorflow/tensorflow/commit/d6ed5bcfe1dcab9e85a4d39931bd18d99018e75b"
+  ],
+  "PYSEC-2021-744": [
+    "https://github.com/tensorflow/tensorflow/commit/1dc6a7ce6e0b3e27a7ae650bfc05b195ca793f88"
+  ],
+  "PYSEC-2021-699": [
+    "https://github.com/tensorflow/tensorflow/commit/376c352a37ce5a68b721406dc7e77ac4b6cf483d"
+  ],
+  "PYSEC-2021-803": [
+    "https://github.com/tensorflow/tensorflow/commit/8721ba96e5760c229217b594f6d2ba332beedf22"
+  ],
+  "PYSEC-2021-784": [
+    "https://github.com/tensorflow/tensorflow/commit/d7de67733925de196ec8863a33445b73f9562d1d"
+  ],
+  "PYSEC-2020-313": [
+    "https://github.com/tensorflow/tensorflow/commit/3cbb917b4714766030b28eba9fb41bb97ce9ee02"
+  ],
+  "PYSEC-2022-115": [
+    "https://github.com/tensorflow/tensorflow/commit/965b97e4a9650495cda5a8c210ef6684b4b9eceb"
+  ],
+  "PYSEC-2020-334": [
+    "https://github.com/tensorflow/tensorflow/commit/c1e1fc899ad5f8c725dcbb6470069890b5060bc7"
+  ],
+  "PYSEC-2022-141": [
+    "https://github.com/tensorflow/tensorflow/commit/4f38b1ac8e42727e18a2f0bde06d3bee8e77b250"
+  ],
+  "PYSEC-2021-738": [
+    "https://github.com/tensorflow/tensorflow/commit/ba6822bd7b7324ba201a28b2f278c29a98edbef2"
+  ],
+  "PYSEC-2022-131": [
+    "https://github.com/tensorflow/tensorflow/commit/e952a89b7026b98fe8cbe626514a93ed68b7c510"
+  ],
+  "PYSEC-2021-649": [
+    "https://github.com/tensorflow/tensorflow/commit/69c68ecbb24dff3fa0e46da0d16c821a2dd22d7c"
+  ],
+  "PYSEC-2021-771": [
+    "https://github.com/tensorflow/tensorflow/commit/e86605c0a336c088b638da02135ea6f9f6753618"
+  ],
+  "PYSEC-2021-786": [
+    "https://github.com/tensorflow/tensorflow/commit/8a793b5d7f59e37ac7f3cd0954a750a2fe76bad4"
+  ],
+  "PYSEC-2020-318": [
+    "https://github.com/tensorflow/tensorflow/commit/33be22c65d86256e6826666662e40dbdfe70ee83"
+  ],
+  "PYSEC-2021-765": [
+    "https://github.com/tensorflow/tensorflow/commit/bc9c546ce7015c57c2f15c168b3d9201de679a1d"
+  ],
+  "PYSEC-2021-811": [
+    "https://github.com/tensorflow/tensorflow/commit/368af875869a204b4ac552b9ddda59f6a46a56ec"
+  ],
+  "PYSEC-2020-322": [
+    "https://github.com/tensorflow/tensorflow/commit/2d88f470dea2671b430884260f3626b1fe99830a"
+  ],
+  "PYSEC-2020-317": [
+    "https://github.com/tensorflow/tensorflow/commit/27b417360cbd671ef55915e4bb6bb06af8b8a832"
+  ],
+  "PYSEC-2021-696": [
+    "https://github.com/tensorflow/tensorflow/commit/dcd7867de0fea4b72a2b34bd41eb74548dc23886"
+  ],
+  "PYSEC-2021-755": [
+    "https://github.com/tensorflow/tensorflow/commit/8a6e874437670045e6c7dc6154c7412b4a2135e2"
+  ],
+  "PYSEC-2022-139": [
+    "https://github.com/tensorflow/tensorflow/commit/fcd18ce3101f245b083b30655c27b239dc72221e"
+  ],
+  "PYSEC-2022-130": [
+    "https://github.com/tensorflow/tensorflow/commit/97282c6d0d34476b6ba033f961590b783fa184cd"
+  ],
+  "PYSEC-2022-129": [
+    "https://github.com/tensorflow/tensorflow/commit/c2b31ff2d3151acb230edc3f5b1832d2c713a9e0"
+  ],
+  "PYSEC-2021-684": [
+    "https://github.com/tensorflow/tensorflow/commit/8ba6fa29cd8bf9cef9b718dc31c78c73081f5b31"
+  ],
+  "PYSEC-2021-737": [
+    "https://github.com/tensorflow/tensorflow/commit/1d04d7d93f4ed3854abf75d6b712d72c3f70d6b6"
+  ],
+  "PYSEC-2021-643": [
+    "https://github.com/tensorflow/tensorflow/commit/799f835a3dfa00a4d852defa29b15841eea9d64f"
+  ],
+  "PYSEC-2021-734": [
+    "https://github.com/tensorflow/tensorflow/commit/c4d7afb6a5986b04505aca4466ae1951686c80f6"
+  ],
+  "PYSEC-2021-716": [
+    "https://github.com/tensorflow/tensorflow/commit/953f28dca13c92839ba389c055587cfe6c723578"
+  ],
+  "PYSEC-2021-793": [
+    "https://github.com/tensorflow/tensorflow/commit/537bc7c723439b9194a358f64d871dd326c18887"
+  ],
+  "PYSEC-2021-647": [
+    "https://github.com/tensorflow/tensorflow/commit/c57c0b9f3a4f8684f3489dd9a9ec627ad8b599f5"
+  ],
+  "PYSEC-2021-809": [
+    "https://github.com/tensorflow/tensorflow/commit/f09caa532b6e1ac8d2aa61b7832c78c5b79300c6"
+  ],
+  "PYSEC-2022-116": [
+    "https://github.com/tensorflow/tensorflow/commit/7019ce4f68925fd01cdafde26f8d8c938f47e6f9"
+  ],
+  "PYSEC-2022-128": [
+    "https://github.com/tensorflow/tensorflow/commit/14fea662350e7c26eb5fe1be2ac31704e5682ee6"
+  ],
+  "PYSEC-2021-735": [
+    "https://github.com/tensorflow/tensorflow/commit/41727ff06111117bdf86b37db198217fd7a143cc"
+  ],
+  "PYSEC-2020-330": [
+    "https://github.com/tensorflow/tensorflow/commit/eccb7ec454e6617738554a255d77f08e60ee0808"
+  ],
+  "PYSEC-2021-717": [
+    "https://github.com/tensorflow/tensorflow/commit/9c1dc920d8ffb4893d6c9d27d1f039607b326743"
+  ],
+  "PYSEC-2021-728": [
+    "https://github.com/tensorflow/tensorflow/commit/cbda3c6b2dbbd3fbdc482ff8c0170a78ec2e97d0"
+  ],
+  "PYSEC-2021-748": [
+    "https://github.com/tensorflow/tensorflow/commit/5dc7f6981fdaf74c8c5be41f393df705841fb7c5"
+  ],
+  "PYSEC-2021-776": [
+    "https://github.com/tensorflow/tensorflow/commit/9e62869465573cb2d9b5053f1fa02a81fce21d69"
+  ],
+  "PYSEC-2021-808": [
+    "https://github.com/tensorflow/tensorflow/commit/874bda09e6702cd50bac90b453b50bcc65b2769e"
+  ],
+  "PYSEC-2021-640": [
+    "https://github.com/tensorflow/tensorflow/commit/eebb96c2830d48597d055d247c0e9aebaea94cd5"
+  ],
+  "PYSEC-2021-682": [
+    "https://github.com/tensorflow/tensorflow/commit/4071d8e2f6c45c1955a811fee757ca2adbe462c1"
+  ],
+  "PYSEC-2021-820": [
+    "https://github.com/tensorflow/tensorflow/commit/afac8158d43691661ad083f6dd9e56f327c1dcb7"
+  ],
+  "PYSEC-2022-114": [
+    "https://github.com/tensorflow/tensorflow/commit/ba4e8ac4dc2991e350d5cc407f8598c8d4ee70fb"
+  ],
+  "PYSEC-2021-801": [
+    "https://github.com/tensorflow/tensorflow/commit/ee119d4a498979525046fba1c3dd3f13a039fbb1"
+  ],
+  "PYSEC-2021-713": [
+    "https://github.com/tensorflow/tensorflow/commit/0d45ea1ca641b21b73bcf9c00e0179cda284e7e7"
+  ],
+  "PYSEC-2020-319": [
+    "https://github.com/tensorflow/tensorflow/commit/9a133d73ae4b4664d22bd1aa6d654fec13c52ee1"
+  ],
+  "PYSEC-2021-778": [
+    "https://github.com/tensorflow/tensorflow/commit/2e0ee46f1a47675152d3d865797a18358881d7a6"
+  ],
+  "PYSEC-2021-675": [
+    "https://github.com/tensorflow/tensorflow/commit/744009c9e5cc5d0447f0dc39d055f917e1fd9e16"
+  ],
+  "PYSEC-2021-819": [
+    "https://github.com/tensorflow/tensorflow/commit/fa6b7782fbb14aa08d767bc799c531f5e1fb3bb8"
+  ],
+  "PYSEC-2021-822": [
+    "https://github.com/tensorflow/tensorflow/commit/d3738dd70f1c9ceb547258cbb82d853da8771850"
+  ],
+  "PYSEC-2021-824": [
+    "https://github.com/tensorflow/tensorflow/commit/05cbebd3c6bb8f517a158b0155debb8df79017ff"
+  ],
+  "PYSEC-2021-810": [
+    "https://github.com/tensorflow/tensorflow/commit/1b0e0ec27e7895b9985076eab32445026ae5ca94"
+  ],
+  "PYSEC-2021-807": [
+    "https://github.com/tensorflow/tensorflow/commit/e5272d4204ff5b46136a1ef1204fc00597e21837"
+  ],
+  "PYSEC-2022-156": [
+    "https://github.com/tensorflow/tensorflow/commit/c99d98cd189839dcf51aee94e7437b54b31f8abd"
+  ],
+  "PYSEC-2021-680": [
+    "https://github.com/tensorflow/tensorflow/commit/da5ff2daf618591f64b2b62d9d9803951b945e9f"
+  ],
+  "PYSEC-2020-309": [
+    "https://github.com/tensorflow/tensorflow/commit/390611e0d45c5793c7066110af37c8514e6a6c54"
+  ],
+  "PYSEC-2021-781": [
+    "https://github.com/tensorflow/tensorflow/commit/42459e4273c2e47a3232cc16c4f4fff3b3a35c38"
+  ],
+  "PYSEC-2021-757": [
+    "https://github.com/tensorflow/tensorflow/commit/c283e542a3f422420cfdb332414543b62fc4e4a5"
+  ],
+  "PYSEC-2021-802": [
+    "https://github.com/tensorflow/tensorflow/commit/0575b640091680cfb70f4dd93e70658de43b94f9"
+  ],
+  "PYSEC-2021-667": [
+    "https://github.com/tensorflow/tensorflow/commit/ba424dd8f16f7110eea526a8086f1a155f14f22b"
+  ],
+  "PYSEC-2021-751": [
+    "https://github.com/tensorflow/tensorflow/commit/4923de56ec94fff7770df259ab7f2288a74feb41"
+  ],
+  "PYSEC-2021-651": [
+    "https://github.com/tensorflow/tensorflow/commit/2be2cdf3a123e231b16f766aa0e27d56b4606535"
+  ],
+  "PYSEC-2022-147": [
+    "https://github.com/tensorflow/tensorflow/commit/a7c02f1a9bbc35473969618a09ee5f9f5d3e52d9"
+  ],
+  "PYSEC-2021-796": [
+    "https://github.com/tensorflow/tensorflow/commit/d94ffe08a65400f898241c0374e9edc6fa8ed257"
+  ],
+  "PYSEC-2021-823": [
+    "https://github.com/tensorflow/tensorflow/commit/c79ba87153ee343401dbe9d1954d7f79e521eb14"
+  ],
+  "PYSEC-2021-701": [
+    "https://github.com/tensorflow/tensorflow/commit/ecf768cbe50cedc0a45ce1ee223146a3d3d26d23"
+  ],
+  "PYSEC-2021-762": [
+    "https://github.com/tensorflow/tensorflow/commit/0f931751fb20f565c4e94aa6df58d54a003cdb30"
+  ],
+  "PYSEC-2021-740": [
+    "https://github.com/tensorflow/tensorflow/commit/698e01511f62a3c185754db78ebce0eee1f0184d"
+  ],
+  "PYSEC-2018-85": [
+    "https://github.com/latchset/kdcproxy/commit/f274aa6787cb8b3ec1cc12c440a56665b7231882"
+  ],
+  "PYSEC-2022-43055": [
+    "https://github.com/hyperledger/fabric/pull/2934"
+  ],
+  "PYSEC-2023-48": [
+    "https://github.com/encode/starlette/commit/8c74c2c8dba7030154f8af18e016136bea1938fa"
+  ],
+  "PYSEC-2020-343": [
+    "https://github.com/Blosc/c-blosc2/commit/c4c6470e88210afc95262c8b9fcc27e30ca043ee"
+  ],
+  "PYSEC-2022-225": [
+    "https://github.com/ganga-devs/ganga/commit/730e7aba192407d35eb37dd7938d49071124be8c"
+  ],
+  "PYSEC-2014-110": [
+    "https://github.com/mayan-edms/mayan-edms/commit/398c480c10416d76e7c1dcb607e726e8fc988e72"
+  ],
+  "PYSEC-2023-56": [
+    "https://github.com/wagtail/wagtail/commit/cfa11bbe00dbe7ce8cd4c0bbfe2a898a690df2bf"
+  ],
+  "PYSEC-2023-55": [
+    "https://github.com/wagtail/wagtail/commit/eefc3381d37b476791610e5d30594fae443f33af"
+  ],
+  "PYSEC-2023-219": [
+    "https://github.com/wagtail/wagtail/commit/bc96aed6ac53f998b2f4c4bf97e2d4f5fe337e5b"
+  ],
+  "PYSEC-2020-152": [
+    "https://github.com/wagtail/wagtail/commit/61045ceefea114c40ac4b680af58990dbe732389"
+  ],
+  "PYSEC-2020-154": [
+    "https://github.com/wagtail/wagtail/commit/d9a41e7f24d08c024acc9a3094940199df94db34"
+  ],
+  "PYSEC-2024-86": [
+    "https://github.com/wagtail/wagtail/commit/31b1e8532dfb1b70d8d37d22aff9cbde9109cdf2"
+  ],
+  "PYSEC-2022-13": [
+    "https://github.com/wagtail/wagtail/commit/5fe901e5d86ed02dbbb63039a897582951266afd"
+  ],
+  "PYSEC-2023-29": [
+    "https://github.com/mlflow/mlflow/commit/7162a50c654792c21f3e4a160eb1a0e6a34f6e6e"
+  ],
+  "PYSEC-2024-240": [
+    "https://github.com/mlflow/mlflow/pull/10873"
+  ],
+  "PYSEC-2023-68": [
+    "https://github.com/mlflow/mlflow/commit/f73147496e05c09a8b83d95fb4f1bf86696c6342"
+  ],
+  "PYSEC-2023-69": [
+    "https://github.com/mlflow/mlflow/commit/fae77a525dd908c56d6204a4cef1c1c75b4e9857"
+  ],
+  "PYSEC-2025-17": [
+    "https://github.com/mlflow/mlflow/commit/149c9e18aa219bc47e86b432e130e467a36f4a17"
+  ],
+  "PYSEC-2024-244": [
+    "https://github.com/mlflow/mlflow/commit/f8d51e21523238280ebcfdb378612afd7844eca8"
+  ],
+  "PYSEC-2023-309": [
+    "https://github.com/mlflow/mlflow/commit/1c6309f884798fbf56017a3cc808016869ee8de4"
+  ],
+  "PYSEC-2022-28": [
+    "https://github.com/mlflow/mlflow/commit/61984e6843d2e59235d82a580c529920cd8f3711"
+  ],
+  "PYSEC-2023-260": [
+    "https://github.com/mlflow/mlflow/commit/28ff3f94994941e038f2172c6484b65dc4db6ca1"
+  ],
+  "PYSEC-2024-242": [
+    "https://github.com/mlflow/mlflow/commit/96f0b573a73d8eedd6735a2ce26e08859527be07"
+  ],
+  "PYSEC-2024-51": [
+    "https://github.com/mlflow/mlflow/commit/b43e0e3de5b500554e13dc032ba2083b2d6c94b8"
+  ],
+  "PYSEC-2024-243": [
+    "https://github.com/mlflow/mlflow/commit/438a450714a3ca06285eeea34bdc6cf79d7f6cbc"
+  ],
+  "PYSEC-2023-252": [
+    "https://github.com/mlflow/mlflow/commit/1da75dfcecd4d169e34809ade55748384e8af6c1"
+  ],
+  "PYSEC-2023-308": [
+    "https://github.com/mlflow/mlflow/commit/6dde93758d42455cb90ef324407919ed67668b9b"
+  ],
+  "PYSEC-2023-253": [
+    "https://github.com/mlflow/mlflow/commit/1da75dfcecd4d169e34809ade55748384e8af6c1"
+  ],
+  "PYSEC-2024-239": [
+    "https://github.com/mlflow/mlflow/commit/400c226953b4568f4361bc0a0c223511652c2b9d"
+  ],
+  "PYSEC-2024-241": [
+    "https://github.com/mlflow/mlflow/pull/10893"
+  ],
+  "PYSEC-2023-280": [
+    "https://github.com/mlflow/mlflow/commit/6dde93758d42455cb90ef324407919ed67668b9b"
+  ],
+  "PYSEC-2023-28": [
+    "https://github.com/mlflow/mlflow/commit/63ef72aa4334a6473ce7f889573c92fcae0b3c0d"
+  ],
+  "PYSEC-2024-224": [
+    "https://github.com/mlflow/mlflow/pull/10874"
+  ],
+  "PYSEC-2023-281": [
+    "https://github.com/mlflow/mlflow/commit/432b8ccf27fd3a76df4ba79bb1bec62118a85625"
+  ],
+  "PYSEC-2023-177": [
+    "https://github.com/gevent/gevent/commit/2f53c851eaf926767fbac62385615efd4886221c"
+  ],
+  "PYSEC-2020-229": [
+    "https://github.com/relekang/django-nopassword/commit/d8b4615f5fbfe3997d96cf4cb3e342406396193c"
+  ],
+  "PYSEC-2023-259": [
+    "https://github.com/jimmo/micropython/commit/8b24aa36ba978eafc6114b6798b47b7bfecdca26"
+  ],
+  "PYSEC-2023-40": [
+    "https://github.com/pretalx/pretalx/commit/60722c43cf975f319e94102e6bff320723776890"
+  ],
+  "PYSEC-2023-41": [
+    "https://github.com/pretalx/pretalx/commit/60722c43cf975f319e94102e6bff320723776890"
+  ],
+  "PYSEC-2023-211": [
+    "https://github.com/sehmaschine/django-grappelli/commit/4ca94bcda0fa2720594506853d85e00c8212968f"
+  ],
+  "PYSEC-2021-95": [
+    "https://github.com/aaugustin/websockets/commit/547a26b685d08cac0aa64e5e65f7867ac0ea9bc0"
+  ],
+  "PYSEC-2022-43177": [
+    "https://github.com/Azure/azure-cli/pull/23514"
+  ],
+  "PYSEC-2024-17": [
+    "https://github.com/pyload/pyload/commit/1374c824271cb7e927740664d06d2e577624ca3e"
+  ],
+  "PYSEC-2024-123": [
+    "https://github.com/pyload/pyload/commit/fe94451dcc2be90b3889e2fd9d07b483c8a6dccd"
+  ],
+  "PYSEC-2024-40": [
+    "https://github.com/ijl/orjson/commit/b0e4d2c06ce06c6e63981bf0276e4b7c74e5845e"
+  ],
+  "PYSEC-2023-49": [
+    "https://github.com/starlite-api/starlite/commit/9674fe803628f986c03fe60769048cbc55b5bf83"
+  ],
+  "PYSEC-2022-32": [
+    "https://github.com/Backblaze/B2_Command_Line_Tool/commit/c74029f9f75065e8f7e3c3ec8e0a23fb8204feeb"
+  ],
+  "PYSEC-2021-867": [
+    "https://github.com/Gerapy/Gerapy/commit/49bcb19be5e0320e7e1535f34fe00f16a3cf3b28"
+  ],
+  "PYSEC-2020-44": [
+    "https://github.com/Gerapy/Gerapy/commit/e8446605eb2424717418eae199ec7aad573da2d2"
+  ],
+  "PYSEC-2024-5": [
+    "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/pull/3",
+    "https://github.com/casework/CASE-Utilities-Python/commit/00864cd12de7c50d882dd1a74915d32e939c25f9"
+  ],
+  "PYSEC-2023-20": [
+    "https://github.com/Netflix/lemur/commit/666d853212174ee7f4e6f8b3b4b389ede1872238"
+  ],
+  "PYSEC-2021-58": [
+    "https://github.com/MirahezeBots/sopel-channelmgnt/commit/7c96d400358221e59135f0a0be0744f3fad73856"
+  ],
+  "PYSEC-2022-204": [
+    "https://github.com/cookiecutter/cookiecutter/commit/fdffddb31fd2b46344dfa317531ff155e7999f77"
+  ],
+  "PYSEC-2020-71": [
+    "https://github.com/triaxtec/openapi-python-client/commit/f7a56aae32cba823a77a84a1f10400799b19c19a"
+  ],
+  "PYSEC-2020-70": [
+    "https://github.com/triaxtec/openapi-python-client/commit/3e7dfae5d0b3685abf1ede1bc6c086a116ac4746"
+  ],
+  "PYSEC-2020-52": [
+    "https://github.com/jupyterhub/systemdspawner/commit/a4d08fd2ade1cfd0ef2c29dc221e649345f23580"
+  ],
+  "PYSEC-2018-99": [
+    "https://github.com/irmen/Pyro3/commit/554e095a62c4412c91f981e72fd34a936ac2bf1e"
+  ],
+  "PYSEC-2017-42": [
+    "https://github.com/WeblateOrg/weblate/commit/abe0d2a29a1d8e896bfe829c8461bf8b391f1079"
+  ],
+  "PYSEC-2022-162": [
+    "https://github.com/WeblateOrg/weblate/commit/35d59f1f040541c358cece0a8d4a63183ca919b8"
+  ],
+  "PYSEC-2022-35": [
+    "https://github.com/WeblateOrg/weblate/commit/f6753a1a1c63fade6ad418fbda827c6750ab0bda"
+  ],
+  "PYSEC-2024-36": [
+    "https://github.com/ansible/ansible/pull/82565"
+  ],
+  "PYSEC-2024-161": [
+    "https://github.com/apache/arrow/commit/801de2fbcf5bcbce0c019ed4b35ff3fc863b141b"
+  ],
+  "PYSEC-2023-238": [
+    "https://github.com/apache/arrow/commit/f14170976372436ec1d03a724d8d3f3925484ecf"
+  ],
+  "PYSEC-2022-202": [
+    "https://github.com/jpadilla/pyjwt/commit/9c528670c455b8d948aff95ed50e22940d1ad3fc"
+  ],
+  "PYSEC-2022-161": [
+    "https://github.com/archivy/archivy/commit/2d8cb29853190d42572b36deb61127e68d6be574"
+  ],
+  "PYSEC-2021-869": [
+    "https://github.com/archivy/archivy/commit/796c3ae318eea183fc88c87ec5a27355b0f6a99d"
+  ],
+  "PYSEC-2021-381": [
+    "https://github.com/RasaHQ/rasa/commit/1b6b502f52d73b4f8cd1959ce724b8ad0eb33989"
+  ],
+  "PYSEC-2023-194": [
+    "https://github.com/langchain-ai/langchain/commit/4c97a10bd0d9385cfee234a63b5bd826a295e483"
+  ],
+  "PYSEC-2024-62": [
+    "https://github.com/langchain-ai/langchain/commit/7b13292e3544b2f5f2bfb8a27a062ea2b0c34561"
+  ],
+  "PYSEC-2024-53": [
+    "https://github.com/langchain-ai/langchain/commit/ce0b0f22a175139df8f41cdcfb4d2af411112009"
+  ],
+  "PYSEC-2013-30": [
+    "https://github.com/mongodb/mongo-python-driver/commit/a060c15ef87e0f0e72974c7c0e57fe811bbd06a2"
+  ],
+  "PYSEC-2023-156": [
+    "https://github.com/apache/airflow/pull/33233"
+  ],
+  "PYSEC-2023-154": [
+    "https://github.com/simonw/datasette/commit/01e0558825b8f7ec17d3b691aa072daf122fcc74"
+  ],
+  "PYSEC-2022-42997": [
+    "https://github.com/ArjunSharda/Passeo/commit/8caa798b6bc4647dca59b2376204b6dc6176361a"
+  ],
+  "PYSEC-2021-17": [
+    "https://github.com/SecureAuthCorp/impacket/commit/49c643bf66620646884ed141c94e5fdd85bcdd2f"
+  ],
+  "PYSEC-2012-35": [
+    "https://github.com/openstack/keystone/commit/37308dd4f3e33f7bd0f71d83fd51734d1870713b"
+  ],
+  "PYSEC-2012-34": [
+    "http://github.com/openstack/keystone/commit/ea03d05ed5de0c015042876100d37a6a14bf56de"
+  ],
+  "PYSEC-2013-40": [
+    "https://github.com/openstack/keystone/commit/c5037dd6b82909efaaa8720e8cfa8bdb8b4a0edd"
+  ],
+  "PYSEC-2012-19": [
+    "https://github.com/openstack/keystone/commit/5438d3b5a219d7c8fa67e66e538d325a61617155"
+  ],
+  "PYSEC-2012-20": [
+    "https://github.com/openstack/keystone/commit/38c7e46a640a94da4da89a39a5a1ea9c081f1eb5"
+  ],
+  "PYSEC-2022-43131": [
+    "https://github.com/DIPlib/diplib/commit/8b9a2670ce66ff2fd5addf592f7825e1f5adb5b5"
+  ],
+  "PYSEC-2020-61": [
+    "https://github.com/d0c-s4vage/lookatme/commit/72fe36b784b234548d49dae60b840c37f0eb8d84"
+  ],
+  "PYSEC-2023-52": [
+    "https://github.com/vantage6/vantage6/pull/281"
+  ],
+  "PYSEC-2024-32": [
+    "https://github.com/vantage6/vantage6/commit/6383283733b81abfcacfec7538dc4dc882e98074"
+  ],
+  "PYSEC-2023-196": [
+    "https://github.com/vantage6/vantage6/commit/e62f03bacf2247bd59eed217e2e7338c3a01a5f0"
+  ],
+  "PYSEC-2023-53": [
+    "https://github.com/vantage6/vantage6/commit/798aca1de142a4eca175ef51112e2235642f4f24"
+  ],
+  "PYSEC-2023-201": [
+    "https://github.com/vantage6/vantage6/pull/711"
+  ],
+  "PYSEC-2023-200": [
+    "https://github.com/vantage6/vantage6/pull/748"
+  ],
+  "PYSEC-2024-31": [
+    "https://github.com/vantage6/vantage6/commit/389f416c445da4f2438c72f34c3b1084485c4e30"
+  ],
+  "PYSEC-2024-30": [
+    "https://github.com/vantage6/vantage6/commit/eac19db737145d3ca987adf037a454fae0790ddd"
+  ],
+  "PYSEC-2023-54": [
+    "https://github.com/vantage6/vantage6/commit/48ebfca42359e9a6743e9598684585e2522cdce8"
+  ],
+  "PYSEC-2017-103": [
+    "https://github.com/poezio/slixmpp/commit/22664ee7b86c8e010f312b66d12590fb47160ad8"
+  ],
+  "PYSEC-2022-42990": [
+    "https://github.com/collective/collective.task/commit/1aac7f83fa2c2b41d59ba02748912953461f3fac"
+  ],
+  "PYSEC-2021-323": [
+    "https://github.com/plone/Products.isurlinportal/commit/d4fd34990d18adf05a10dc5e2bb4b066798280ba"
+  ],
+  "PYSEC-2022-43052": [
+    "https://github.com/fluture-js/fluture-node/commit/0c99bc511533d48be17dc6bfe641f7d0aeb34d77",
+    "https://github.com/psf/requests/pull/4718"
+  ],
+  "PYSEC-2024-187": [
+    "https://github.com/pypa/virtualenv/pull/2771"
+  ],
+  "PYSEC-2023-187": [
+    "https://github.com/pretix/pretix/commit/ccdce2ccb8207b82501af3c03f50abc0f819b469"
+  ],
+  "PYSEC-2023-208": [
+    "https://github.com/paxswill/evesrp/commit/9e03f68e46e85ca9c9694a6971859b3ee66f0240"
+  ],
+  "PYSEC-2021-865": [
+    "https://github.com/mozilla/bleach/commit/79b7a3c5e56a09d1d323a5006afa59b56162eb13"
+  ],
+  "PYSEC-2018-51": [
+    "https://github.com/mozilla/bleach/commit/c5df5789ec3471a31311f42c2d19fc2cf21b35ef"
+  ],
+  "PYSEC-2023-254": [
+    "https://github.com/pyca/cryptography/pull/9926"
+  ],
+  "PYSEC-2023-11": [
+    "https://github.com/pyca/cryptography/pull/8230/commits/94a50a9731f35405f0357fa5f3b177d46a726ab3"
+  ],
+  "PYSEC-2024-225": [
+    "https://github.com/pyca/cryptography/commit/97d231672763cdb5959a3b191e692a362f1b9e55"
+  ],
+  "PYSEC-2017-8": [
+    "https://github.com/pyca/cryptography/commit/b924696b2e8731f39696584d12cceeb3aeb2d874"
+  ],
+  "PYSEC-2018-12": [
+    "https://github.com/lxml/lxml/commit/6be1d081b49c97cfd7b3fbd934a193b668629109"
+  ],
+  "PYSEC-2022-230": [
+    "https://github.com/lxml/lxml/commit/86368e9cf70a0ad23cccd5ee32de847149af0c6f"
+  ],
+  "PYSEC-2021-852": [
+    "https://github.com/lxml/lxml/commit/f2330237440df7e8f39c3ad1b1aa8852be3b27c0"
+  ],
+  "PYSEC-2021-19": [
+    "https://github.com/lxml/lxml/commit/a5f9cb52079dc57477c460dbe6ba0f775e14a999"
+  ],
+  "PYSEC-2023-127": [
+    "https://github.com/9001/copyparty/commit/043e3c7dd683113e2b1c15cacb9c8e68f76513ff"
+  ],
+  "PYSEC-2023-132": [
+    "https://github.com/9001/copyparty/commit/007d948cb982daa05bc6619cd20ee55b7e834c38"
+  ],
+  "PYSEC-2023-102": [
+    "https://github.com/scipy/scipy/pull/16397"
+  ],
+  "PYSEC-2019-156": [
+    "https://github.com/scipy/scipy/commit/bd296e0336420b840fcd2faabb97084fd252a973"
+  ],
+  "PYSEC-2023-114": [
+    "https://github.com/scipy/scipy/pull/15013"
+  ],
+  "PYSEC-2022-6": [
+    "https://github.com/pypa/pipenv/commit/439782a8ae36c4762c88e43d5f0d8e563371b46f"
+  ],
+  "PYSEC-2020-264": [
+    "https://github.com/spiral-project/ihatemoney/commit/8d77cf5d5646e1d2d8ded13f0660638f57e98471"
+  ],
+  "PYSEC-2022-260": [
+    "https://github.com/sqlalchemy/mako/commit/925760291d6efec64fda6e9dd1fd9cfbd5be068c"
+  ],
+  "PYSEC-2023-99": [
+    "https://github.com/bndr/pipreqs/pull/364"
+  ],
+  "PYSEC-2012-37": [
+    "https://github.com/openstack/nova/commit/9f9e9da777161426a6f8cb4314b78e09beac2978"
+  ],
+  "PYSEC-2012-21": [
+    "https://github.com/openstack/nova/commit/ce4b2e27be45a85b310237615c47eb53f37bb5f3"
+  ],
+  "PYSEC-2012-36": [
+    "https://github.com/openstack/nova/commit/8c8735a73afb16d5856f0aa6088e9ae406c52beb"
+  ],
+  "PYSEC-2012-41": [
+    "https://github.com/openstack/nova/commit/a99a802e008eed18e39fc1d98170edc495cbd354"
+  ],
+  "PYSEC-2012-38": [
+    "https://github.com/openstack/nova/commit/b0feaffdb2b1c51182b8dce41b367f3449af5dd9"
+  ],
+  "PYSEC-2012-40": [
+    "https://github.com/openstack/nova/commit/034762e8060dcf0a11cb039b9d426b0d0bb1801d"
+  ],
+  "PYSEC-2012-39": [
+    "https://github.com/openstack/nova/commit/b0feaffdb2b1c51182b8dce41b367f3449af5dd9"
+  ],
+  "PYSEC-2024-171": [
+    "https://github.com/strawberry-graphql/strawberry/commit/37265b230e511480a9ceace492f9f6a484be1387"
+  ],
+  "PYSEC-2020-211": [
+    "https://github.com/wichert/pyrad/commit/38f74b36814ca5b1a27d9898141126af4953bee5"
+  ],
+  "PYSEC-2019-154": [
+    "https://github.com/pyradius/pyrad/commit/38f74b36814ca5b1a27d9898141126af4953bee5"
+  ],
+  "PYSEC-2024-15": [
+    "https://github.com/dgtlmoon/changedetection.io/commit/402f1e47e78ecd155b1e90f30cce424ff7763e0f"
+  ],
+  "PYSEC-2023-71": [
+    "https://github.com/planetlabs/planet-client-python/commit/d71415a83119c5e89d7b80d5f940d162376ee3b7"
+  ],
+  "PYSEC-2023-140": [
+    "https://github.com/mindsdb/mindsdb/commit/083afcf6567cf51aa7d89ea892fd97689919053b"
+  ],
+  "PYSEC-2023-277": [
+    "https://github.com/mindsdb/mindsdb/commit/8d13c9c28ebcf3b36509eb679378004d4648d8fe"
+  ],
+  "PYSEC-2023-278": [
+    "https://github.com/mindsdb/mindsdb/commit/8d13c9c28ebcf3b36509eb679378004d4648d8fe"
+  ],
+  "PYSEC-2023-27": [
+    "https://github.com/mindsdb/mindsdb/commit/4419b0f0019c000db390b54d8b9d06e1d3670039"
+  ],
+  "PYSEC-2024-74": [
+    "https://github.com/mindsdb/mindsdb/commit/5f7496481bd3db1d06a2d2e62c0dce960a1fe12b"
+  ],
+  "PYSEC-2022-43154": [
+    "https://github.com/wasm3/wasm3/pull/324"
+  ],
+  "PYSEC-2021-344": [
+    "https://github.com/microsoft/onefuzz/commit/2fcb4998887959b4fa11894a068d689189742cb1"
+  ],
+  "PYSEC-2021-111": [
+    "https://github.com/projen/projen/commit/36030c6a4b1acd0054673322612e7c70e9446643"
+  ],
+  "PYSEC-2024-188": [
+    "https://github.com/Pylons/webob/commit/f689bcf4f0a1f64f1735b1d5069aef5be6974b5b"
+  ],
+  "PYSEC-2023-1": [
+    "https://github.com/Adyen/adyen-python-api-library/pull/170"
+  ],
+  "PYSEC-2023-228": [
+    "https://github.com/pypa/pip/pull/12306"
+  ],
+  "PYSEC-2020-173": [
+    "https://github.com/gzpan123/pip/commit/a4c735b14a62f9cb864533808ac63936704f2ace"
+  ],
+  "PYSEC-2023-142": [
+    "https://github.com/vyperlang/vyper/pull/2514"
+  ],
+  "PYSEC-2023-78": [
+    "https://github.com/vyperlang/vyper/commit/3de1415ee77a9244eb04bdb695e249d3ec9ed868"
+  ],
+  "PYSEC-2022-197": [
+    "https://github.com/vyperlang/vyper/commit/049dbdc647b2ce838fae7c188e6bb09cf16e470b"
+  ],
+  "PYSEC-2023-133": [
+    "https://github.com/vyperlang/vyper/commit/019a37ab98ff53f04fecfadf602b6cd5ac748f7f"
+  ],
+  "PYSEC-2023-307": [
+    "https://github.com/vyperlang/vyper/commit/0bb7203b584e771b23536ba065a6efda457161bb"
+  ],
+  "PYSEC-2022-198": [
+    "https://github.com/vyperlang/vyper/commit/049dbdc647b2ce838fae7c188e6bb09cf16e470b"
+  ],
+  "PYSEC-2023-131": [
+    "https://github.com/vyperlang/vyper/commit/851f7a1b3aa2a36fd041e3d0ed38f9355a58c8ae"
+  ],
+  "PYSEC-2025-29": [
+    "https://github.com/vyperlang/vyper/pull/4486"
+  ],
+  "PYSEC-2022-196": [
+    "https://github.com/vyperlang/vyper/commit/2c73f8352635c0a433423a5b94740de1a118e508"
+  ],
+  "PYSEC-2023-77": [
+    "https://github.com/vyperlang/vyper/commit/4f8289a81206f767df1900ac48f485d90fc87edb"
+  ],
+  "PYSEC-2023-76": [
+    "https://github.com/vyperlang/vyper/commit/0bb7203b584e771b23536ba065a6efda457161bb"
+  ],
+  "PYSEC-2024-205": [
+    "https://github.com/vyperlang/vyper/commit/3d9c537142fb99b2672f21e2057f5f202cde194f"
+  ],
+  "PYSEC-2023-191": [
+    "https://github.com/vyperlang/vyper/pull/3626"
+  ],
+  "PYSEC-2025-30": [
+    "https://github.com/vyperlang/vyper/pull/4488"
+  ],
+  "PYSEC-2023-79": [
+    "https://github.com/vyperlang/vyper/commit/c3e68c302aa6e1429946473769dd1232145822ac"
+  ],
+  "PYSEC-2023-168": [
+    "https://github.com/vyperlang/vyper/pull/3583"
+  ],
+  "PYSEC-2022-43053": [
+    "https://github.com/vyperlang/vyper/commit/6b4d8ff185de071252feaa1c319712b2d6577f8d"
+  ],
+  "PYSEC-2024-163": [
+    "https://github.com/vyperlang/vyper/commit/93287e5ac184b53b395c907d40701f721daf8177"
+  ],
+  "PYSEC-2024-103": [
+    "https://github.com/vyperlang/vyper/commit/55e18f6d128b2da8986adbbcccf1cd59a4b9ad6f"
+  ],
+  "PYSEC-2023-305": [
+    "https://github.com/vyperlang/vyper/pull/3605"
+  ],
+  "PYSEC-2017-53": [
+    "https://github.com/plone/Products.CMFPlone/commit/3da710a2cd68587f0bf34f2e7ea1167d6eeee087"
+  ],
+  "PYSEC-2017-52": [
+    "https://github.com/zopefoundation/Products.CMFCore/commit/e1d981bfa14b664317285f0f36498f4be4a23406"
+  ],
+  "PYSEC-2023-303": [
+    "https://github.com/vantage6/vantage6/commit/bf83521eb12fa80aa5fc92ef1692010a9a7f8243"
+  ],
+  "PYSEC-2024-33": [
+    "https://github.com/vantage6/vantage6/commit/3fcc6e6a8bd1142fd7a558d8fdd2b246e55c8841"
+  ],
+  "PYSEC-2023-198": [
+    "https://github.com/vantage6/vantage6/pull/744"
+  ],
+  "PYSEC-2023-286": [
+    "https://github.com/nautobot/nautobot/pull/4959"
+  ],
+  "PYSEC-2023-220": [
+    "https://github.com/nautobot/nautobot/pull/4692"
+  ],
+  "PYSEC-2023-287": [
+    "https://github.com/nautobot/nautobot/pull/4993"
+  ],
+  "PYSEC-2023-285": [
+    "https://github.com/nautobot/nautobot/pull/4832"
+  ],
+  "PYSEC-2024-16": [
+    "https://github.com/nautobot/nautobot/pull/5133"
+  ],
+  "PYSEC-2023-37": [
+    "https://github.com/nautobot/nautobot/commit/d47f157e83b0c353bb2b697f911882c71cf90ca0"
+  ],
+  "PYSEC-2024-34": [
+    "https://github.com/vantage6/vantage6/commit/3fcc6e6a8bd1142fd7a558d8fdd2b246e55c8841"
+  ],
+  "PYSEC-2023-304": [
+    "https://github.com/vantage6/vantage6/commit/bf83521eb12fa80aa5fc92ef1692010a9a7f8243"
+  ],
+  "PYSEC-2014-99": [
+    "https://github.com/Eugeny/ajenti/commit/d3fc5eb142ff16d55d158afb050af18d5ff09120"
+  ],
+  "PYSEC-2014-98": [
+    "https://github.com/Eugeny/ajenti/commit/3270fd1d78391bb847b4c9ce37cf921f485b1310"
+  ],
+  "PYSEC-2021-874": [
+    "https://github.com/pytorchlightning/pytorch-lightning/commit/62f1e82e032eb16565e676d39e0db0cac7e34ace"
+  ],
+  "PYSEC-2022-181": [
+    "https://github.com/pytorchlightning/pytorch-lightning/commit/8b7a12c52e52a06408e9231647839ddb4665e8ae"
+  ],
+  "PYSEC-2022-5": [
+    "https://github.com/nltk/nltk/commit/2a50a3edc9d35f57ae42a921c621edc160877f4d"
+  ],
+  "PYSEC-2021-356": [
+    "https://github.com/nltk/nltk/commit/277711ab1dec729e626b27aab6fa35ea5efbd7e6"
+  ],
+  "PYSEC-2019-106": [
+    "https://github.com/nltk/nltk/commit/f59d7ed8df2e0e957f7f247fe218032abdbe9a10"
+  ],
+  "PYSEC-2021-859": [
+    "https://github.com/nltk/nltk/commit/1405aad979c6b8080dbbc8e0858f89b2e3690341"
+  ],
+  "PYSEC-2012-16": [
+    "https://github.com/Legrandin/pycrypto/commit/9f912f13df99ad3421eff360d6a62d7dbec755c2"
+  ],
+  "PYSEC-2017-94": [
+    "https://github.com/dlitz/pycrypto/commit/8dbe0dc3eea5c689d4f76b37b93fe216cf1f00d4"
+  ],
+  "PYSEC-2013-29": [
+    "https://github.com/dlitz/pycrypto/commit/19dcf7b15d61b7dc1a125a367151de40df6ef175"
+  ],
+  "PYSEC-2018-101": [
+    "https://github.com/SickRage/SickRage/commit/8156a74a68aea930d1e1047baba8b115c3abfc44"
+  ],
+  "PYSEC-2021-148": [
+    "https://github.com/SiCKRAGE/SiCKRAGE/commit/9f42426727e16609ad3d1337f6637588b8ed28e4"
+  ],
+  "PYSEC-2021-147": [
+    "https://github.com/SiCKRAGE/SiCKRAGE/commit/9f42426727e16609ad3d1337f6637588b8ed28e4"
+  ],
+  "PYSEC-2020-158": [
+    "https://github.com/horazont/xmpp-http-upload/commit/82056540191e89f0cd697c81f57714c00962ed75"
+  ],
+  "PYSEC-2020-230": [
+    "https://github.com/jazzband/django-user-sessions/commit/f0c4077e7d1436ba6d721af85cee89222ca5d2d9"
+  ],
+  "PYSEC-2020-231": [
+    "https://github.com/lkiesow/python-feedgen/commit/f57a01b20fa4aaaeccfa417f28e66b4084b9d0cf"
+  ],
+  "PYSEC-2023-301": [
+    "https://github.com/huggingface/transformers/commit/1d63b0ec361e7a38f1339385e8a5a855085532ce"
+  ],
+  "PYSEC-2023-300": [
+    "https://github.com/huggingface/transformers/commit/1d63b0ec361e7a38f1339385e8a5a855085532ce"
+  ],
+  "PYSEC-2023-299": [
+    "https://github.com/huggingface/transformers/commit/80ca92470938bbcc348e2d9cf4734c7c25cb1c43"
+  ],
+  "PYSEC-2023-209": [
+    "https://github.com/jwadhams/json-logic-js/commit/c1dd82f5b15d8a553bb7a0cfa841ab8a11a9c227"
+  ],
+  "PYSEC-2021-43": [
+    "https://github.com/zopefoundation/Products.GenericSetup/commit/700319512b3615b3871a1f24e096cf66dc488c57"
+  ],
+  "PYSEC-2020-159": [
+    "https://github.com/alerta/alerta/commit/2bfa31779a4c9df2fa68fa4d0c5c909698c5ef65"
+  ],
+  "PYSEC-2017-3": [
+    "https://github.com/ansible/ansible/commit/ca2f2c4ebd7b5e097eab0a710f79c1f63badf95b"
+  ],
+  "PYSEC-2020-203": [
+    "https://github.com/ansible/ansible/commit/5429b85b9f6c2e640074176f36ff05fd5e4d1916"
+  ],
+  "PYSEC-2022-164": [
+    "https://github.com/ansible/ansible/commit/fe28767970c8ec62aabe493c46b53a5de1e5fac0"
+  ],
+  "PYSEC-2020-205": [
+    "https://github.com/ansible/ansible/commit/62a1295a3e08cb6c3e9f1b2a1e6e5dcaeab32527"
+  ],
+  "PYSEC-2020-204": [
+    "https://github.com/ansible/ansible/commit/62a1295a3e08cb6c3e9f1b2a1e6e5dcaeab32527"
+  ],
+  "PYSEC-2017-2": [
+    "https://github.com/ansible/ansible/commit/8ed6350e65c82292a631f08845dfaacffe7f07f5"
+  ],
+  "PYSEC-2018-41": [
+    "https://github.com/ansible/ansible/commit/ed56f51f185a1ffd7ea57130d260098686fcc7c2"
+  ],
+  "PYSEC-2020-202": [
+    "https://github.com/ansible/ansible/commit/c4b5e46054c74176b2446c82d4df1a2610eddc08"
+  ],
+  "PYSEC-2023-181": [
+    "https://github.com/opencv/opencv/pull/24274"
+  ],
+  "PYSEC-2022-43018": [
+    "https://github.com/mar10/wsgidav/commit/e9606ab0f42f4c1a6611bc3c52de299b0aba7726"
+  ],
+  "PYSEC-2024-159": [
+    "https://github.com/spotify/luigi/commit/b5d1b965ead7d9f777a3216369b5baf23ec08999"
+  ],
+  "PYSEC-2021-96": [
+    "https://github.com/briancappello/flask-unchained/commit/71e36b28166f9ffbe0a991f51127f0984f7e6a40"
+  ],
+  "PYSEC-2013-10": [
+    "https://github.com/mardiros/pyshop/commit/ffadb0bcdef1e385884571670210cfd6ba351784"
+  ],
+  "PYSEC-2018-20": [
+    "https://github.com/privacyidea/privacyidea/commit/a3edc09beffa2104f357fe24971ea3211ce40751"
+  ],
+  "PYSEC-2022-43144": [
+    "https://github.com/NixOS/patchelf/pull/419"
+  ],
+  "PYSEC-2017-84": [
+    "https://github.com/openstack/swauth/commit/70af7986265a3defea054c46efc82d0698917298"
+  ],
+  "PYSEC-2023-35": [
+    "https://github.com/modoboa/modoboa/commit/7bcd3f6eb264d4e3e01071c97c2bac51cdd6fe97"
+  ],
+  "PYSEC-2023-215": [
+    "https://github.com/modoboa/modoboa/commit/d33d3cd2d11dbfebd8162c46e2c2a9873919a967"
+  ],
+  "PYSEC-2023-217": [
+    "https://github.com/modoboa/modoboa/commit/23e4c25511c66c0548da001236f47e19e3f9e4d9"
+  ],
+  "PYSEC-2023-36": [
+    "https://github.com/modoboa/modoboa/commit/5d886f3d06373d2c3292911bac0772bcd5102343"
+  ],
+  "PYSEC-2023-30": [
+    "https://github.com/modoboa/modoboa/commit/354ab6884019009249097a7f3a1881d81ecd2fd2"
+  ],
+  "PYSEC-2023-216": [
+    "https://github.com/modoboa/modoboa/commit/d33d3cd2d11dbfebd8162c46e2c2a9873919a967"
+  ],
+  "PYSEC-2023-32": [
+    "https://github.com/modoboa/modoboa/commit/47d17ac6643f870719691073956a26e4be0a4806"
+  ],
+  "PYSEC-2023-284": [
+    "https://github.com/modoboa/modoboa/commit/38d778cc71e370216e067d054ce0169ad83078c8"
+  ],
+  "PYSEC-2023-283": [
+    "https://github.com/modoboa/modoboa/commit/7f0573e917227686d2cc127be1364e2908740807"
+  ],
+  "PYSEC-2023-33": [
+    "https://github.com/modoboa/modoboa/commit/aa74e9a4a870162eea169e0a6a2eab841f8811b7"
+  ],
+  "PYSEC-2023-34": [
+    "https://github.com/modoboa/modoboa/commit/130257c96a2392ada795785a91178e656e27015c"
+  ],
+  "PYSEC-2023-31": [
+    "https://github.com/modoboa/modoboa/commit/eef9ab72b5305578a3ad7a7463bd284aa645e98b"
+  ],
+  "PYSEC-2023-282": [
+    "https://github.com/modoboa/modoboa/commit/8e14ac93669df4f35fcdebd55dc9d2f0fed3ed48"
+  ],
+  "PYSEC-2021-335": [
+    "https://github.com/zopefoundation/AccessControl/commit/b42dd4badf803bb9fb71ac34cd9cb0c249262f2c"
+  ],
+  "PYSEC-2021-370": [
+    "https://github.com/zopefoundation/Zope/commit/f72a18dda8e9bf2aedb46168761668464a4be988"
+  ],
+  "PYSEC-2020-232": [
+    "https://github.com/schokokeksorg/freewvs/commit/18bbf2043e53f69e0119d24f8ae4edb274afb9b2"
+  ],
+  "PYSEC-2020-233": [
+    "https://github.com/schokokeksorg/freewvs/commit/83a6b55c0435c69f447488b791555e6078803143"
+  ],
+  "PYSEC-2024-160": [
+    "https://github.com/fedora-python/lxml_html_clean/commit/c5d816f86eb3707d72a8ecf5f3823e0daa1b3808"
+  ],
+  "PYSEC-2022-43134": [
+    "https://github.com/jertel/elastalert2/pull/931"
+  ],
+  "PYSEC-2017-19": [
+    "https://github.com/thanethomson/MLAlchemy/commit/bc795757febdcce430d89f9d08f75c32d6989d3c"
+  ],
+  "PYSEC-2018-28": [
+    "https://github.com/requests/requests/commit/c45d7c49ea75133e52ab22a8e9e13173938e36ff"
+  ],
+  "PYSEC-2015-17": [
+    "https://github.com/kennethreitz/requests/commit/3bd8afbff29e50b38f889b2f688785a669b9aafc"
+  ],
+  "PYSEC-2023-74": [
+    "https://github.com/psf/requests/commit/74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5"
+  ],
+  "PYSEC-2023-269": [
+    "https://github.com/GeoNode/geonode/commit/a9eebae80cb362009660a1fd49e105e7cdb499b9"
+  ],
+  "PYSEC-2023-15": [
+    "https://github.com/GeoNode/geonode/commit/2fdfe919f299b21f1609bf898f9dcfde58770ac0"
+  ],
+  "PYSEC-2022-209": [
+    "https://github.com/nuitka/nuitka/commit/09647745d7cbb6ff32f9fa948f19d5558b32bcad"
+  ],
+  "PYSEC-2020-98": [
+    "https://github.com/Cog-Creators/Red-Dashboard/commit/a6b9785338003ec87fb75305e7d1cc2d40c7ab91"
+  ],
+  "PYSEC-2023-273": [
+    "https://github.com/kiwitcms/enterprise/commit/e39f7e156fdaf6fec09a15ea6f4e8fec8cdbf751",
+    "https://github.com/kiwitcms/Kiwi/commit/834c86dfd1b2492ccad7ebbfd6304bfec895fed2"
+  ],
+  "PYSEC-2022-208": [
+    "https://github.com/codingjoe/django-s3file/commit/68ccd2c621a40eb66fdd6af2be9d5fcc9c373318"
+  ]
+}
