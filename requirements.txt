@@ -1,0 +1,3 @@
+# Third-party packages imported by src/ (everything else is standard library).
+requests
+PyYAML

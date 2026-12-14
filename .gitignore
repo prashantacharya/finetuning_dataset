@@ -1,5 +1,26 @@
-advisory-database
-.venv
-
+# Downloaded / generated data (large; rebuilt by the pipeline)
+advisory-database/
 vulnerabilities.json
-patches
+patches/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Built dataset and its cache (git repositories)
+dataset/
+.cache/
